@@ -2038,6 +2038,25 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
     color: var(--text-secondary);
 }
 
+.desktop-android-link {
+    margin-top: calc(-1 * var(--spacing-md));
+    margin-bottom: var(--spacing-xl);
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.desktop-android-link a {
+    color: var(--primary-teal);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .desktop-android-link a:hover {
+        text-decoration: underline;
+    }
+}
+
 .or-divider {
     display: flex;
     align-items: center;

@@ -327,7 +327,8 @@
     "desktop-repo-title": "Morphe Desktop & Kho lưu trữ Git",
     "desktop-repo-desc": "Sao chép URL kho lưu trữ và thêm vào Nguồn trong Morphe Desktop:",
     "desktop-copy-repo": "Sao chép URL kho lưu trữ",
-    "desktop-copy-repo-done": "Đã sao chép URL kho lưu trữ!"
+    "desktop-copy-repo-done": "Đã sao chép URL kho lưu trữ!",
+    "desktop-android-hint": "Bạn đang dùng thiết bị Android?"
   },
   "error": {
     "go-home": "Về trang chủ",

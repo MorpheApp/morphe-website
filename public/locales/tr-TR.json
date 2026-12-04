@@ -332,7 +332,8 @@
     "desktop-repo-title": "Morphe Desktop ve Git Deposu",
     "desktop-repo-desc": "Depo bağlantısını kopyalayın ve Morphe Desktop'ta Kaynaklar altına ekleyin:",
     "desktop-copy-repo": "Depo bağlantısını kopyala",
-    "desktop-copy-repo-done": "Depo bağlantısı kopyalandı!"
+    "desktop-copy-repo-done": "Depo bağlantısı kopyalandı!",
+    "desktop-android-hint": "Zaten Android cihazınızda mısınız?"
   },
   "faq-page": {
     "subtitle": "Sıkça sorulan soruların yanıtlarını ve bilinen sorunların çözümlerini bulun",

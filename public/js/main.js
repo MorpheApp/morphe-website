@@ -93,11 +93,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 // Mobile device detection for download button visibility
 (function() {
-    var ua = navigator.userAgent;
-    var isMobile = /android|iphone|ipad|ipod/i.test(ua) ||
-        (navigator.userAgentData && /android/i.test(navigator.userAgentData.platform));
-
-    if (isMobile) {
+    if (window.MorpheDevice && window.MorpheDevice.isMobile) {
         if (document.body) {
             document.body.classList.add('is-mobile-detected');
         } else {

@@ -327,7 +327,8 @@
     "desktop-repo-title": "Morphe Desktop və Git Repozitoriyası",
     "desktop-repo-desc": "Repozitoriya linkini kopyalayın və Morphe Desktop-da Mənbələr bölməsinə əlavə edin:",
     "desktop-copy-repo": "Repozitoriya linkini kopyala",
-    "desktop-copy-repo-done": "Repozitoriya linki kopyalandı!"
+    "desktop-copy-repo-done": "Repozitoriya linki kopyalandı!",
+    "desktop-android-hint": "Artıq Android cihazınızdasınız?"
   },
   "error": {
     "go-home": "Əsas səhifəyə get",

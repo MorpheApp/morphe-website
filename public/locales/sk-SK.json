@@ -332,7 +332,8 @@
     "desktop-repo-title": "Morphe Desktop a Git repozitár",
     "desktop-repo-desc": "Skopírujte URL repozitára a pridajte ju v Morphe Desktop pod Zdroje:",
     "desktop-copy-repo": "Kopírovať URL repozitára",
-    "desktop-copy-repo-done": "URL repozitára skopírovaná!"
+    "desktop-copy-repo-done": "URL repozitára skopírovaná!",
+    "desktop-android-hint": "Už ste na zariadení s Androidom?"
   },
   "faq-page": {
     "subtitle": "Nájdite odpovede na bežné otázky a riešenia známych problémov",

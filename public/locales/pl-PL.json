@@ -327,7 +327,8 @@
     "desktop-copy-repo": "Kopiuj adres repozytorium",
     "desktop-copy-repo-done": "Skopiowano adres repozytorium!",
     "desktop-copy-link-done": "Skopiowano link do strony!",
-    "desktop-copy-link": "Kopiuj link do strony"
+    "desktop-copy-link": "Kopiuj link do strony",
+    "desktop-android-hint": "Jesteś już na urządzeniu z Androidem?"
   },
   "error": {
     "go-home": "Wróć na stronę główną",

@@ -327,7 +327,8 @@
     "desktop-copy-repo": "Copy repository URL",
     "desktop-copy-repo-done": "Copied repository URL!",
     "desktop-copy-link-done": "Copied page link!",
-    "desktop-copy-link": "Copy page link"
+    "desktop-copy-link": "Copy page link",
+    "desktop-android-hint": "Already on your Android device?"
   },
   "error": {
     "go-home": "Go to homepage",

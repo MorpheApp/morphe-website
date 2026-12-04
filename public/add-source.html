@@ -111,6 +111,12 @@
         <p class="qr-card__caption" data-i18n="add-source.desktop-qr-caption">Scan with your phone's camera to continue</p>
     </div>
 
+    <!-- Detection can miss an Android device, so the deep link stays reachable here -->
+    <p class="desktop-android-link">
+        <span data-i18n="add-source.desktop-android-hint">Already on your Android device?</span>
+        <a href="#" id="btn-open-fallback" data-i18n="add-source.open-btn">Open in Morphe</a>
+    </p>
+
     <details class="desktop-expandable" id="desktop-expandable">
         <summary class="desktop-expandable__summary">
             <span class="material-symbols-rounded">install_desktop</span>
@@ -141,6 +147,7 @@
 <script src="js/vendor/qrcode-generator.js"></script>
 <script src="js/qr-render.js"></script>
 <script src="js/i18n.js"></script>
+<script src="js/device.js"></script>
 <script src="js/add-source.js"></script>
 <script src="kit/kit.js"></script>
 <script src="js/analytics.js"></script>

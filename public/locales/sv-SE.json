@@ -327,7 +327,8 @@
     "desktop-repo-title": "Morphe Desktop & Git-arkiv",
     "desktop-repo-desc": "Kopiera arkivets URL och lägg till den under Källor i Morphe Desktop:",
     "desktop-copy-repo": "Kopiera arkivets URL",
-    "desktop-copy-repo-done": "Arkivets URL kopierad!"
+    "desktop-copy-repo-done": "Arkivets URL kopierad!",
+    "desktop-android-hint": "Redan på din Android-enhet?"
   },
   "error": {
     "go-home": "Gå till startsidan",

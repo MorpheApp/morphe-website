@@ -56,6 +56,7 @@
     // No repo param - redirect home
     if (!repo) { window.location.href = '/'; return; }
 
+    var device = window.MorpheDevice || { platform: 'desktop', isAndroid: false };
     var isDevelopment = repo === 'xyz-user/xyz-patches';
     var providerKey   = provider + '=' + repo.toLowerCase();
 
@@ -64,7 +65,8 @@
     function getTrackingData() {
         var data = {
             repo: repo.toLowerCase(),
-            provider: provider
+            provider: provider,
+            device: device.platform
         };
         if (appPackage) data.app = appPackage;
         return data;
@@ -97,15 +99,7 @@
     var host = HOSTS[provider].domain;
     var url  = 'https://' + host + '/' + repo;
 
-    var isAndroid = (function() {
-        var ua = navigator.userAgent;
-        if (/android/i.test(ua)) return true;
-
-        // Check for Android in "Desktop site" mode
-        if (navigator.userAgentData && navigator.userAgentData.platform === 'Android') return true;
-
-        return false;
-    })();
+    var isAndroid = device.isAndroid;
 
     if (isAndroid) {
         document.body.classList.add('is-mobile-detected');
@@ -303,6 +297,14 @@
         } else {
             show('state-desktop');
             renderDesktopQrCode();
+            if (isFirstRender) {
+                document.getElementById('btn-open-fallback').addEventListener('click', function (e) {
+                    e.preventDefault();
+                    // Stays on this state: on a real desktop the intent does nothing
+                    if (window.umami) umami.track('Add Source Open', getTrackingData());
+                    window.location.href = intentLink;
+                });
+            }
         }
     }
 
