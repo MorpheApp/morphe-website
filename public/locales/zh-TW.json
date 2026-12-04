@@ -327,7 +327,8 @@
     "desktop-repo-title": "Morphe Desktop 與 Git 儲存庫",
     "desktop-repo-desc": "複製儲存庫 URL 並在 Morphe Desktop 的「來源」中新增：",
     "desktop-copy-repo": "複製儲存庫 URL",
-    "desktop-copy-repo-done": "已複製儲存庫 URL！"
+    "desktop-copy-repo-done": "已複製儲存庫 URL！",
+    "desktop-android-hint": "已經在 Android 裝置上了？"
   },
   "error": {
     "go-home": "返回首頁",

@@ -332,7 +332,8 @@
     "desktop-repo-title": "Morphe Desktop & Git-Repository",
     "desktop-repo-desc": "Kopieren Sie die Repository-URL und fügen Sie sie in Morphe Desktop unter Quellen hinzu:",
     "desktop-copy-repo": "Repository-URL kopieren",
-    "desktop-copy-repo-done": "Repository-URL kopiert!"
+    "desktop-copy-repo-done": "Repository-URL kopiert!",
+    "desktop-android-hint": "Sind Sie bereits auf Ihrem Android-Gerät?"
   },
   "faq-page": {
     "subtitle": "Finden Sie Antworten auf häufige Fragen und Lösungen für bekannte Probleme",

@@ -332,7 +332,8 @@
     "desktop-repo-title": "Morphe Desktop と Git リポジトリ",
     "desktop-repo-desc": "リポジトリの URL をコピーして Morphe Desktop の「ソース」に追加してください：",
     "desktop-copy-repo": "リポジトリ URL をコピー",
-    "desktop-copy-repo-done": "リポジトリ URL をコピーしました！"
+    "desktop-copy-repo-done": "リポジトリ URL をコピーしました！",
+    "desktop-android-hint": "すでに Android デバイスをお使いですか？"
   },
   "faq-page": {
     "subtitle": "よくある質問への回答と既知の問題の解決策を見つける",

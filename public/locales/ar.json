@@ -327,7 +327,8 @@
     "desktop-repo-title": "Morphe Desktop ومستودع Git",
     "desktop-repo-desc": "انسخ رابط المستودع وأضفه ضمن المصادر في Morphe Desktop:",
     "desktop-copy-repo": "نسخ رابط المستودع",
-    "desktop-copy-repo-done": "تم نسخ رابط المستودع!"
+    "desktop-copy-repo-done": "تم نسخ رابط المستودع!",
+    "desktop-android-hint": "هل أنت على جهاز Android بالفعل؟"
   },
   "error": {
     "go-home": "العودة إلى الصفحة الرئيسية",

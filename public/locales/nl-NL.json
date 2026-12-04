@@ -332,7 +332,8 @@
     "desktop-repo-title": "Morphe Desktop & Git-repository",
     "desktop-repo-desc": "Kopieer de repository-URL en voeg deze toe onder Bronnen in Morphe Desktop:",
     "desktop-copy-repo": "Repository-URL kopiëren",
-    "desktop-copy-repo-done": "Repository-URL gekopieerd!"
+    "desktop-copy-repo-done": "Repository-URL gekopieerd!",
+    "desktop-android-hint": "Zit je al op je Android-apparaat?"
   },
   "faq-page": {
     "subtitle": "Vind antwoorden op veelgestelde vragen en oplossingen voor bekende problemen",

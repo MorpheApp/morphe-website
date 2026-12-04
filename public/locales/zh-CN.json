@@ -332,7 +332,8 @@
     "desktop-repo-title": "Morphe Desktop 与 Git 仓库",
     "desktop-repo-desc": "复制仓库 URL 并在 Morphe Desktop 的“来源”中添加：",
     "desktop-copy-repo": "复制仓库 URL",
-    "desktop-copy-repo-done": "已复制仓库 URL！"
+    "desktop-copy-repo-done": "已复制仓库 URL！",
+    "desktop-android-hint": "已经在 Android 设备上了？"
   },
   "faq-page": {
     "subtitle": "查找常见问题的解答和已知问题的解决方案",

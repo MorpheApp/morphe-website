@@ -327,7 +327,8 @@
     "desktop-repo-title": "Morphe Desktop 및 Git 리포지토리",
     "desktop-repo-desc": "리포지토리 URL을 복사하여 Morphe Desktop의 소스에 추가하세요:",
     "desktop-copy-repo": "리포지토리 URL 복사",
-    "desktop-copy-repo-done": "리포지토리 URL 복사됨!"
+    "desktop-copy-repo-done": "리포지토리 URL 복사됨!",
+    "desktop-android-hint": "이미 Android 기기를 사용 중이신가요?"
   },
   "error": {
     "go-home": "홈으로 가기",
