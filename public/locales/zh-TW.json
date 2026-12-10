@@ -295,7 +295,7 @@
     "no-results-hint": "請調整篩選條件，或顯示預先發行版本。"
   },
   "add-source": {
-    "subtitle": "確定要將此修補來源新增至 Morphe 嗎？",
+    "subtitle": "確定要將此修補來源新增至 Morphe？",
     "source-label": "來源",
     "only-app": "僅新增此應用程式。您可以從來源的應用程式清單新增其他應用程式。",
     "only-universal": "僅新增通用修補程式。您可以從來源的應用程式清單中新增應用程式。",
