@@ -14,7 +14,7 @@
   "devDependencies": {
     "glob": "^15.0.0",
     "html-minifier-terser": "^7.2.0",
-    "marked": "^18.4.0",
+    "marked": "^18.4.1",
     "terser": "^5.51.4",
     "web-resource-inliner": "^8.0.0"
   }
