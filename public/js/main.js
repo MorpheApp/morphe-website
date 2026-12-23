@@ -27,6 +27,18 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
+// Other builds on the MicroG page
+document.addEventListener('DOMContentLoaded', function() {
+    const toggle = document.getElementById('microg-variants-toggle');
+    const panel = document.getElementById('microg-variants');
+    if (!toggle || !panel) return;
+
+    toggle.addEventListener('click', function() {
+        panel.hidden = !panel.hidden;
+        toggle.setAttribute('aria-expanded', String(!panel.hidden));
+    });
+});
+
 // Scroll-reveal animations
 document.addEventListener('DOMContentLoaded', function() {
     // Mark elements that should animate on scroll.
