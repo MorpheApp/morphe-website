@@ -63,18 +63,12 @@
         }
 
         /**
-         * Hook into i18n events so dates and badges update when the language changes.
+         * Hook into i18n events so dates update when the language changes.
          */
         setupI18nIntegration() {
             // i18n may already be ready (script order) or fire later
             window.addEventListener('i18nReady', () => applyLocaleDates(), { once: true });
-            window.addEventListener('i18nLanguageChanged', () => {
-                applyLocaleDates();
-                // Re-apply badge translations (i18n.applyTranslations handles data-i18n elements)
-                if (window.i18n && typeof window.i18n.applyTranslations === 'function') {
-                    window.i18n.applyTranslations();
-                }
-            });
+            window.addEventListener('i18nLanguageChanged', applyLocaleDates);
             // If i18n already fired before this script ran, format immediately
             if (window.i18n && window.i18n.getCurrentLanguage()) {
                 applyLocaleDates();

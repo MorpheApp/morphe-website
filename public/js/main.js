@@ -52,13 +52,9 @@ document.addEventListener('DOMContentLoaded', function() {
         '.show-more-section',
         '.changelog-hero',
         '.changelog-filters',
-        '.donate-card',
         '.donate-tiers-header',
         '.donate-backers',
         '.community-card',
-        '.microg-feature',
-        '.translate-step',
-        '.translate-why-item',
         // App Features — animate the tab bar and the panel wrapper as single units
         // (internals are managed by app-features.js carousel, don't touch them)
         '.app-tabs',
@@ -106,12 +102,6 @@ document.addEventListener('DOMContentLoaded', function() {
 // Mobile device detection for download button visibility
 (function() {
     if (window.MorpheDevice && window.MorpheDevice.isMobile) {
-        if (document.body) {
-            document.body.classList.add('is-mobile-detected');
-        } else {
-            document.addEventListener('DOMContentLoaded', function() {
-                document.body.classList.add('is-mobile-detected');
-            });
-        }
+        document.body.classList.add('is-mobile-detected');
     }
 })();

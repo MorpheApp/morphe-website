@@ -58,7 +58,6 @@ const APP_CONFIG = {
     }
 
     function next() { goTo(currentIndex + 1); }
-    function prev() { goTo(currentIndex - 1); }
 
     function startAutoplay() {
         stopAutoplay();

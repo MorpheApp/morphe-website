@@ -392,25 +392,16 @@
 
     // Called by i18n.js after a language switch to reload translated testimonials
     window.reloadTestimonials = function() {
-        const testimonials = loadTestimonials();
-        renderTestimonials(testimonials);
-        setTimeout(() => { initializeCarousel(); }, 100);
+        renderTestimonials(loadTestimonials());
+        setTimeout(initializeCarousel, 100);
     };
 
     // Initialize testimonials with event-based approach
     function init() {
-        window.addEventListener('i18nReady', function() {
-            const testimonials = loadTestimonials();
-            renderTestimonials(testimonials);
-            setTimeout(() => { initializeCarousel(); }, 100);
-        });
+        window.addEventListener('i18nReady', window.reloadTestimonials);
 
         // Handle the case where i18n was already ready before this script ran
-        if (window.i18n && window.i18n.translations && window.i18n.translations.testimonials) {
-            const testimonials = loadTestimonials();
-            renderTestimonials(testimonials);
-            setTimeout(() => { initializeCarousel(); }, 100);
-        }
+        if (window.i18n?.translations?.testimonials) window.reloadTestimonials();
     }
 
     if (document.readyState === 'loading') {

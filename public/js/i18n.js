@@ -17,7 +17,14 @@
 
         async init() {
             try {
-                // Load configuration first
+                // lang-preload.js has already picked the language, so its file is requested alongside
+                // the configuration; the page stays hidden until both are here
+                const preloadedLang = document.documentElement.lang;
+                this.preloaded = {
+                    lang: preloadedLang,
+                    response: fetch(`/locales/${preloadedLang}.json`).catch(() => null)
+                };
+
                 await this.loadConfiguration();
 
                 this.currentLang = this.getLanguage();
@@ -119,7 +126,9 @@
 
         async loadTranslations(lang) {
             try {
-                const response = await fetch(`/locales/${lang}.json`);
+                const preloaded = this.preloaded?.lang === lang ? await this.preloaded.response : null;
+                this.preloaded = null;
+                const response = preloaded || await fetch(`/locales/${lang}.json`);
                 if (!response.ok) {
                     throw new Error(`Failed to load translations for ${lang}`);
                 }
@@ -197,6 +206,13 @@
             return value || key;
         }
 
+        buildLink(href, text, attrs) {
+            const extraAttrs = Object.entries(attrs || {})
+                .map(([k, v]) => `${k}="${String(v).replace(/"/g, '&quot;')}"`)
+                .join(' ');
+            return `<a href="${href}" ${extraAttrs}>${text}</a>`;
+        }
+
         applyTranslations() {
             // Translate all elements with data-i18n attribute
             document.querySelectorAll('[data-i18n]').forEach(element => {
@@ -225,23 +241,18 @@
                 const href = element.getAttribute('data-i18n-link-href') || '#';
                 const linkText = element.getAttribute('data-i18n-link-text') || href;
                 const attrsRaw = element.getAttribute('data-i18n-link-attrs');
-                let translation = this.translate(key);
+                const translation = this.translate(key);
 
-                // Build extra attributes string
-                let extraAttrs = '';
+                let attrs = null;
                 if (attrsRaw) {
                     try {
-                        const attrsObj = JSON.parse(attrsRaw);
-                        extraAttrs = Object.entries(attrsObj)
-                            .map(([k, v]) => `${k}="${v.replace(/"/g, '&quot;')}"`)
-                            .join(' ');
+                        attrs = JSON.parse(attrsRaw);
                     } catch (e) {
                         console.warn('data-i18n-link-attrs: invalid JSON on', key);
                     }
                 }
 
-                const linkHtml = `<a href="${href}" ${extraAttrs}>${linkText}</a>`;
-                element.innerHTML = translation.replace('%s', linkHtml);
+                element.innerHTML = translation.replace('%s', this.buildLink(href, linkText, attrs));
             });
 
             // Translate elements with data-i18n-links: replaces %1, %2, ... with multiple links
@@ -261,14 +272,7 @@
                         const linkText = (translatedText && translatedText !== textKey)
                             ? translatedText
                             : link.text;
-                        let extraAttrs = '';
-                        if (link.attrs) {
-                            extraAttrs = Object.entries(link.attrs)
-                                .map(([k, v]) => `${k}="${String(v).replace(/"/g, '&quot;')}"`)
-                                .join(' ');
-                        }
-                        const linkHtml = `<a href="${link.href}" ${extraAttrs}>${linkText}</a>`;
-                        translation = translation.replace(placeholder, linkHtml);
+                        translation = translation.replace(placeholder, this.buildLink(link.href, linkText, link.attrs));
                     });
                 } catch (e) {
                     console.warn('data-i18n-links-data: invalid JSON on', key);
@@ -462,21 +466,6 @@
          */
         getCurrentLanguage() {
             return this.currentLang;
-        }
-
-        /**
-         * Get current language name
-         */
-        getCurrentLanguageName() {
-            const locale = SUPPORTED_LOCALES.find(l => l.code === this.currentLang);
-            return locale ? locale.name : this.currentLang;
-        }
-
-        /**
-         * Get all supported languages
-         */
-        getSupportedLanguages() {
-            return SUPPORTED_LOCALES;
         }
     }
 

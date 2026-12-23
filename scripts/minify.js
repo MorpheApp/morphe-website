@@ -41,13 +41,6 @@ const JS_OPTIONS = {
 };
 
 /**
- * Get file size in KB
- */
-function getFileSizeKB(filePath) {
-  return (fs.statSync(filePath).size / 1024).toFixed(2);
-}
-
-/**
  * Recursively get all files in directory
  */
 function getAllFiles(dir, fileList = []) {
@@ -73,76 +66,51 @@ function getAllFiles(dir, fileList = []) {
  * Check if file should be minified
  */
 function shouldMinify(filePath) {
-  const ext = path.extname(filePath);
   const basename = path.basename(filePath);
 
   if (EXCLUDED_FILES.includes(basename)) {
     return false;
   }
 
-  return ['.html', '.js', '.css'].includes(ext);
+  return path.extname(filePath) in MINIFIERS;
 }
 
 /**
- * Minify HTML file
+ * Minify CSS: comments and whitespace only, so no rule can be dropped or rewritten
  */
-async function minifyHTMLFile(filePath) {
-  try {
-    const content = fs.readFileSync(filePath, 'utf8');
-    const originalSize = Buffer.byteLength(content, 'utf8');
-
-    const minified = await minifyHTML(content, HTML_OPTIONS);
-    const minifiedSize = Buffer.byteLength(minified, 'utf8');
-
-    fs.writeFileSync(filePath, minified, 'utf8');
-
-    const savings = ((1 - minifiedSize / originalSize) * 100).toFixed(1);
-    const originalKB = (originalSize / 1024).toFixed(2);
-    const minifiedKB = (minifiedSize / 1024).toFixed(2);
-
-    console.log(`✓ ${path.relative(PUBLIC_DIR, filePath)}`);
-    console.log(`  ${originalKB} KB → ${minifiedKB} KB (${savings}% smaller)`);
-  } catch (error) {
-    console.error(`✗ ${path.relative(PUBLIC_DIR, filePath)}:`, error.message);
-  }
+function minifyCSS(content) {
+  return content
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/\s+/g, ' ')
+    .replace(/ ?([{};]) ?/g, '$1')
+    .trim();
 }
 
-/**
- * Minify JavaScript file
- */
-async function minifyJSFile(filePath) {
-  try {
-    const content = fs.readFileSync(filePath, 'utf8');
-    const originalSize = Buffer.byteLength(content, 'utf8');
-
-    const result = await minifyJS(content, JS_OPTIONS);
-
-    if (result.code) {
-      const minifiedSize = Buffer.byteLength(result.code, 'utf8');
-      fs.writeFileSync(filePath, result.code, 'utf8');
-
-      const savings = ((1 - minifiedSize / originalSize) * 100).toFixed(1);
-      const originalKB = (originalSize / 1024).toFixed(2);
-      const minifiedKB = (minifiedSize / 1024).toFixed(2);
-
-      console.log(`✓ ${path.relative(PUBLIC_DIR, filePath)}`);
-      console.log(`  ${originalKB} KB → ${minifiedKB} KB (${savings}% smaller)`);
-    }
-  } catch (error) {
-    console.error(`✗ ${path.relative(PUBLIC_DIR, filePath)}:`, error.message);
-  }
-}
+const MINIFIERS = {
+  '.html': content => minifyHTML(content, HTML_OPTIONS),
+  '.css': minifyCSS,
+  '.js': async content => (await minifyJS(content, JS_OPTIONS)).code
+};
 
 /**
  * Minify single file
  */
 async function minifyFile(filePath) {
-  const ext = path.extname(filePath);
+  try {
+    const content = fs.readFileSync(filePath, 'utf8');
+    const minified = await MINIFIERS[path.extname(filePath)](content);
+    if (!minified) return;
 
-  if (ext === '.html' || ext === '.css') {
-    await minifyHTMLFile(filePath);
-  } else if (ext === '.js') {
-    await minifyJSFile(filePath);
+    fs.writeFileSync(filePath, minified, 'utf8');
+
+    const originalSize = Buffer.byteLength(content, 'utf8');
+    const minifiedSize = Buffer.byteLength(minified, 'utf8');
+    const savings = ((1 - minifiedSize / originalSize) * 100).toFixed(1);
+
+    console.log(`✓ ${path.relative(PUBLIC_DIR, filePath)}`);
+    console.log(`  ${(originalSize / 1024).toFixed(2)} KB → ${(minifiedSize / 1024).toFixed(2)} KB (${savings}% smaller)`);
+  } catch (error) {
+    console.error(`✗ ${path.relative(PUBLIC_DIR, filePath)}:`, error.message);
   }
 }
 
