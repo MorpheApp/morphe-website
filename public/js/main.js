@@ -34,8 +34,8 @@ document.addEventListener('DOMContentLoaded', function() {
     if (!toggle || !panel) return;
 
     toggle.addEventListener('click', function() {
-        panel.hidden = !panel.hidden;
-        toggle.setAttribute('aria-expanded', String(!panel.hidden));
+        const open = panel.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(open));
     });
 });
 

@@ -110,58 +110,60 @@
                     <span class="material-symbols-rounded arrow">expand_more</span>
                 </button>
             </div>
-            <div class="desktop-expandable microg-variants" id="microg-variants" hidden>
-                <div class="desktop-expandable__content">
-                    <p class="microg-variants__note" data-i18n="microg.variants-hint">Not sure which one to choose? Choose Universal.</p>
-                    <div class="desktop-option microg-variant">
-                        <div class="microg-variant__info">
-                            <div class="desktop-option__title">ARM64 <bdi class="microg-variant__size">MICROG_SIZE_ARM64</bdi></div>
-                            <p class="desktop-option__desc" data-i18n="microg.variants-arm64-desc">For most modern phones</p>
+            <div class="microg-variants" id="microg-variants">
+                <div class="desktop-expandable">
+                    <div class="desktop-expandable__content">
+                        <p class="desktop-option__desc microg-variants__note" data-i18n="microg.variants-hint">Not sure which one to choose? Choose Universal.</p>
+                        <div class="microg-variant">
+                            <div class="microg-variant__info">
+                                <div class="desktop-option__title">ARM64 <bdi class="microg-variant__size">MICROG_SIZE_ARM64</bdi></div>
+                                <p class="desktop-option__desc" data-i18n="microg.variants-arm64-desc">For most modern phones</p>
+                            </div>
+                            <div class="microg-variant__buttons">
+                                <a href="MICROG_APK_TEMPLATE-icon-arm64-v8a.apk" class="btn btn-secondary" data-umami-event="Download MicroG ARM64 Click">
+                                    <span class="material-symbols-rounded">download</span>
+                                    <span data-i18n="microg.variants-icon">With icon</span>
+                                </a>
+                                <a href="MICROG_APK_TEMPLATE-noicon-arm64-v8a.apk" class="btn btn-secondary" data-umami-event="Download MicroG ARM64 No Icon Click">
+                                    <span class="material-symbols-rounded">download</span>
+                                    <span data-i18n="microg.variants-noicon">Without icon</span>
+                                </a>
+                            </div>
                         </div>
-                        <div class="microg-variant__buttons">
-                            <a href="MICROG_APK_TEMPLATE-icon-arm64-v8a.apk" class="btn btn-secondary" data-umami-event="Download MicroG ARM64 Click">
-                                <span class="material-symbols-rounded">download</span>
-                                <span data-i18n="microg.variants-icon">With icon</span>
-                            </a>
-                            <a href="MICROG_APK_TEMPLATE-noicon-arm64-v8a.apk" class="btn btn-secondary" data-umami-event="Download MicroG ARM64 No Icon Click">
-                                <span class="material-symbols-rounded">download</span>
-                                <span data-i18n="microg.variants-noicon">Without icon</span>
-                            </a>
+                        <div class="microg-variant">
+                            <div class="microg-variant__info">
+                                <div class="desktop-option__title">ARMv7 <bdi class="microg-variant__size">MICROG_SIZE_ARMV7</bdi></div>
+                                <p class="desktop-option__desc" data-i18n="microg.variants-armv7-desc">For older 32-bit phones</p>
+                            </div>
+                            <div class="microg-variant__buttons">
+                                <a href="MICROG_APK_TEMPLATE-icon-armeabi-v7a.apk" class="btn btn-secondary" data-umami-event="Download MicroG ARMV7 Click">
+                                    <span class="material-symbols-rounded">download</span>
+                                    <span data-i18n="microg.variants-icon">With icon</span>
+                                </a>
+                                <a href="MICROG_APK_TEMPLATE-noicon-armeabi-v7a.apk" class="btn btn-secondary" data-umami-event="Download MicroG ARMV7 No Icon Click">
+                                    <span class="material-symbols-rounded">download</span>
+                                    <span data-i18n="microg.variants-noicon">Without icon</span>
+                                </a>
+                            </div>
                         </div>
+                        <div class="microg-variant">
+                            <div class="microg-variant__info">
+                                <div class="desktop-option__title"><span data-i18n="microg.variants-universal">Universal</span> <bdi class="microg-variant__size">MICROG_SIZE_UNIVERSAL</bdi></div>
+                                <p class="desktop-option__desc" data-i18n="microg.variants-universal-desc">For any device</p>
+                            </div>
+                            <div class="microg-variant__buttons">
+                                <a href="MICROG_APK_TEMPLATE.apk" class="btn btn-secondary" data-umami-event="Download MicroG UNIVERSAL Click">
+                                    <span class="material-symbols-rounded">download</span>
+                                    <span data-i18n="microg.variants-icon">With icon</span>
+                                </a>
+                                <a href="MICROG_APK_TEMPLATE-noicon.apk" class="btn btn-secondary" data-umami-event="Download MicroG UNIVERSAL No Icon Click">
+                                    <span class="material-symbols-rounded">download</span>
+                                    <span data-i18n="microg.variants-noicon">Without icon</span>
+                                </a>
+                            </div>
+                        </div>
+                        <p class="desktop-option__desc microg-variants__note" data-i18n="microg.variants-note">The version without an icon works the same, but is not shown in the app launcher.</p>
                     </div>
-                    <div class="desktop-option microg-variant">
-                        <div class="microg-variant__info">
-                            <div class="desktop-option__title">ARMv7 <bdi class="microg-variant__size">MICROG_SIZE_ARMV7</bdi></div>
-                            <p class="desktop-option__desc" data-i18n="microg.variants-armv7-desc">For older 32-bit phones</p>
-                        </div>
-                        <div class="microg-variant__buttons">
-                            <a href="MICROG_APK_TEMPLATE-icon-armeabi-v7a.apk" class="btn btn-secondary" data-umami-event="Download MicroG ARMV7 Click">
-                                <span class="material-symbols-rounded">download</span>
-                                <span data-i18n="microg.variants-icon">With icon</span>
-                            </a>
-                            <a href="MICROG_APK_TEMPLATE-noicon-armeabi-v7a.apk" class="btn btn-secondary" data-umami-event="Download MicroG ARMV7 No Icon Click">
-                                <span class="material-symbols-rounded">download</span>
-                                <span data-i18n="microg.variants-noicon">Without icon</span>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="desktop-option microg-variant">
-                        <div class="microg-variant__info">
-                            <div class="desktop-option__title"><span data-i18n="microg.variants-universal">Universal</span> <bdi class="microg-variant__size">MICROG_SIZE_UNIVERSAL</bdi></div>
-                            <p class="desktop-option__desc" data-i18n="microg.variants-universal-desc">For any device</p>
-                        </div>
-                        <div class="microg-variant__buttons">
-                            <a href="MICROG_APK_TEMPLATE.apk" class="btn btn-secondary" data-umami-event="Download MicroG UNIVERSAL Click">
-                                <span class="material-symbols-rounded">download</span>
-                                <span data-i18n="microg.variants-icon">With icon</span>
-                            </a>
-                            <a href="MICROG_APK_TEMPLATE-noicon.apk" class="btn btn-secondary" data-umami-event="Download MicroG UNIVERSAL No Icon Click">
-                                <span class="material-symbols-rounded">download</span>
-                                <span data-i18n="microg.variants-noicon">Without icon</span>
-                            </a>
-                        </div>
-                    </div>
-                    <p class="microg-variants__note" data-i18n="microg.variants-note">The version without an icon works the same, but is not shown in the app launcher.</p>
                 </div>
             </div>
         </div>

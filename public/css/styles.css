@@ -2113,13 +2113,15 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
     display: none;
 }
 
-.desktop-expandable summary .arrow {
-    margin-left: auto;
+.desktop-expandable summary .arrow,
+.microg-variants-toggle .arrow {
+    margin-inline-start: auto;
     font-size: 20px;
     transition: transform 0.4s var(--spring);
 }
 
-.desktop-expandable[open]:not(.is-closing) summary .arrow {
+.desktop-expandable[open]:not(.is-closing) summary .arrow,
+.microg-variants-toggle[aria-expanded="true"] .arrow {
     transform: rotate(180deg);
 }
 
@@ -2166,26 +2168,39 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
     white-space: normal;
 }
 
-.microg-variants-toggle .arrow {
-    margin-inline-start: auto;
-    font-size: 20px;
-    transition: transform 0.4s var(--spring);
-}
-
-.microg-variants-toggle[aria-expanded="true"] .arrow {
-    transform: rotate(180deg);
-}
-
 .microg-variants {
+    display: grid;
+    grid-template-rows: 0fr;
     width: 100%;
     max-width: 560px;
+    /* Closed, it takes no room: neither the gap of the hero nor its own border */
+    margin-top: calc(-1 * var(--spacing-lg) - 2px);
+    opacity: 0;
+    visibility: hidden;
+    transition: grid-template-rows 0.4s var(--ease-emph), margin-top 0.4s var(--ease-emph),
+        opacity 0.3s ease, visibility 0.4s;
+}
+
+.microg-variants.open {
+    grid-template-rows: 1fr;
+    margin-top: 0;
+    opacity: 1;
+    visibility: visible;
+}
+
+.microg-variants .desktop-expandable {
+    min-height: 0;
     margin-bottom: 0;
+}
+
+/* The line under a summary, which this panel has none of */
+.microg-variants .desktop-expandable__content {
+    border-top: none;
 }
 
 .microg-variant {
     display: flex;
     align-items: center;
-    justify-content: space-between;
     flex-wrap: wrap;
     gap: var(--spacing-sm) var(--spacing-md);
     padding: var(--spacing-md) 0;
@@ -2201,7 +2216,7 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
     flex: 1 1 180px;
 }
 
-.microg-variant .desktop-option__desc {
+.microg-variants .desktop-option__desc {
     margin-bottom: 0;
 }
 
@@ -2228,9 +2243,6 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
 
 .microg-variants__note {
     margin-top: var(--spacing-md);
-    font-size: 0.85rem;
-    line-height: 1.5;
-    color: var(--text-secondary);
 }
 
 .steps-card ol {
