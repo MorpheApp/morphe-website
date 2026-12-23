@@ -57,7 +57,7 @@ html:not(.i18n-loading) body {
 .lang-trigger .material-symbols-rounded { font-size: 18px; }
 
 .lang-trigger .arrow {
-    margin-inline-start: auto;
+    margin-left: auto;
     transition: transform 0.35s var(--spring);
 }
 
@@ -2567,10 +2567,6 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
     text-align: right;
 }
 
-[dir="rtl"] .hero-btn .btn-text {
-    align-items: flex-end;
-}
-
 [dir="rtl"] .feature-card,
 [dir="rtl"] .community-card,
 [dir="rtl"] .testimonial-card,
@@ -2594,6 +2590,7 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
 }
 
 /* Icons are always laid out left to right, so logical margins do not flip for them */
+[dir="rtl"] .lang-trigger .arrow,
 [dir="rtl"] .desktop-expandable summary .arrow,
 [dir="rtl"] .microg-variants-toggle .arrow {
     margin-left: 0;
@@ -3014,6 +3011,11 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
         flex-wrap: wrap;
         justify-content: center;
         row-gap: 0.35rem;
+    }
+
+    /* A long label wraps inside the button instead of pushing the arrow to its own line */
+    .hero-buttons .microg-variants-toggle {
+        flex-wrap: nowrap;
     }
 
     .hero-buttons .btn img {

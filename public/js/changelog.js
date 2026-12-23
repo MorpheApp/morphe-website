@@ -266,6 +266,8 @@
                 '<p style="margin-top: var(--spacing-sm); font-size: 0.875rem; color: var(--text-tertiary);" ' +
                 'data-i18n="changelog.no-results-hint">Try adjusting your filters or show pre-releases.</p>';
             content.appendChild(noResults);
+            // Added after the page was translated, unless i18n is still loading and gets to it later
+            if (window.i18n?.translations?.changelog) window.i18n.applyTranslations();
         }
     }
 
