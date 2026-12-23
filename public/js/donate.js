@@ -149,19 +149,13 @@
 
         // Sort Mega Supporters by total donations (most ever)
         megaSupporters.sort(function (a, b) {
-            var valA = (a.totalDonations && a.totalDonations.value) || 0;
-            var valB = (b.totalDonations && b.totalDonations.value) || 0;
-            return valB - valA;
+            return b.totalDonations.value - a.totalDonations.value;
         });
 
         // Sort all other backers strictly by total donations
         otherBackers.sort(function (a, b) {
-            var valA = (a.totalDonations && a.totalDonations.value) || 0;
-            var valB = (b.totalDonations && b.totalDonations.value) || 0;
-
-            if (valB !== valA) {
-                return valB - valA;
-            }
+            var difference = b.totalDonations.value - a.totalDonations.value;
+            if (difference !== 0) return difference;
 
             // Secondary sort: Longest donating (Oldest first)
             var dateA = new Date(a.createdAt || 0);
@@ -183,15 +177,14 @@
 
         allBackers.forEach(function (node) {
             var account = node.account;
-            var isMega = node.isMega;
             var displayName = (account.name && account.name.trim()) || 'Backer';
 
             var a = document.createElement('a');
-            a.href      = isMega && account.website ? account.website : ('https://opencollective.com/' + (account.slug || ''));
+            a.href      = 'https://opencollective.com/' + (account.slug || '');
             a.target    = '_blank';
             a.rel       = 'noopener noreferrer';
-            a.className = isMega ? 'donate-avatar donate-avatar-mega' : 'donate-avatar';
-            a.title     = (isMega ? 'Mega Supporter: ' : 'Backer: ') + displayName;
+            a.className = 'donate-avatar';
+            a.title     = 'Backer: ' + displayName;
 
             if (account.imageUrl && hasOwnAvatar(account.imageUrl)) {
                 var img     = document.createElement('img');
@@ -230,6 +223,13 @@
         return /\/[0-9a-f]{6,}\/avatar\//i.test(url);
     }
 
+    function symbol(name) {
+        var icon = document.createElement('span');
+        icon.className = 'material-symbols-rounded';
+        icon.textContent = name;
+        return icon;
+    }
+
     var ANONYMOUS = /^(guest|incognito|anonymous|backer|)$/i;
     var TINTS = 6;
 
@@ -242,10 +242,7 @@
         for (var i = 0; i < key.length; i++) hash = (hash * 31 + key.charCodeAt(i)) >>> 0;
         el.classList.add('donate-avatar-placeholder', 'tint-' + (hash % TINTS));
         if (ANONYMOUS.test(clean)) {
-            var heart = document.createElement('span');
-            heart.className = 'material-symbols-rounded';
-            heart.textContent = 'favorite';
-            el.appendChild(heart);
+            el.appendChild(symbol('favorite'));
         } else {
             var initial = document.createElement('span');
             initial.textContent = clean[0].toUpperCase();
@@ -282,10 +279,7 @@
                 img.onerror = function () { this.remove(); face.textContent = name[0].toUpperCase(); };
                 face.appendChild(img);
             } else if (ANONYMOUS.test(name)) {
-                var heart = document.createElement('span');
-                heart.className = 'material-symbols-rounded';
-                heart.textContent = 'favorite';
-                face.appendChild(heart);
+                face.appendChild(symbol('favorite'));
             } else {
                 face.textContent = name[0].toUpperCase();
             }
@@ -296,7 +290,7 @@
 
             var badge = document.createElement('span');
             badge.className = 'spotlight-badge';
-            badge.innerHTML = '<span class="material-symbols-rounded">emoji_events</span>';
+            badge.appendChild(symbol('emoji_events'));
             var badgeText = document.createElement('span');
             badgeText.setAttribute('data-i18n', 'donate.tier3-name');
             badgeText.textContent = label;
@@ -315,15 +309,14 @@
                 var date = new Date(node.createdAt);
                 var text = isNaN(date) ? '' : new Intl.DateTimeFormat(lang, { month: 'short', year: 'numeric' }).format(date);
                 if (text) {
-                    since.innerHTML = '<span class="material-symbols-rounded">favorite</span>';
+                    since.appendChild(symbol('favorite'));
                     since.appendChild(document.createTextNode(text));
                     info.appendChild(since);
                 }
             }
 
-            var go = document.createElement('span');
-            go.className = 'material-symbols-rounded spotlight-go';
-            go.textContent = 'open_in_new';
+            var go = symbol('open_in_new');
+            go.classList.add('spotlight-go');
 
             card.appendChild(ring);
             card.appendChild(info);

@@ -120,9 +120,6 @@
             noResults.classList.toggle('hidden', totalVisible > 0 || query === '');
         }
 
-        // Toggle clear button
-        if (clearButton) {
-        }
     }
 
     if (searchInput) {

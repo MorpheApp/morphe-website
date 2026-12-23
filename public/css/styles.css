@@ -57,7 +57,7 @@ html:not(.i18n-loading) body {
 .lang-trigger .material-symbols-rounded { font-size: 18px; }
 
 .lang-trigger .arrow {
-    margin-inline-start: auto;
+    margin-left: auto;
     transition: transform 0.35s var(--spring);
 }
 
@@ -405,6 +405,11 @@ body.is-mobile-detected .hero-btn-desktop {
     box-shadow: var(--shadow-sm);
 }
 
+a.feature-card {
+    color: inherit;
+    text-decoration: none;
+}
+
 @media (hover: hover) and (pointer: fine) {
     .feature-card:hover,
     .community-card:hover,
@@ -472,12 +477,11 @@ body.is-mobile-detected .hero-btn-desktop {
 }
 
 .testimonials-grid {
-    touch-action: pan-y;
-}
-
-.testimonials-grid {
     display: flex;
     gap: var(--spacing-xl);
+    touch-action: pan-y;
+    user-select: none;
+    cursor: grab;
 }
 
 .testimonials-grid
@@ -646,11 +650,6 @@ body.is-mobile-detected .hero-btn-desktop {
 .star {
     color: #fbbf24;
     font-size: 1rem;
-}
-
-.testimonials-grid {
-    user-select: none;
-    cursor: grab;
 }
 
 /* FAQ Section */
@@ -1230,28 +1229,6 @@ body.is-mobile-detected .hero-btn-desktop {
     font-size: 1.125rem;
 }
 
-.donate-page .donate-hero-card {
-    padding: var(--spacing-xl);
-    gap: var(--spacing-xl);
-}
-
-.donate-page .donate-hero-icon {
-    width: 60px;
-    height: 60px;
-}
-
-.donate-page .donate-hero-icon .material-symbols-rounded {
-    font-size: 32px;
-}
-
-.donate-page .donate-hero-text h2 {
-    font-size: 1.5rem;
-}
-
-.donate-page .donate-hero-text p {
-    font-size: 0.9375rem;
-}
-
 /* Donate Page */
 .donate {
     background: var(--bg-section);
@@ -1297,10 +1274,10 @@ body.is-mobile-detected .hero-btn-desktop {
     overflow: hidden;
     background: var(--gradient-primary);
     border-radius: var(--radius-2xl);
-    padding: var(--spacing-3xl);
+    padding: var(--spacing-xl);
     display: flex;
     align-items: center;
-    gap: var(--spacing-2xl);
+    gap: var(--spacing-xl);
     box-shadow: var(--shadow-xl);
 }
 
@@ -1316,8 +1293,8 @@ body.is-mobile-detected .hero-btn-desktop {
 
 .donate-hero-icon {
     flex-shrink: 0;
-    width: 80px;
-    height: 80px;
+    width: 60px;
+    height: 60px;
     border-radius: var(--radius-xl);
     background: rgba(255,255,255,0.18);
     backdrop-filter: blur(8px);
@@ -1328,7 +1305,7 @@ body.is-mobile-detected .hero-btn-desktop {
 }
 
 .donate-hero-icon .material-symbols-rounded {
-    font-size: 40px;
+    font-size: 32px;
     color: white;
     font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 40;
 }
@@ -1339,7 +1316,7 @@ body.is-mobile-detected .hero-btn-desktop {
 }
 
 .donate-hero-text h2 {
-    font-size: 1.75rem;
+    font-size: 1.5rem;
     font-weight: 800;
     color: white;
     line-height: 1.2;
@@ -1349,7 +1326,7 @@ body.is-mobile-detected .hero-btn-desktop {
 
 .donate-hero-text p {
     color: rgba(255,255,255,0.82);
-    font-size: 1rem;
+    font-size: 0.9375rem;
     line-height: 1.6;
     max-width: 500px;
 }
@@ -2057,41 +2034,12 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
     }
 }
 
-.or-divider {
-    display: flex;
-    align-items: center;
-    gap: var(--spacing-md);
-    margin-bottom: var(--spacing-xl);
-    color: var(--text-tertiary);
-    font-size: 0.75rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-}
-
-.or-divider::before,
-.or-divider::after {
-    content: '';
-    flex: 1;
-    height: 1px;
-    background: var(--border);
-}
-
-.steps-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-xl);
-    padding: var(--spacing-lg);
-    margin-bottom: var(--spacing-xl);
-    text-align: left;
-}
-
 .desktop-expandable {
     background: var(--bg-card);
     border: 1px solid var(--border);
     border-radius: var(--radius-xl);
     margin-bottom: var(--spacing-xl);
-    text-align: left;
+    text-align: start;
     overflow: hidden;
 }
 
@@ -2113,13 +2061,15 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
     display: none;
 }
 
-.desktop-expandable summary .arrow {
+.desktop-expandable summary .arrow,
+.microg-variants-toggle .arrow {
     margin-left: auto;
     font-size: 20px;
     transition: transform 0.4s var(--spring);
 }
 
-.desktop-expandable[open]:not(.is-closing) summary .arrow {
+.desktop-expandable[open]:not(.is-closing) summary .arrow,
+.microg-variants-toggle[aria-expanded="true"] .arrow {
     transform: rotate(180deg);
 }
 
@@ -2162,27 +2112,85 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
     margin-bottom: var(--spacing-md);
 }
 
-.steps-card ol {
-    margin: 0;
-    padding-left: 1.25rem;
+.microg-variants-toggle .btn-title {
+    white-space: normal;
+}
+
+.microg-variants {
+    display: grid;
+    grid-template-rows: 0fr;
+    width: 100%;
+    max-width: 560px;
+    /* Closed, it takes no room: neither the gap of the hero nor its own border */
+    margin-top: calc(-1 * var(--spacing-lg) - 2px);
+    opacity: 0;
+    visibility: hidden;
+    transition: grid-template-rows 0.4s var(--ease-emph), margin-top 0.4s var(--ease-emph),
+        opacity 0.3s ease, visibility 0.4s;
+}
+
+.microg-variants.open {
+    grid-template-rows: 1fr;
+    margin-top: 0;
+    opacity: 1;
+    visibility: visible;
+}
+
+.microg-variants .desktop-expandable {
+    min-height: 0;
+    margin-bottom: 0;
+}
+
+/* The line under a summary, which this panel has none of */
+.microg-variants .desktop-expandable__content {
+    border-top: none;
+}
+
+.microg-variant {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm) var(--spacing-md);
+    padding: var(--spacing-md) 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.microg-variant .desktop-option__title {
+    margin-bottom: 0.125rem;
+}
+
+/* Longer descriptions wrap beside the buttons; only narrow screens move the buttons below */
+.microg-variant__info {
+    flex: 1 1 180px;
+}
+
+.microg-variants .desktop-option__desc {
+    margin-bottom: 0;
+}
+
+.microg-variant__size {
+    font-weight: 400;
     color: var(--text-secondary);
-    line-height: 2;
 }
 
-.steps-card li {
-    font-size: 0.9rem;
+.microg-variant__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-xs);
 }
 
-.steps-card a {
-    color: var(--primary-teal);
-    text-decoration: none;
-    font-weight: 600;
+.microg-variant__buttons .btn {
+    padding: var(--spacing-xs) var(--spacing-md);
+    font-size: 0.85rem;
+    gap: 0.375rem;
 }
 
-@media (hover: hover) and (pointer: fine) {
-    .steps-card a:hover {
-        text-decoration: underline;
-    }
+.microg-variant__buttons .material-symbols-rounded {
+    font-size: 18px;
+}
+
+.microg-variants__note {
+    margin-top: var(--spacing-md);
 }
 
 /* Footer */
@@ -2260,6 +2268,10 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
 }
 
 /* Language Selector */
+.footer .lang-dropdown {
+    width: 100%;
+}
+
 .language-selector-container {
     display: flex;
     flex-direction: column;
@@ -2300,7 +2312,6 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
 @media (max-width: 768px) {
     .hero-title {
         font-size: 2.5rem;
-        white-space: normal;
     }
 
     .hero-description {
@@ -2327,22 +2338,11 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
     }
 
     .features-grid-cards {
-        grid-template-columns: repeat(2, 1fr);
         gap: var(--spacing-sm);
     }
 
     .feature-slide {
         padding: var(--spacing-md) var(--spacing-sm);
-    }
-
-    .feature-slide-icon {
-        width: 64px;
-        height: 64px;
-    }
-
-    .feature-slide-icon
-    .material-symbols-rounded {
-        font-size: 32px;
     }
 
     .section-title {
@@ -2367,8 +2367,6 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
     .donate-hero-card {
         flex-direction: column;
         text-align: center;
-        padding: var(--spacing-xl);
-        gap: var(--spacing-lg);
     }
 
     .donate-hero-text p {
@@ -2436,20 +2434,6 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
         font-size: 1rem;
     }
 
-    .changelog-hero {
-        text-align: center;
-        margin-bottom: var(--spacing-3xl);
-    }
-
-    .changelog-hero .hero-title {
-        margin-bottom: var(--spacing-md);
-    }
-
-    .changelog-hero .hero-description {
-        max-width: 600px;
-        margin: 0 auto;
-    }
-
     .show-more-text {
         font-size: 1rem;
         margin-bottom: var(--spacing-md);
@@ -2461,7 +2445,6 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
 @media (max-width: 480px) {
     .hero-title {
         font-size: 2rem;
-        white-space: normal;
     }
 
     .why-strip {
@@ -2477,10 +2460,6 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
 
     .hero-buttons {
         flex-direction: column;
-    }
-
-    .feature-slide {
-        padding: var(--spacing-md) var(--spacing-sm);
     }
 
     .features-grid-cards,
@@ -2505,20 +2484,6 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
 
     .section-subtitle {
         font-size: 0.9375rem;
-    }
-
-    .changelog-hero {
-        text-align: center;
-        margin-bottom: var(--spacing-3xl);
-    }
-
-    .changelog-hero .hero-title {
-        margin-bottom: var(--spacing-md);
-    }
-
-    .changelog-hero .hero-description {
-        max-width: 600px;
-        margin: 0 auto;
     }
 
     .add-source-page {
@@ -2574,10 +2539,6 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
     }
 }
 
-html[data-theme] {
-    visibility: visible;
-}
-
 /* RTL Support */
 [dir="rtl"] body {
     text-align: right;
@@ -2606,10 +2567,6 @@ html[data-theme] {
     text-align: right;
 }
 
-[dir="rtl"] .hero-btn .btn-text {
-    align-items: flex-end;
-}
-
 [dir="rtl"] .feature-card,
 [dir="rtl"] .community-card,
 [dir="rtl"] .testimonial-card,
@@ -2632,6 +2589,14 @@ html[data-theme] {
     margin-right: 0;
 }
 
+/* Icons are always laid out left to right, so logical margins do not flip for them */
+[dir="rtl"] .lang-trigger .arrow,
+[dir="rtl"] .desktop-expandable summary .arrow,
+[dir="rtl"] .microg-variants-toggle .arrow {
+    margin-left: 0;
+    margin-right: auto;
+}
+
 [dir="rtl"] .carousel-button.prev {
     left: auto;
     right: var(--spacing-md);
@@ -2642,10 +2607,6 @@ html[data-theme] {
     left: var(--spacing-md);
 }
 
-[dir="rtl"] .carousel-button svg {
-    transform: rotate(180deg);
-}
-
 @media (max-width: 768px) {
     [dir="rtl"] .nav-links {
         margin: 0;
@@ -2654,7 +2615,6 @@ html[data-theme] {
 
 /* Theme specific: the white icons sit a little softer on dark cards */
 [data-theme="dark"] .community-icon-img {
-    filter: brightness(0) invert(1);
     opacity: 0.85;
 }
 
@@ -2951,12 +2911,6 @@ html[data-theme] {
     font-size: 20px;
 }
 
-@media (max-width: 600px) {
-    .donate-spotlight-card { gap: 0.85rem; padding: 0.95rem 1rem; }
-    .spotlight-ring { width: 62px; height: 62px; }
-    .spotlight-name { font-size: 1.1rem; }
-}
-
 /* Backers: count, thanks and placeholders */
 .donate-backers-count {
     height: 22px;
@@ -3032,6 +2986,17 @@ html[data-theme] {
 
     .donate-spotlight-card {
         grid-template-columns: auto minmax(0, 1fr);
+        gap: 0.85rem;
+        padding: 0.95rem 1rem;
+    }
+
+    .spotlight-ring {
+        width: 62px;
+        height: 62px;
+    }
+
+    .spotlight-name {
+        font-size: 1.1rem;
     }
 
     .donate-avatars {
@@ -3046,6 +3011,11 @@ html[data-theme] {
         flex-wrap: wrap;
         justify-content: center;
         row-gap: 0.35rem;
+    }
+
+    /* A long label wraps inside the button instead of pushing the arrow to its own line */
+    .hero-buttons .microg-variants-toggle {
+        flex-wrap: nowrap;
     }
 
     .hero-buttons .btn img {

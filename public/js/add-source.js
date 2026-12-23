@@ -183,14 +183,16 @@
         btnSuccessBack.setAttribute('data-i18n', 'add-source.go-back');
         // Translated with the rest of the page once i18n loads
         btnSuccessBack.textContent = 'Go back';
-        btnSuccessBack.addEventListener('click', function (e) {
-            // A cross-origin referrer is usually trimmed to its origin, so going back
-            // in history returns to the exact page when possible.
-            if (window.history.length > 1) {
-                e.preventDefault();
-                window.history.back();
-            }
-        });
+        btnSuccessBack.addEventListener('click', goBack);
+    }
+
+    // A cross-origin referrer is usually trimmed to its origin, so going back
+    // in history returns to the exact page when possible.
+    function goBack(e) {
+        if (window.history.length > 1) {
+            e.preventDefault();
+            window.history.back();
+        }
     }
 
     function show(id) {
@@ -275,12 +277,7 @@
             show('state-development');
             var btnDevBack = document.getElementById('btn-dev-back');
             if (btnDevBack && isFirstRender) {
-                btnDevBack.addEventListener('click', function (e) {
-                    if (window.history.length > 1) {
-                        e.preventDefault();
-                        window.history.back();
-                    }
-                });
+                btnDevBack.addEventListener('click', goBack);
             }
         } else if (isAndroid) {
             show('state-android');
@@ -345,55 +342,30 @@
         }
     }
 
-    var copyLinkBtn = document.getElementById('btn-copy-link');
-    if (copyLinkBtn) {
-        var copyLinkIcon = document.getElementById('copy-link-icon');
-        var copyLinkText = document.getElementById('copy-link-text');
-        var copyLinkTimer = null;
+    // A copy button confirms with a check mark and another label, then goes back to its own
+    function setupCopyButton(id, text, icon, label, doneLabel) {
+        var button = document.getElementById('btn-' + id);
+        if (!button) return;
+        var iconEl = document.getElementById(id + '-icon');
+        var textEl = document.getElementById(id + '-text');
+        var timer = null;
 
-        function showLinkCopied() {
-            if (copyLinkTimer) clearTimeout(copyLinkTimer);
-            copyLinkIcon.textContent = 'check';
-            copyLinkText.textContent = window.i18n
-                ? window.i18n.t('add-source.desktop-copy-link-done')
-                : 'Copied!';
-            copyLinkTimer = setTimeout(function () {
-                copyLinkIcon.textContent = 'content_copy';
-                copyLinkText.textContent = window.i18n
-                    ? window.i18n.t('add-source.desktop-copy-link')
-                    : 'Copy page link';
-            }, 1800);
+        function render(iconName, suffix, fallback) {
+            iconEl.textContent = iconName;
+            textEl.textContent = window.i18n ? window.i18n.t('add-source.desktop-' + id + suffix) : fallback;
         }
 
-        copyLinkBtn.addEventListener('click', function () {
-            copyToClipboard(window.location.href, showLinkCopied);
+        button.addEventListener('click', function () {
+            copyToClipboard(text, function () {
+                clearTimeout(timer);
+                render('check', '-done', doneLabel);
+                timer = setTimeout(function () { render(icon, '', label); }, 1800);
+            });
         });
     }
 
-    var copyRepoBtn = document.getElementById('btn-copy-repo');
-    if (copyRepoBtn) {
-        var copyRepoIcon = document.getElementById('copy-repo-icon');
-        var copyRepoText = document.getElementById('copy-repo-text');
-        var copyRepoTimer = null;
-
-        function showRepoCopied() {
-            if (copyRepoTimer) clearTimeout(copyRepoTimer);
-            copyRepoIcon.textContent = 'check';
-            copyRepoText.textContent = window.i18n
-                ? window.i18n.t('add-source.desktop-copy-repo-done')
-                : 'Copied repository URL!';
-            copyRepoTimer = setTimeout(function () {
-                copyRepoIcon.textContent = 'code';
-                copyRepoText.textContent = window.i18n
-                    ? window.i18n.t('add-source.desktop-copy-repo')
-                    : 'Copy repository URL';
-            }, 1800);
-        }
-
-        copyRepoBtn.addEventListener('click', function () {
-            copyToClipboard(url, showRepoCopied);
-        });
-    }
+    setupCopyButton('copy-link', window.location.href, 'content_copy', 'Copy page link', 'Copied!');
+    setupCopyButton('copy-repo', url, 'code', 'Copy repository URL', 'Copied repository URL!');
 
     // Smooth accordion animation for desktop expandable section
     var expandable = document.getElementById('desktop-expandable');
