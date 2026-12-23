@@ -2115,7 +2115,7 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
 
 .desktop-expandable summary .arrow,
 .microg-variants-toggle .arrow {
-    margin-inline-start: auto;
+    margin-left: auto;
     font-size: 20px;
     transition: transform 0.4s var(--spring);
 }
@@ -2713,6 +2713,13 @@ html[data-theme] {
 [dir="rtl"] .feature-slide-icon {
     margin-left: auto;
     margin-right: 0;
+}
+
+/* Icons are always laid out left to right, so logical margins do not flip for them */
+[dir="rtl"] .desktop-expandable summary .arrow,
+[dir="rtl"] .microg-variants-toggle .arrow {
+    margin-left: 0;
+    margin-right: auto;
 }
 
 [dir="rtl"] .carousel-button.prev {
