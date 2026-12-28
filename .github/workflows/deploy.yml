@@ -108,7 +108,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          MICROG_BUILD_GRADLE_URL="https://raw.githubusercontent.com/MorpheApp/MicroG-RE/refs/heads/main/build.gradle"
+          MICROG_BUILD_GRADLE_URL="https://raw.githubusercontent.com/MorpheApp/morphe-microg/refs/heads/main/build.gradle"
           # parse out: def ourGmsVersionName = "x.x.x"
           VERSION=$(curl -s $MICROG_BUILD_GRADLE_URL | grep -E '^\s*def ourGmsVersionName\s*=\s*"[0-9.]+(-dev[^"]*)?"' | head -n 1 | cut -d '=' -f 2 | tr -d " '\"[:space:]")
           if [ -z "$VERSION" ]; then
@@ -121,9 +121,9 @@ jobs:
             echo "SKIP_DEPLOY=true" >> "$GITHUB_ENV"
             exit 0
           fi
-          # Every variant is named after this, see release.yml of MicroG-RE
-          APK_URL="https://github.com/MorpheApp/MicroG-RE/releases/download/$VERSION/microg-$VERSION"
-          ASSETS=$(gh release view "$VERSION" --repo MorpheApp/MicroG-RE --json assets)
+          # Every variant is named after this, see release.yml of morphe-microg
+          APK_URL="https://github.com/MorpheApp/morphe-microg/releases/download/$VERSION/microg-$VERSION"
+          ASSETS=$(gh release view "$VERSION" --repo MorpheApp/morphe-microg --json assets)
 
           # The variants with and without an icon are the same size
           size_of() {
