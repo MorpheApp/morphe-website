@@ -54,6 +54,7 @@ document.addEventListener('DOMContentLoaded', function() {
         '.changelog-filters',
         '.donate-tiers-header',
         '.donate-backers',
+        '.contributors-card',
         '.community-card',
         // App Features — animate the tab bar and the panel wrapper as single units
         // (internals are managed by app-features.js carousel, don't touch them)
