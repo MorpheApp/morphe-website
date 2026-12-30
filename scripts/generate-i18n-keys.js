@@ -11,7 +11,6 @@
 
 const fs = require('fs');
 const path = require('path');
-const glob = require('glob');
 
 // Configuration
 const HTML_DIR = 'public';
@@ -59,7 +58,7 @@ function loadSupportedLocales() {
  */
 function extractKeys() {
   const keys = new Map();
-  const htmlFiles = glob.sync(`${HTML_DIR}/**/*.html`);
+  const htmlFiles = fs.globSync(`${HTML_DIR}/**/*.html`);
 
   console.log(`Found ${htmlFiles.length} HTML files`);
 

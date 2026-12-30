@@ -12,9 +12,7 @@
     "inline": "node scripts/inline.js"
   },
   "devDependencies": {
-    "glob": "^15.0.10",
     "marked": "^18.4.4",
-    "terser": "^5.51.4",
-    "web-resource-inliner": "^9.0.0"
+    "terser": "^5.51.4"
   }
 }

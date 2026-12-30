@@ -1,63 +1,56 @@
 #!/usr/bin/env node
-const inliner = require('web-resource-inliner');
-const fs = require('fs');
-const path = require('path');
-const glob = require('glob');
-
-const PUBLIC_DIR = path.join(__dirname, '../public');
-
-// Get all HTML files in public/
-const htmlFiles = glob.sync(path.join(PUBLIC_DIR, '*.html'));
 
 /**
- * Get file size in KB
+ * Inline small local scripts and images into the HTML files, to save requests
+ *
+ * Usage: node scripts/inline.js
  */
-function getFileSizeKB(filePath) {
-  return (fs.statSync(filePath).size / 1024).toFixed(2);
-}
 
-async function inlineFile(filePath) {
-  const originalSize = getFileSizeKB(filePath);
-  const content = fs.readFileSync(filePath, 'utf8');
+const fs = require('fs');
+const path = require('path');
 
-  return new Promise((resolve, reject) => {
-    inliner.html(
-      {
-        fileContent: content,
-        relativeTo: PUBLIC_DIR,
-        images: 4, // Images less than 4kb
-        scripts: 10, // Scripts less than 10kb
-        links: false,
-      },
-      (err, result) => {
-        if (err) {
-          console.error(`✗ Failed to inline ${filePath}:`, err.message);
-          reject(err);
-          return;
-        }
+const PUBLIC_DIR = path.join(__dirname, '../public');
+const MAX_SCRIPT_SIZE = 10000;
+const MAX_IMAGE_SIZE = 4000; // Encoded as a data URI
 
-        fs.writeFileSync(filePath, result, 'utf8');
-        const inlinedSize = getFileSizeKB(filePath);
-        const change = inlinedSize - originalSize;
-        const sign = change >= 0 ? '+' : '-';
-        const percent = ((inlinedSize - originalSize) / originalSize * 100).toFixed(1);
+const IMAGE_TYPES = {
+  '.svg': 'image/svg+xml',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.webp': 'image/webp'
+};
 
-        console.log(`✓ Inlined: ${filePath}`);
-        console.log(`  ${originalSize} KB → ${inlinedSize} KB (${sign}${Math.abs(change)} KB, ${sign}${percent}%)`);
+const isLocal = src => !/^(?:[a-z]+:|\/\/)/i.test(src);
+const readLocal = src => fs.readFileSync(path.join(PUBLIC_DIR, src));
 
-        resolve();
-      }
-    );
+function inlineScripts(html) {
+  return html.replace(/<script\b([^>]*?)\s+src="([^"]+)"([^>]*)><\/script>/gi, (tag, before, src, after) => {
+    if (!isLocal(src)) return tag;
+
+    const code = readLocal(src).toString();
+    if (code.length > MAX_SCRIPT_SIZE) return tag;
+
+    // A closing tag inside the code would end the script early
+    return `<script${before}${after}>${code.replace(/<\/script>/gi, '<\\/script>')}</script>`;
   });
 }
 
-(async () => {
-  for (const file of htmlFiles) {
-    try {
-      await inlineFile(file);
-    } catch (err) {
-      // Already logged; check the remaining files too, then fail the build
-      process.exitCode = 1;
-    }
-  }
-})();
+function inlineImages(html) {
+  return html.replace(/(<img\b[^>]*?\ssrc=")([^"]+)"/gi, (tag, start, src) => {
+    const type = IMAGE_TYPES[path.extname(src).toLowerCase()];
+    if (!isLocal(src) || !type) return tag;
+
+    const uri = `data:${type};base64,${readLocal(src).toString('base64')}`;
+    return uri.length > MAX_IMAGE_SIZE ? tag : `${start}${uri}"`;
+  });
+}
+
+for (const file of fs.readdirSync(PUBLIC_DIR).filter(name => name.endsWith('.html'))) {
+  const filePath = path.join(PUBLIC_DIR, file);
+  const html = fs.readFileSync(filePath, 'utf8');
+  // Images first: the code of an inlined script may contain <img> templates
+  const inlined = inlineScripts(inlineImages(html));
+
+  fs.writeFileSync(filePath, inlined, 'utf8');
+  console.log(`✓ ${file}: ${(html.length / 1024).toFixed(2)} KB → ${(inlined.length / 1024).toFixed(2)} KB`);
+}

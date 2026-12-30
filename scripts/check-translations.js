@@ -14,7 +14,6 @@
 
 const fs = require('fs');
 const path = require('path');
-const glob = require('glob');
 
 const LOCALES_DIR = 'public/locales';
 const HTML_DIR = 'public';
@@ -120,7 +119,7 @@ function getValue(obj, keyPath) {
  */
 function findHtmlRenderedKeys() {
   const keys = new Map();
-  const htmlFiles = glob.sync(`${HTML_DIR}/**/*.html`);
+  const htmlFiles = fs.globSync(`${HTML_DIR}/**/*.html`);
 
   htmlFiles.forEach(file => {
     const content = fs.readFileSync(file, 'utf8');
