@@ -20,6 +20,8 @@ const DESKTOP_REPO = repoUrlFromRaw(DESKTOP_URL);
 const MAX_MANAGER_RELEASES = 10;
 const MAX_PATCHES_RELEASES = 10;
 const MAX_DESKTOP_RELEASES = 10;
+// Per product. Enough for all pre-releases between two stable ones, older changes are in the stable notes
+const MAX_DEV_RELEASES = 30;
 
 const categoryConfig = {
     'features': { icon: 'auto_awesome', class: 'icon-added' },
@@ -304,7 +306,8 @@ async function generateChangelog() {
                 const dateCompare = new Date(b.date) - new Date(a.date);
                 if (dateCompare !== 0) return dateCompare;
                 return compareVersions(b.version, a.version);
-            });
+            })
+            .slice(0, MAX_DEV_RELEASES);
 
         return [...stable, ...dev];
     }
