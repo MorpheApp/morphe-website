@@ -82,10 +82,40 @@
         });
     }
 
-    function showEmpty(stateLoadId, stateEmptyId) {
-        var stateLoad  = document.getElementById(stateLoadId);
-        var stateEmpty = document.getElementById(stateEmptyId);
-        if (stateLoad)  stateLoad.hidden  = true;
+    // A few rows are enough; the rest sit behind the "+N" link to Open Collective
+    function avatarLimit() {
+        return window.matchMedia('(max-width: 600px)').matches ? 35 : 119;
+    }
+
+    // Placeholders in the place of the cards and avatars, so the page does not jump when they load
+    function showSkeleton() {
+        [
+            ['donate-spotlight', 'spotlight-skeleton', 3],
+            ['donate-avatars', 'donate-avatar', avatarLimit() + 1]
+        ].forEach(function (item) {
+            var box = document.getElementById(item[0]);
+            if (!box) return;
+            box.classList.add('donate-loading');
+            for (var i = 0; i < item[2]; i++) {
+                var placeholder = document.createElement('span');
+                placeholder.className = item[1] + ' donate-skeleton';
+                box.appendChild(placeholder);
+            }
+        });
+    }
+
+    function hideSkeleton() {
+        document.querySelectorAll('.donate-skeleton').forEach(function (el) { el.remove(); });
+        document.querySelectorAll('.donate-loading').forEach(function (el) { el.classList.remove('donate-loading'); });
+        var stateLoad = document.getElementById('donate-state-loading');
+        if (stateLoad) stateLoad.hidden = true;
+    }
+
+    function showEmpty() {
+        var spotlight  = document.getElementById('donate-spotlight');
+        var stateEmpty = document.getElementById('donate-state-empty');
+        hideSkeleton();
+        if (spotlight)  spotlight.hidden  = true;
         if (stateEmpty) stateEmpty.hidden = false;
     }
 
@@ -98,12 +128,11 @@
 
     function buildBackers(nodes, totalCount, recentTotals) {
         var container = document.getElementById('donate-avatars');
-        var stateLoad = document.getElementById('donate-state-loading');
         if (!container) return;
-        if (stateLoad) stateLoad.hidden = true;
+        hideSkeleton();
 
         if (!nodes || !Array.isArray(nodes) || nodes.length === 0) {
-            showEmpty('donate-state-loading', 'donate-state-empty');
+            showEmpty();
             return;
         }
 
@@ -139,7 +168,7 @@
         });
 
         if (aggregatedNodes.length === 0) {
-            showEmpty('donate-state-loading', 'donate-state-empty');
+            showEmpty();
             return;
         }
 
@@ -170,9 +199,7 @@
         }
 
         renderSpotlight(megaSupporters);
-        // A few rows are enough; the rest sit behind the "+N" link to Open Collective
-        var cap = window.matchMedia('(max-width: 600px)').matches ? 35 : 119;
-        var allBackers = otherBackers.slice(0, cap);
+        var allBackers = otherBackers.slice(0, avatarLimit());
         var hiddenBackers = otherBackers.length - allBackers.length;
 
         allBackers.forEach(function (node) {
@@ -253,7 +280,8 @@
     // Top supporters sit above the grid with their own card
     function renderSpotlight(nodes) {
         var box = document.getElementById('donate-spotlight');
-        if (!box || !nodes.length) return;
+        if (!box) return;
+        box.hidden = !nodes.length;
         var lang = (window.i18n && window.i18n.getCurrentLanguage && window.i18n.getCurrentLanguage()) || document.documentElement.lang || 'en';
         var label = (window.i18n && window.i18n.translate && window.i18n.translate('donate.tier3-name')) || 'Mega Supporter';
         if (label === 'donate.tier3-name') label = 'Mega Supporter';
@@ -323,13 +351,14 @@
             card.appendChild(go);
             box.appendChild(card);
         });
-        box.hidden = false;
     }
 
     function onFail(err) {
         console.error('Failed to load backers', err);
-        showEmpty('donate-state-loading', 'donate-state-empty');
+        showEmpty();
     }
+
+    showSkeleton();
 
     var membersRequest = fetchAll(
         membersQuery,
