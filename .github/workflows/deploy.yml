@@ -155,7 +155,8 @@ jobs:
       # Pull requests from forks have no access to the Cloudflare secrets, so they only test the build
       - name: Install Wrangler
         if: env.SKIP_DEPLOY != 'true' && github.event.pull_request.head.repo.fork != true
-        run: npm install -g wrangler
+        # Pinned, because it gets the Cloudflare token. Update the version by hand
+        run: npm install -g wrangler@4.177.0
 
       - name: Deploy with Wrangler
         if: env.SKIP_DEPLOY != 'true' && github.event.pull_request.head.repo.fork != true
