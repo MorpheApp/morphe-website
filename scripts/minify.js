@@ -8,24 +8,11 @@
 
 const fs = require('fs');
 const path = require('path');
-const { minify: minifyHTML } = require('html-minifier-terser');
 const { minify: minifyJS } = require('terser');
 
 const PUBLIC_DIR = 'public';
 const EXCLUDED_FILES = ['robots.txt', 'manifest.json', 'site.webmanifest'];
 const EXCLUDED_DIRS = ['locales']; // Don't minify JSON translation files
-
-// HTML minification options
-const HTML_OPTIONS = {
-  collapseWhitespace: true,
-  removeComments: true,
-  removeRedundantAttributes: true,
-  removeScriptTypeAttributes: true,
-  removeStyleLinkTypeAttributes: true,
-  minifyCSS: true,
-  minifyJS: true,
-  minifyURLs: true
-};
 
 // JavaScript minification options
 const JS_OPTIONS = {
@@ -86,8 +73,29 @@ function minifyCSS(content) {
     .trim();
 }
 
+// Comments, and elements whose whitespace is significant
+const HTML_BLOCKS = /(\s*<!--[\s\S]*?-->|<(?:script|style|pre|textarea)\b[\s\S]*?<\/(?:script|style|pre|textarea)>)/i;
+
+/**
+ * Minify HTML: comments, whitespace and inline scripts
+ */
+async function minifyHTML(content) {
+  const parts = await Promise.all(content.split(HTML_BLOCKS).map(async (part, index) => {
+    // split() puts the matched blocks at odd positions
+    if (index % 2 === 0) return part.replace(/\s+/g, ' ');
+    if (part.trimStart().startsWith('<!--')) return '';
+
+    const [, open, body, close] = part.match(/^(<[^>]*>)([\s\S]*)(<\/\w+>)$/);
+    if (/^<style/i.test(open)) return open + minifyCSS(body) + close;
+    if (/^<script/i.test(open) && body.trim()) return open + (await minifyJS(body, JS_OPTIONS)).code + close;
+    return part;
+  }));
+
+  return parts.join('').trim();
+}
+
 const MINIFIERS = {
-  '.html': content => minifyHTML(content, HTML_OPTIONS),
+  '.html': minifyHTML,
   '.css': minifyCSS,
   '.js': async content => (await minifyJS(content, JS_OPTIONS)).code
 };
