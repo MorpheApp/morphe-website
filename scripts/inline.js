@@ -56,7 +56,8 @@ async function inlineFile(filePath) {
     try {
       await inlineFile(file);
     } catch (err) {
-      // Already logged; continue
+      // Already logged; check the remaining files too, then fail the build
+      process.exitCode = 1;
     }
   }
 })();

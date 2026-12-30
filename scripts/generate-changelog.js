@@ -33,6 +33,12 @@ const categoryConfig = {
 function fetchUrl(url) {
     return new Promise((resolve, reject) => {
         https.get(url, (res) => {
+            if (res.statusCode !== 200) {
+                res.resume();
+                reject(new Error(`HTTP ${res.statusCode} fetching ${url}`));
+                return;
+            }
+
             let data = '';
             res.on('data', chunk => data += chunk);
             res.on('end', () => resolve(data));
@@ -278,6 +284,10 @@ async function generateChangelog() {
     const patchesVersions = parseChangelog(patchesMd, 'patches');
     const desktopVersions = parseChangelog(desktopMd, 'desktop');
 
+    if ([managerVersions, patchesVersions, desktopVersions].some(versions => versions.length === 0)) {
+        throw new Error('A changelog has no releases, its format may have changed');
+    }
+
     function limitStableWithDev(versions, maxStable) {
         const stable = versions
             .filter(v => !v.isDev)
@@ -333,4 +343,7 @@ async function generateChangelog() {
     console.log('✨ Changelog generated successfully!');
 }
 
-generateChangelog().catch(console.error);
+generateChangelog().catch(err => {
+    console.error('❌ Changelog generation failed:', err.message);
+    process.exit(1);
+});

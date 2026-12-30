@@ -119,6 +119,8 @@ async function minifyFile(filePath) {
     console.log(`  ${(originalSize / 1024).toFixed(2)} KB → ${(minifiedSize / 1024).toFixed(2)} KB (${savings}% smaller)`);
   } catch (error) {
     console.error(`✗ ${path.relative(PUBLIC_DIR, filePath)}:`, error.message);
+    // Check the remaining files too, then fail the build
+    process.exitCode = 1;
   }
 }
 
@@ -159,7 +161,10 @@ async function main() {
 
 // Run the script
 if (require.main === module) {
-  main().catch(console.error);
+  main().catch(error => {
+    console.error(error);
+    process.exit(1);
+  });
 }
 
 module.exports = { minifyFile, shouldMinify };
