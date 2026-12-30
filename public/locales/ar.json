@@ -34,7 +34,9 @@
     "why-3": "دعم المصادر المفتوحة",
     "why-3-desc": "الترجمة مساهمة قيّمة وذات أثر بالغ في عالم المصادر المفتوحة، ولا تتطلب منك أية خبرة برمجية",
     "why-4": "تلمّس أثر صنيعك",
-    "why-4-desc": "تُراجع ترجماتك وتُطرح ضمن الإصدارات الرسمية لـ Morphe، لتصل إلى أيدي المستخدمين في كل مكان"
+    "why-4-desc": "تُراجع ترجماتك وتُطرح ضمن الإصدارات الرسمية لـ Morphe، لتصل إلى أيدي المستخدمين في كل مكان",
+    "meta-description": "ساعد في ترجمة Morphe إلى لغتك. انضم إلى مجتمع المساهمين واجعل Morphe متاحًا في جميع أنحاء العالم",
+    "meta-title": "ساعد في ترجمة Morphe"
   },
   "analytics": {
     "title": "التحليلات",
@@ -60,14 +62,18 @@
     "feature2-title": "خصوصيتك في المقام الأول",
     "feature2-desc": "تطبيق MicroG هو إعادة بناء مفتوحة المصدر لخدمات Google، يحترم خصوصيتك ويقدم لك في الوقت عينه الوظائف الأساسية التي تحتاجها",
     "feature3-title": "تثبيت لمرة واحدة",
-    "feature3-desc": "ثبّت MicroG لمرة واحدة وسيعمل بتناغم مع جميع تطبيقات Morphe الخاصة بك. لا حاجة لإعادة التثبيت عند تحديث YouTube Morphe أو YT Music Morphe"
+    "feature3-desc": "ثبّت MicroG لمرة واحدة وسيعمل بتناغم مع جميع تطبيقات Morphe الخاصة بك. لا حاجة لإعادة التثبيت عند تحديث YouTube Morphe أو YT Music Morphe",
+    "meta-description": "نزّل أحدث إصدار APK من Morphe MicroG لتسجيل الدخول إلى YouTube و YouTube Music ودعم حساب Google والتشغيل السلس",
+    "meta-title": "تنزيل MicroG - Morphe"
   },
   "nav": {
     "faq": "الأسئلة الشائعة",
     "change-language": "تغيير اللغة",
     "theme-toggle": "تبديل المظهر",
     "menu-toggle": "تبديل القائمة",
-    "scroll-to-top": "العودة إلى الأعلى"
+    "scroll-to-top": "العودة إلى الأعلى",
+    "testimonial-previous": "الرأي السابق",
+    "testimonial-next": "الرأي التالي"
   },
   "hero": {
     "title": "ارتقِ بتجربة",
@@ -292,7 +298,9 @@
     "contributors-6-months": "آخر 6 أشهر",
     "contributors-3-months": "آخر 3 أشهر",
     "contributors-hint": "اختر شخصًا لمعرفة ما عمل عليه. الملخصات يكتبها الذكاء الاصطناعي استنادًا إلى الـ commits الخاصة به",
-    "contributors-commits": "الـ commits"
+    "contributors-commits": "الـ commits",
+    "meta-description": "ادعم Morphe بتبرّع وساعد في تمويل التطوير المستمر والتحديثات والمزايا الجديدة. مساهمتك تُبقي المشروع في نمو",
+    "meta-title": "ادعم Morphe - تبرّع"
   },
   "changelog": {
     "title": "ما الجديد",
@@ -307,7 +315,9 @@
     "view-desktop": "عرض إصدارات سطح المكتب",
     "view-patches": "عرض إصدارات التعديلات",
     "no-results": "لم يتم العثور على إصدارات تطابق عوامل التصفية الحالية",
-    "no-results-hint": "جرّب تعديل عوامل التصفية أو إظهار الإصدارات التجريبية"
+    "no-results-hint": "جرّب تعديل عوامل التصفية أو إظهار الإصدارات التجريبية",
+    "meta-description": "ما الجديد في Morphe - آخر تحديثات Manager و Patches",
+    "meta-title": "ما الجديد - Morphe"
   },
   "add-source": {
     "subtitle": "هل تودّ إضافة مصدر التعديل هذا إلى Morphe؟",
@@ -343,7 +353,8 @@
     "desktop-repo-desc": "انسخ رابط المستودع وأضفه ضمن المصادر في Morphe Desktop:",
     "desktop-copy-repo": "نسخ رابط المستودع",
     "desktop-copy-repo-done": "تم نسخ رابط المستودع!",
-    "desktop-android-hint": "هل أنت على جهاز Android بالفعل؟"
+    "desktop-android-hint": "هل أنت على جهاز Android بالفعل؟",
+    "meta-title": "إضافة مصدر - Morphe"
   },
   "error": {
     "go-home": "العودة إلى الصفحة الرئيسية",
@@ -358,6 +369,7 @@
     "meta-title": "الأسئلة الشائعة واستكشاف الأخطاء وإصلاحها - Morphe",
     "no-results": "لم يتم العثور على نتائج لبحثك",
     "filter-faq": "الأسئلة الشائعة",
-    "filter-troubleshooting": "استكشاف الأخطاء وإصلاحها"
+    "filter-troubleshooting": "استكشاف الأخطاء وإصلاحها",
+    "search-clear": "مسح البحث"
   }
 }

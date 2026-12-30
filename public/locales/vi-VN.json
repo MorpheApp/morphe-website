@@ -34,7 +34,9 @@
     "why-3": "Đóng góp cho mã nguồn mở",
     "why-3-desc": "Dịch thuật cũng là một cách đóng góp mã nguồn mở đầy ý nghĩa — tất nhiên là không cần biết code :))",
     "why-4": "Xem đóng góp của bạn",
-    "why-4-desc": "Bản dịch của bạn sẽ được duyệt và phát hành trong các phiên bản Morphe chính thức, tiếp cận người dùng khắp thế giới"
+    "why-4-desc": "Bản dịch của bạn sẽ được duyệt và phát hành trong các phiên bản Morphe chính thức, tiếp cận người dùng khắp thế giới",
+    "meta-description": "Giúp dịch Morphe sang ngôn ngữ của bạn. Tham gia cộng đồng người đóng góp và đưa Morphe đến với mọi người trên toàn thế giới",
+    "meta-title": "Giúp dịch Morphe"
   },
   "analytics": {
     "title": "Phân tích",
@@ -60,14 +62,18 @@
     "feature2-title": "Tập trung quyền riêng tư",
     "feature2-desc": "MicroG là bản triển khai mã nguồn mở của dịch vụ Google, tôn trọng quyền riêng tư của bạn",
     "feature3-title": "Cài một lần",
-    "feature3-desc": "Chỉ cần cài MicroG một lần cho tất cả ứng dụng Morphe. Không cần cài lại khi cập nhật"
+    "feature3-desc": "Chỉ cần cài MicroG một lần cho tất cả ứng dụng Morphe. Không cần cài lại khi cập nhật",
+    "meta-description": "Tải APK Morphe MicroG mới nhất để đăng nhập YouTube và YouTube Music, dùng tài khoản Google và phát nội dung mượt mà",
+    "meta-title": "Tải MicroG - Morphe"
   },
   "nav": {
     "faq": "Hỏi đáp",
     "theme-toggle": "Chuyển giao diện",
     "menu-toggle": "Mở menu",
     "scroll-to-top": "Lên đầu trang",
-    "change-language": "Đổi ngôn ngữ"
+    "change-language": "Đổi ngôn ngữ",
+    "testimonial-previous": "Đánh giá trước",
+    "testimonial-next": "Đánh giá tiếp theo"
   },
   "hero": {
     "title": "Biến đổi",
@@ -292,7 +298,9 @@
     "contributors-6-months": "6 tháng qua",
     "contributors-3-months": "3 tháng qua",
     "contributors-hint": "Chọn một người để xem họ đã làm những gì. Phần tóm tắt do AI viết dựa trên các commit của họ",
-    "contributors-commits": "Commit"
+    "contributors-commits": "Commit",
+    "meta-description": "Ủng hộ Morphe bằng một khoản quyên góp để góp phần duy trì việc phát triển, cập nhật và tính năng mới. Đóng góp của bạn giúp dự án phát triển",
+    "meta-title": "Ủng hộ Morphe - Quyên góp"
   },
   "changelog": {
     "title": "Có gì mới",
@@ -307,7 +315,9 @@
     "view-desktop": "Xem các bản phát hành Desktop",
     "view-patches": "Xem bản phát hành bản vá",
     "no-results": "Không tìm thấy bản phát hành nào với bộ lọc hiện tại",
-    "no-results-hint": "Hãy thử điều chỉnh bộ lọc hoặc hiện bản thử nghiệm"
+    "no-results-hint": "Hãy thử điều chỉnh bộ lọc hoặc hiện bản thử nghiệm",
+    "meta-description": "Có gì mới trong Morphe - Các bản cập nhật mới nhất cho Manager và Patches",
+    "meta-title": "Có gì mới - Morphe"
   },
   "add-source": {
     "subtitle": "Bạn có muốn thêm nguồn vá này vào Morphe không?",
@@ -343,7 +353,8 @@
     "desktop-repo-desc": "Sao chép URL kho lưu trữ và thêm vào Nguồn trong Morphe Desktop:",
     "desktop-copy-repo": "Sao chép URL kho lưu trữ",
     "desktop-copy-repo-done": "Đã sao chép URL kho lưu trữ!",
-    "desktop-android-hint": "Bạn đang dùng thiết bị Android?"
+    "desktop-android-hint": "Bạn đang dùng thiết bị Android?",
+    "meta-title": "Thêm nguồn - Morphe"
   },
   "error": {
     "go-home": "Về trang chủ",
@@ -358,6 +369,7 @@
     "search-placeholder": "Tìm câu hỏi…",
     "no-results": "Không tìm thấy kết quả phù hợp",
     "filter-faq": "Hỏi đáp",
-    "filter-troubleshooting": "Sửa lỗi"
+    "filter-troubleshooting": "Sửa lỗi",
+    "search-clear": "Xóa tìm kiếm"
   }
 }

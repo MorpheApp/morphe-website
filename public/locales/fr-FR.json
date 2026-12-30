@@ -4,7 +4,9 @@
     "change-language": "Changer de langue",
     "theme-toggle": "Changer le thème",
     "menu-toggle": "Ouvrir le menu",
-    "scroll-to-top": "Retour en haut"
+    "scroll-to-top": "Retour en haut",
+    "testimonial-previous": "Avis précédent",
+    "testimonial-next": "Avis suivant"
   },
   "hero": {
     "title": "Transformez votre",
@@ -186,7 +188,9 @@
     "contributors-6-months": "6 derniers mois",
     "contributors-3-months": "3 derniers mois",
     "contributors-hint": "Sélectionnez une personne pour voir ce sur quoi elle a travaillé. Les résumés sont rédigés par une IA à partir de ses commits",
-    "contributors-commits": "Commits"
+    "contributors-commits": "Commits",
+    "meta-description": "Soutenez Morphe par un don et aidez à financer le développement, les mises à jour et les nouvelles fonctionnalités. Votre contribution fait grandir le projet",
+    "meta-title": "Soutenir Morphe - Faire un don"
   },
   "microg": {
     "title": "Télécharger",
@@ -207,7 +211,9 @@
     "feature2-title": "Respect de la vie privée",
     "feature2-desc": "MicroG est une réimplémentation open source des services Google qui respecte votre vie privée tout en fournissant les fonctionnalités essentielles",
     "feature3-title": "Installation unique",
-    "feature3-desc": "Installez MicroG une seule fois et utilisez-le avec toutes vos applications Morphe. Aucune réinstallation nécessaire lors des mises à jour"
+    "feature3-desc": "Installez MicroG une seule fois et utilisez-le avec toutes vos applications Morphe. Aucune réinstallation nécessaire lors des mises à jour",
+    "meta-description": "Téléchargez le dernier APK Morphe MicroG pour vous connecter à YouTube et YouTube Music, utiliser votre compte Google et profiter d'une lecture fluide",
+    "meta-title": "Télécharger MicroG - Morphe"
   },
   "translate": {
     "title": "Aidez-nous à traduire",
@@ -231,7 +237,9 @@
     "why-2-desc": "Atteignez des millions d'utilisateurs dans le monde entier en apportant Morphe à de nouvelles langues et régions",
     "why-3-desc": "La traduction est une forme significative de contribution open source — aucune compétence en programmation requise",
     "why-4": "Voyez votre Impact",
-    "why-4-desc": "Vos traductions sont examinées et livrées dans de vraies versions de Morphe, atteignant des utilisateurs partout dans le monde"
+    "why-4-desc": "Vos traductions sont examinées et livrées dans de vraies versions de Morphe, atteignant des utilisateurs partout dans le monde",
+    "meta-description": "Aidez à traduire Morphe dans votre langue. Rejoignez notre communauté de contributeurs et rendez Morphe accessible dans le monde entier",
+    "meta-title": "Aidez à traduire Morphe"
   },
   "error": {
     "404-title": "404 - Page non trouvée",
@@ -251,7 +259,9 @@
     "view-desktop": "Voir les versions Desktop",
     "view-patches": "Voir les versions Correctifs",
     "no-results": "Aucune version ne correspond aux filtres actuels",
-    "no-results-hint": "Modifiez les filtres ou affichez les pré-versions"
+    "no-results-hint": "Modifiez les filtres ou affichez les pré-versions",
+    "meta-description": "Nouveautés de Morphe - Dernières mises à jour de Manager et Patches",
+    "meta-title": "Nouveautés - Morphe"
   },
   "app-features": {
     "title": "Fonctionnalités de l'App",
@@ -348,7 +358,8 @@
     "desktop-repo-desc": "Copiez l'URL du dépôt et ajoutez-la dans Sources dans Morphe Desktop :",
     "desktop-copy-repo": "Copier l'URL du dépôt",
     "desktop-copy-repo-done": "URL du dépôt copiée !",
-    "desktop-android-hint": "Déjà sur votre appareil Android ?"
+    "desktop-android-hint": "Déjà sur votre appareil Android ?",
+    "meta-title": "Ajouter une source - Morphe"
   },
   "faq-page": {
     "subtitle": "Trouvez des réponses aux questions courantes et des solutions aux problèmes connus",
@@ -358,6 +369,7 @@
     "meta-title": "FAQ et dépannage - Morphe",
     "no-results": "Aucun résultat trouvé pour votre recherche",
     "filter-faq": "FAQ",
-    "filter-troubleshooting": "Dépannage"
+    "filter-troubleshooting": "Dépannage",
+    "search-clear": "Effacer la recherche"
   }
 }

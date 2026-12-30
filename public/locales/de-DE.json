@@ -4,7 +4,9 @@
     "change-language": "Sprache ändern",
     "theme-toggle": "Design ändern",
     "menu-toggle": "Menü öffnen",
-    "scroll-to-top": "Nach oben"
+    "scroll-to-top": "Nach oben",
+    "testimonial-previous": "Vorherige Bewertung",
+    "testimonial-next": "Nächste Bewertung"
   },
   "hero": {
     "title": "Transformiere deine",
@@ -186,7 +188,9 @@
     "contributors-6-months": "Letzte 6 Monate",
     "contributors-3-months": "Letzte 3 Monate",
     "contributors-hint": "Wähle eine Person aus, um zu sehen, woran sie gearbeitet hat. Die Zusammenfassungen schreibt eine KI anhand der Commits",
-    "contributors-commits": "Commits"
+    "contributors-commits": "Commits",
+    "meta-description": "Unterstütze Morphe mit einer Spende und hilf, die weitere Entwicklung, Updates und neue Funktionen zu finanzieren. Dein Beitrag lässt das Projekt wachsen",
+    "meta-title": "Morphe unterstützen - Spenden"
   },
   "microg": {
     "title": "Herunterladen",
@@ -207,7 +211,9 @@
     "feature2-title": "Datenschutzorientiert",
     "feature2-desc": "MicroG ist eine Open-Source-Neuimplementierung von Google-Diensten, die deine Privatsphäre respektiert und gleichzeitig wichtige Funktionen bereitstellt",
     "feature3-title": "Einmalige Installation",
-    "feature3-desc": "Installiere MicroG einmal und es funktioniert mit allen Morphe-Apps. Keine Neuinstallation bei Updates erforderlich"
+    "feature3-desc": "Installiere MicroG einmal und es funktioniert mit allen Morphe-Apps. Keine Neuinstallation bei Updates erforderlich",
+    "meta-description": "Lade die neueste Morphe MicroG APK herunter, um dich bei YouTube und YouTube Music anzumelden, dein Google-Konto zu nutzen und Inhalte reibungslos abzuspielen",
+    "meta-title": "MicroG herunterladen - Morphe"
   },
   "translate": {
     "title": "Hilf uns beim Übersetzen",
@@ -231,7 +237,9 @@
     "why-2-desc": "Erreiche Millionen von Nutzern weltweit, indem du Morphe in neue Sprachen und Regionen bringst",
     "why-3-desc": "Übersetzung ist eine bedeutungsvolle Form des Open-Source-Beitrags — keine Programmierkenntnisse erforderlich",
     "why-4": "Sieh deinen Einfluss",
-    "why-4-desc": "Deine Übersetzungen werden überprüft und in echten Morphe-Releases veröffentlicht und erreichen Nutzer auf der ganzen Welt"
+    "why-4-desc": "Deine Übersetzungen werden überprüft und in echten Morphe-Releases veröffentlicht und erreichen Nutzer auf der ganzen Welt",
+    "meta-description": "Hilf mit, Morphe in deine Sprache zu übersetzen. Werde Teil unserer Community und mache Morphe weltweit zugänglich",
+    "meta-title": "Hilf mit, Morphe zu übersetzen"
   },
   "error": {
     "404-title": "404 – Seite nicht gefunden",
@@ -251,7 +259,9 @@
     "view-desktop": "Desktop-Versionen anzeigen",
     "view-patches": "Patches-Versionen anzeigen",
     "no-results": "Keine Releases für die aktuellen Filter gefunden",
-    "no-results-hint": "Passe die Filter an oder lass dir Vorabversionen anzeigen"
+    "no-results-hint": "Passe die Filter an oder lass dir Vorabversionen anzeigen",
+    "meta-description": "Neuigkeiten bei Morphe - Die neuesten Updates für Manager und Patches",
+    "meta-title": "Neuigkeiten - Morphe"
   },
   "app-features": {
     "title": "App-Funktionen",
@@ -348,7 +358,8 @@
     "desktop-repo-desc": "Kopieren Sie die Repository-URL und fügen Sie sie in Morphe Desktop unter Quellen hinzu:",
     "desktop-copy-repo": "Repository-URL kopieren",
     "desktop-copy-repo-done": "Repository-URL kopiert!",
-    "desktop-android-hint": "Sind Sie bereits auf Ihrem Android-Gerät?"
+    "desktop-android-hint": "Sind Sie bereits auf Ihrem Android-Gerät?",
+    "meta-title": "Quelle hinzufügen - Morphe"
   },
   "faq-page": {
     "subtitle": "Finden Sie Antworten auf häufige Fragen und Lösungen für bekannte Probleme",
@@ -358,6 +369,7 @@
     "meta-title": "FAQ & Fehlerbehebung - Morphe",
     "no-results": "Keine Treffer für Ihre Suche gefunden",
     "filter-faq": "FAQ",
-    "filter-troubleshooting": "Fehlerbehebung"
+    "filter-troubleshooting": "Fehlerbehebung",
+    "search-clear": "Suche löschen"
   }
 }

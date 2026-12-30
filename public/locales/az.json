@@ -34,7 +34,9 @@
     "why-3": "Açıq mənbəyə töhfə verin",
     "why-3-desc": "Tərcümə açıq mənbə töhfəsinin mənalı bir formasıdır — heç bir kodlaşdırma bacarığı tələb olunmur",
     "why-4": "Təsirinizi görün",
-    "why-4-desc": "Tərcümələriniz bütün dünyadakı istifadəçilərə çataraq real Morphe buraxılışlarında nəzərdən keçirilir və göndərilir"
+    "why-4-desc": "Tərcümələriniz bütün dünyadakı istifadəçilərə çataraq real Morphe buraxılışlarında nəzərdən keçirilir və göndərilir",
+    "meta-description": "Morphe-ni dilinizə tərcümə etməyə kömək edin. Töhfə verənlər icmamıza qoşulun və Morphe-ni bütün dünyada əlçatan edin",
+    "meta-title": "Morphe-ni tərcümə etməyə kömək edin"
   },
   "analytics": {
     "title": "Analitika",
@@ -60,14 +62,18 @@
     "feature2-title": "Məxfiliyə yönəlmişdir",
     "feature2-desc": "MicroG vacib funksionallığı təmin edərkən məxfiliyinizi qoruyan Google xidmətlərinin açıq mənbəli yenidən tətbiqidir",
     "feature3-title": "Birdəfəlik Quraşdırma",
-    "feature3-desc": "MicroG-ni bir dəfə quraşdırın və o, bütün Morphe tətbiqlərinizlə işləyir. YouTube Morphe və YT Music Morphe-ni yeniləyərkən yenidən quraşdırmağa ehtiyac yoxdur"
+    "feature3-desc": "MicroG-ni bir dəfə quraşdırın və o, bütün Morphe tətbiqlərinizlə işləyir. YouTube Morphe və YT Music Morphe-ni yeniləyərkən yenidən quraşdırmağa ehtiyac yoxdur",
+    "meta-description": "YouTube və YouTube Music-ə giriş, Google hesabı dəstəyi və problemsiz oxutma üçün ən son Morphe MicroG APK-nı endirin",
+    "meta-title": "MicroG-ni endir - Morphe"
   },
   "nav": {
     "faq": "Tez-tez verilən suallar",
     "theme-toggle": "Koloriti dəyiş",
     "menu-toggle": "Menyuya keçid",
     "scroll-to-top": "Yuxarı sürüşdür",
-    "change-language": "Dili dəyiş"
+    "change-language": "Dili dəyiş",
+    "testimonial-previous": "Əvvəlki rəy",
+    "testimonial-next": "Növbəti rəy"
   },
   "hero": {
     "title": "Dəyişdirin Sizin",
@@ -292,7 +298,9 @@
     "contributors-6-months": "Son 6 ay",
     "contributors-3-months": "Son 3 ay",
     "contributors-hint": "Nə üzərində işlədiyini görmək üçün birini seçin. Xülasələri commit-lər əsasında süni intellekt yazır",
-    "contributors-commits": "Commit-lər"
+    "contributors-commits": "Commit-lər",
+    "meta-description": "İanə ilə Morphe-yə dəstək olun, davamlı inkişafı, yeniləmələri və yeni funksiyaları maliyyələşdirməyə kömək edin. Töhfəniz layihənin böyüməsini təmin edir",
+    "meta-title": "Morphe-yə dəstək olun - İanə"
   },
   "changelog": {
     "title": "Yeniliklər nələrdir",
@@ -307,7 +315,9 @@
     "view-desktop": "Masaüstü Buraxılışlarına Bax",
     "view-patches": "Yamaqlar Buraxılışlarına Bax",
     "no-results": "Cari filtrlərə uyğun buraxılış tapılmadı",
-    "no-results-hint": "Filtrləri dəyişin və ya ilkin buraxılışları göstərin"
+    "no-results-hint": "Filtrləri dəyişin və ya ilkin buraxılışları göstərin",
+    "meta-description": "Morphe yenilikləri - Manager və Patches üçün son yeniləmələr",
+    "meta-title": "Yeniliklər - Morphe"
   },
   "add-source": {
     "subtitle": "Bu yamaq mənbəsini Morphe-yə əlavə etmək istəyirsiniz?",
@@ -343,7 +353,8 @@
     "desktop-repo-desc": "Repozitoriya linkini kopyalayın və Morphe Desktop-da Mənbələr bölməsinə əlavə edin:",
     "desktop-copy-repo": "Repozitoriya linkini kopyala",
     "desktop-copy-repo-done": "Repozitoriya linki kopyalandı!",
-    "desktop-android-hint": "Artıq Android cihazınızdasınız?"
+    "desktop-android-hint": "Artıq Android cihazınızdasınız?",
+    "meta-title": "Mənbə əlavə et - Morphe"
   },
   "error": {
     "go-home": "Əsas səhifəyə get",
@@ -358,6 +369,7 @@
     "search-placeholder": "Sualları axtarın…",
     "no-results": "Axtarışınız üçün heç bir uyğunluq tapılmadı",
     "filter-faq": "Tez-tez verilən suallar",
-    "filter-troubleshooting": "Nasazlıqların aradan qaldırılması"
+    "filter-troubleshooting": "Nasazlıqların aradan qaldırılması",
+    "search-clear": "Axtarışı təmizlə"
   }
 }

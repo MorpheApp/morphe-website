@@ -4,7 +4,9 @@
     "change-language": "Cambiar idioma",
     "theme-toggle": "Cambiar tema",
     "menu-toggle": "Abrir menú",
-    "scroll-to-top": "Volver arriba"
+    "scroll-to-top": "Volver arriba",
+    "testimonial-previous": "Opinión anterior",
+    "testimonial-next": "Opinión siguiente"
   },
   "hero": {
     "title": "Transforma tu",
@@ -186,7 +188,9 @@
     "contributors-6-months": "Últimos 6 meses",
     "contributors-3-months": "Últimos 3 meses",
     "contributors-hint": "Selecciona a alguien para ver en qué ha trabajado. Los resúmenes los escribe una IA a partir de sus commits",
-    "contributors-commits": "Commits"
+    "contributors-commits": "Commits",
+    "meta-description": "Apoya a Morphe con una donación y ayuda a financiar el desarrollo, las actualizaciones y las nuevas funciones. Tu contribución hace crecer el proyecto",
+    "meta-title": "Apoya a Morphe - Donar"
   },
   "microg": {
     "title": "Descargar",
@@ -207,7 +211,9 @@
     "feature2-title": "Enfocado en la privacidad",
     "feature2-desc": "MicroG es una reimplementación de código abierto de los servicios de Google que respeta tu privacidad mientras proporciona la funcionalidad esencial",
     "feature3-title": "Instalación única",
-    "feature3-desc": "Instala MicroG una vez y funcionará con todas tus aplicaciones Morphe. No es necesario reinstalar al actualizar"
+    "feature3-desc": "Instala MicroG una vez y funcionará con todas tus aplicaciones Morphe. No es necesario reinstalar al actualizar",
+    "meta-description": "Descarga el último APK de Morphe MicroG para iniciar sesión en YouTube y YouTube Music, usar tu cuenta de Google y reproducir sin problemas",
+    "meta-title": "Descargar MicroG - Morphe"
   },
   "translate": {
     "title": "Ayúdanos a traducir",
@@ -231,7 +237,9 @@
     "why-2-desc": "Llega a millones de usuarios en todo el mundo llevando Morphe a nuevos idiomas y regiones",
     "why-3-desc": "La traducción es una forma significativa de contribución de código abierto — no se requieren habilidades de programación",
     "why-4": "Ve tu Impacto",
-    "why-4-desc": "Tus traducciones son revisadas y enviadas en versiones reales de Morphe, llegando a usuarios en todo el mundo"
+    "why-4-desc": "Tus traducciones son revisadas y enviadas en versiones reales de Morphe, llegando a usuarios en todo el mundo",
+    "meta-description": "Ayuda a traducir Morphe a tu idioma. Únete a nuestra comunidad de colaboradores y haz que Morphe sea accesible en todo el mundo",
+    "meta-title": "Ayuda a traducir Morphe"
   },
   "error": {
     "404-title": "404 - Página no encontrada",
@@ -251,7 +259,9 @@
     "view-desktop": "Ver versiones de Desktop",
     "view-patches": "Ver versiones de Parches",
     "no-results": "No se encontraron versiones con los filtros actuales",
-    "no-results-hint": "Prueba a ajustar los filtros o a mostrar las versiones previas"
+    "no-results-hint": "Prueba a ajustar los filtros o a mostrar las versiones previas",
+    "meta-description": "Novedades de Morphe - Últimas actualizaciones de Manager y Patches",
+    "meta-title": "Novedades - Morphe"
   },
   "app-features": {
     "title": "Funciones de la App",
@@ -348,7 +358,8 @@
     "desktop-repo-desc": "Copia la URL del repositorio y añádela en Fuentes en Morphe Desktop:",
     "desktop-copy-repo": "Copiar URL del repositorio",
     "desktop-copy-repo-done": "¡URL del repositorio copiada!",
-    "desktop-android-hint": "¿Ya estás en tu dispositivo Android?"
+    "desktop-android-hint": "¿Ya estás en tu dispositivo Android?",
+    "meta-title": "Añadir fuente - Morphe"
   },
   "faq-page": {
     "subtitle": "Encuentre respuestas a preguntas comunes y soluciones a problemas conocidos",
@@ -358,6 +369,7 @@
     "meta-title": "Preguntas frecuentes y solución de problemas - Morphe",
     "no-results": "No se encontraron coincidencias para tu búsqueda",
     "filter-faq": "Preguntas frecuentes",
-    "filter-troubleshooting": "Solución de problemas"
+    "filter-troubleshooting": "Solución de problemas",
+    "search-clear": "Borrar búsqueda"
   }
 }

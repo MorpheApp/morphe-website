@@ -4,7 +4,9 @@
     "change-language": "Zmeniť jazyk",
     "theme-toggle": "Prepnúť motív",
     "menu-toggle": "Otvoriť menu",
-    "scroll-to-top": "Hore"
+    "scroll-to-top": "Hore",
+    "testimonial-previous": "Predchádzajúca recenzia",
+    "testimonial-next": "Ďalšia recenzia"
   },
   "hero": {
     "title": "Premeň svoj",
@@ -186,7 +188,9 @@
     "contributors-6-months": "Posledných 6 mesiacov",
     "contributors-3-months": "Posledné 3 mesiace",
     "contributors-hint": "Vyberte niekoho a pozrite sa, na čom pracoval. Súhrny píše AI podľa jeho commitov",
-    "contributors-commits": "Commity"
+    "contributors-commits": "Commity",
+    "meta-description": "Podporte Morphe príspevkom a pomôžte financovať ďalší vývoj, aktualizácie a nové funkcie. Vďaka vášmu príspevku projekt rastie",
+    "meta-title": "Podporte Morphe - Prispieť"
   },
   "microg": {
     "title": "Stiahnuť",
@@ -207,7 +211,9 @@
     "feature2-title": "Súkromie",
     "feature2-desc": "Open source implementácia Google služieb",
     "feature3-title": "Jednorazová inštalácia",
-    "feature3-desc": "Funguje so všetkými Morphe aplikáciami"
+    "feature3-desc": "Funguje so všetkými Morphe aplikáciami",
+    "meta-description": "Stiahnite si najnovší Morphe MicroG APK na prihlásenie do YouTube a YouTube Music, podporu účtu Google a bezproblémové prehrávanie",
+    "meta-title": "Stiahnuť MicroG - Morphe"
   },
   "translate": {
     "title": "Pomôž nám prekladať",
@@ -231,7 +237,9 @@
     "why-2-desc": "Oslovte milióny používateľov po celom svete prinášaním Morphe do nových jazykov a regiónov",
     "why-3-desc": "Preklad je zmysluplnou formou open source príspevku — nevyžadujú sa programátorské zručnosti",
     "why-4": "Vidieť svoj Dopad",
-    "why-4-desc": "Vaše preklady sú kontrolované a zahrnuté do skutočných vydaní Morphe, dosahujúc používateľov na celom svete"
+    "why-4-desc": "Vaše preklady sú kontrolované a zahrnuté do skutočných vydaní Morphe, dosahujúc používateľov na celom svete",
+    "meta-description": "Pomôžte preložiť Morphe do svojho jazyka. Pridajte sa ku komunite prispievateľov a sprístupnite Morphe celému svetu",
+    "meta-title": "Pomôžte preložiť Morphe"
   },
   "error": {
     "404-title": "404 - Stránka nenájdená",
@@ -251,7 +259,9 @@
     "view-desktop": "Zobraziť verzie Desktop",
     "view-patches": "Zobraziť verzie záplat",
     "no-results": "Pre aktuálne filtre sa nenašli žiadne vydania",
-    "no-results-hint": "Skúste upraviť filtre alebo zobraziť predbežné verzie"
+    "no-results-hint": "Skúste upraviť filtre alebo zobraziť predbežné verzie",
+    "meta-description": "Novinky v Morphe - najnovšie aktualizácie Managera a Patches",
+    "meta-title": "Čo je nové - Morphe"
   },
   "app-features": {
     "title": "Funkcie Aplikácie",
@@ -348,7 +358,8 @@
     "desktop-repo-desc": "Skopírujte URL repozitára a pridajte ju v Morphe Desktop pod Zdroje:",
     "desktop-copy-repo": "Kopírovať URL repozitára",
     "desktop-copy-repo-done": "URL repozitára skopírovaná!",
-    "desktop-android-hint": "Už ste na zariadení s Androidom?"
+    "desktop-android-hint": "Už ste na zariadení s Androidom?",
+    "meta-title": "Pridať zdroj - Morphe"
   },
   "faq-page": {
     "subtitle": "Nájdite odpovede na bežné otázky a riešenia známych problémov",
@@ -358,6 +369,7 @@
     "meta-title": "Časté otázky a riešenie problémov - Morphe",
     "no-results": "Pre vaše hľadanie sa nenašli žiadne výsledky",
     "filter-faq": "Časté otázky",
-    "filter-troubleshooting": "Riešenie problémov"
+    "filter-troubleshooting": "Riešenie problémov",
+    "search-clear": "Vymazať hľadanie"
   }
 }

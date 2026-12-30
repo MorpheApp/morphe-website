@@ -34,7 +34,9 @@
     "why-3": "오픈소스에 기여",
     "why-3-desc": "번역은 코딩 없이도 참여할 수 있는 의미 있는 오픈소스 기여입니다",
     "why-4": "결과를 바로 체감",
-    "why-4-desc": "여러분의 번역은 실제 Morphe 릴리스에 포함되어 전 세계 사용자들에게 전달됩니다"
+    "why-4-desc": "여러분의 번역은 실제 Morphe 릴리스에 포함되어 전 세계 사용자들에게 전달됩니다",
+    "meta-description": "Morphe를 여러분의 언어로 번역해 주세요. 기여자 커뮤니티에 참여하여 전 세계 누구나 Morphe를 사용할 수 있게 해 주세요",
+    "meta-title": "Morphe 번역 돕기"
   },
   "analytics": {
     "title": "분석 도구",
@@ -60,14 +62,18 @@
     "feature2-title": "개인정보 보호 중심",
     "feature2-desc": "MicroG는 필수 기능은 제공하면서도 개인정보를 존중하는 Google 서비스의 오픈소스 대체 구현체입니다",
     "feature3-title": "한 번만 설치",
-    "feature3-desc": "MicroG는 한 번만 설치하면 모든 Morphe 앱에서 함께 사용할 수 있습니다. YouTube Morphe나 YT Music Morphe를 업데이트할 때마다 다시 설치할 필요도 없습니다"
+    "feature3-desc": "MicroG는 한 번만 설치하면 모든 Morphe 앱에서 함께 사용할 수 있습니다. YouTube Morphe나 YT Music Morphe를 업데이트할 때마다 다시 설치할 필요도 없습니다",
+    "meta-description": "최신 Morphe MicroG APK를 다운로드하여 YouTube 및 YouTube Music 로그인, Google 계정 지원, 원활한 재생을 이용하세요",
+    "meta-title": "MicroG 다운로드 - Morphe"
   },
   "nav": {
     "faq": "자주 묻는 질문",
     "change-language": "언어 변경",
     "theme-toggle": "테마 전환",
     "menu-toggle": "메뉴 열기",
-    "scroll-to-top": "맨 위로"
+    "scroll-to-top": "맨 위로",
+    "testimonial-previous": "이전 후기",
+    "testimonial-next": "다음 후기"
   },
   "hero": {
     "title": "바꿔보세요,",
@@ -292,7 +298,9 @@
     "contributors-6-months": "최근 6개월",
     "contributors-3-months": "최근 3개월",
     "contributors-hint": "기여자를 선택하면 작업한 내용을 볼 수 있습니다. 요약은 커밋을 바탕으로 AI가 작성합니다",
-    "contributors-commits": "커밋"
+    "contributors-commits": "커밋",
+    "meta-description": "기부로 Morphe를 후원하고 지속적인 개발, 업데이트, 새로운 기능을 지원해 주세요. 여러분의 후원이 프로젝트를 성장시킵니다",
+    "meta-title": "Morphe 후원하기 - 기부"
   },
   "changelog": {
     "title": "새 소식",
@@ -307,7 +315,9 @@
     "view-desktop": "Desktop 릴리스 보기",
     "view-patches": "패치 릴리스 보기",
     "no-results": "현재 필터와 일치하는 릴리스가 없습니다",
-    "no-results-hint": "필터를 조정하거나 프리릴리스를 표시해 보세요"
+    "no-results-hint": "필터를 조정하거나 프리릴리스를 표시해 보세요",
+    "meta-description": "Morphe 새 소식 - Manager 및 Patches 최신 업데이트",
+    "meta-title": "새 소식 - Morphe"
   },
   "add-source": {
     "subtitle": "이 패치 소스를 Morphe에 추가할까요?",
@@ -343,7 +353,8 @@
     "desktop-repo-desc": "리포지토리 URL을 복사하여 Morphe Desktop의 소스에 추가하세요:",
     "desktop-copy-repo": "리포지토리 URL 복사",
     "desktop-copy-repo-done": "리포지토리 URL 복사됨!",
-    "desktop-android-hint": "이미 Android 기기를 사용 중이신가요?"
+    "desktop-android-hint": "이미 Android 기기를 사용 중이신가요?",
+    "meta-title": "소스 추가 - Morphe"
   },
   "error": {
     "go-home": "홈으로 가기",
@@ -358,6 +369,7 @@
     "meta-title": "FAQ 및 문제 해결 - Morphe",
     "no-results": "검색 결과가 없습니다",
     "filter-faq": "자주 묻는 질문",
-    "filter-troubleshooting": "문제 해결"
+    "filter-troubleshooting": "문제 해결",
+    "search-clear": "검색어 지우기"
   }
 }

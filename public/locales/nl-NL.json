@@ -4,7 +4,9 @@
     "change-language": "Taal wijzigen",
     "theme-toggle": "Thema omschakelen",
     "menu-toggle": "Menu openen",
-    "scroll-to-top": "Naar boven"
+    "scroll-to-top": "Naar boven",
+    "testimonial-previous": "Vorige beoordeling",
+    "testimonial-next": "Volgende beoordeling"
   },
   "hero": {
     "title": "Transformeer je",
@@ -186,7 +188,9 @@
     "contributors-6-months": "Afgelopen 6 maanden",
     "contributors-3-months": "Afgelopen 3 maanden",
     "contributors-hint": "Selecteer iemand om te zien waaraan diegene heeft gewerkt. De samenvattingen zijn door AI geschreven op basis van de commits",
-    "contributors-commits": "Commits"
+    "contributors-commits": "Commits",
+    "meta-description": "Steun Morphe met een donatie en help de verdere ontwikkeling, updates en nieuwe functies te bekostigen. Dankzij jouw bijdrage blijft het project groeien",
+    "meta-title": "Steun Morphe - Doneren"
   },
   "microg": {
     "title": "Downloaden",
@@ -207,7 +211,9 @@
     "feature2-title": "Privacygericht",
     "feature2-desc": "Open source herimplementatie van Google-diensten",
     "feature3-title": "Eenmalige installatie",
-    "feature3-desc": "Werkt met alle Morphe-apps"
+    "feature3-desc": "Werkt met alle Morphe-apps",
+    "meta-description": "Download de nieuwste Morphe MicroG APK om in te loggen bij YouTube en YouTube Music, je Google-account te gebruiken en probleemloos af te spelen",
+    "meta-title": "MicroG downloaden - Morphe"
   },
   "translate": {
     "title": "Help ons vertalen",
@@ -231,7 +237,9 @@
     "why-2-desc": "Bereik miljoenen gebruikers over de hele wereld door Morphe naar nieuwe talen en regio's te brengen",
     "why-3-desc": "Vertalen is een betekenisvolle vorm van open source bijdragen — geen programmeervaardigheden vereist",
     "why-4": "Zie jouw Impact",
-    "why-4-desc": "Jouw vertalingen worden beoordeeld en meegeleverd in echte Morphe-releases, waarmee gebruikers over de hele wereld worden bereikt"
+    "why-4-desc": "Jouw vertalingen worden beoordeeld en meegeleverd in echte Morphe-releases, waarmee gebruikers over de hele wereld worden bereikt",
+    "meta-description": "Help Morphe in jouw taal te vertalen. Word lid van onze community van bijdragers en maak Morphe wereldwijd toegankelijk",
+    "meta-title": "Help Morphe te vertalen"
   },
   "error": {
     "404-title": "404 - Pagina niet gevonden",
@@ -251,7 +259,9 @@
     "view-desktop": "Desktop-releases bekijken",
     "view-patches": "Patches-releases bekijken",
     "no-results": "Geen releases gevonden met de huidige filters",
-    "no-results-hint": "Pas de filters aan of toon vooruitgebrachte releases"
+    "no-results-hint": "Pas de filters aan of toon vooruitgebrachte releases",
+    "meta-description": "Nieuw in Morphe - De laatste updates voor Manager en Patches",
+    "meta-title": "Wat is er nieuw - Morphe"
   },
   "app-features": {
     "title": "App-functies",
@@ -348,7 +358,8 @@
     "desktop-repo-desc": "Kopieer de repository-URL en voeg deze toe onder Bronnen in Morphe Desktop:",
     "desktop-copy-repo": "Repository-URL kopiëren",
     "desktop-copy-repo-done": "Repository-URL gekopieerd!",
-    "desktop-android-hint": "Zit je al op je Android-apparaat?"
+    "desktop-android-hint": "Zit je al op je Android-apparaat?",
+    "meta-title": "Bron toevoegen - Morphe"
   },
   "faq-page": {
     "subtitle": "Vind antwoorden op veelgestelde vragen en oplossingen voor bekende problemen",
@@ -358,6 +369,7 @@
     "meta-title": "FAQ & Probleemoplossing - Morphe",
     "no-results": "Geen resultaten gevonden voor je zoekopdracht",
     "filter-faq": "Veelgestelde vragen",
-    "filter-troubleshooting": "Probleemoplossing"
+    "filter-troubleshooting": "Probleemoplossing",
+    "search-clear": "Zoekopdracht wissen"
   }
 }

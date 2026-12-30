@@ -4,7 +4,9 @@
     "change-language": "Cambia lingua",
     "theme-toggle": "Cambia tema",
     "menu-toggle": "Apri menu",
-    "scroll-to-top": "Torna su"
+    "scroll-to-top": "Torna su",
+    "testimonial-previous": "Recensione precedente",
+    "testimonial-next": "Recensione successiva"
   },
   "hero": {
     "title": "Trasforma la tua",
@@ -186,7 +188,9 @@
     "contributors-6-months": "Ultimi 6 mesi",
     "contributors-3-months": "Ultimi 3 mesi",
     "contributors-hint": "Seleziona una persona per vedere a cosa ha lavorato. I riassunti sono scritti dall'IA a partire dai suoi commit",
-    "contributors-commits": "Commit"
+    "contributors-commits": "Commit",
+    "meta-description": "Sostieni Morphe con una donazione e aiuta a finanziare lo sviluppo, gli aggiornamenti e le nuove funzionalità. Il tuo contributo fa crescere il progetto",
+    "meta-title": "Sostieni Morphe - Dona"
   },
   "microg": {
     "title": "Scarica",
@@ -207,7 +211,9 @@
     "feature2-title": "Privacy",
     "feature2-desc": "Implementazione open source dei servizi Google",
     "feature3-title": "Installazione unica",
-    "feature3-desc": "Funziona con tutte le app Morphe"
+    "feature3-desc": "Funziona con tutte le app Morphe",
+    "meta-description": "Scarica l'ultimo APK di Morphe MicroG per accedere a YouTube e YouTube Music, usare il tuo account Google e riprodurre senza problemi",
+    "meta-title": "Scarica MicroG - Morphe"
   },
   "translate": {
     "title": "Aiutaci a tradurre",
@@ -231,7 +237,9 @@
     "why-2-desc": "Raggiungi milioni di utenti in tutto il mondo portando Morphe in nuove lingue e regioni",
     "why-3-desc": "La traduzione è una forma significativa di contributo open source — non sono richieste competenze di programmazione",
     "why-4": "Vedi il tuo Impatto",
-    "why-4-desc": "Le tue traduzioni vengono revisionate e incluse nelle versioni reali di Morphe, raggiungendo utenti in tutto il mondo"
+    "why-4-desc": "Le tue traduzioni vengono revisionate e incluse nelle versioni reali di Morphe, raggiungendo utenti in tutto il mondo",
+    "meta-description": "Aiuta a tradurre Morphe nella tua lingua. Unisciti alla nostra comunità di collaboratori e rendi Morphe accessibile in tutto il mondo",
+    "meta-title": "Aiuta a tradurre Morphe"
   },
   "error": {
     "404-title": "404 - Pagina non trovata",
@@ -251,7 +259,9 @@
     "view-desktop": "Visualizza versioni Desktop",
     "view-patches": "Visualizza versioni Patch",
     "no-results": "Nessuna versione trovata con i filtri attuali",
-    "no-results-hint": "Prova a modificare i filtri o a mostrare le anteprime"
+    "no-results-hint": "Prova a modificare i filtri o a mostrare le anteprime",
+    "meta-description": "Novità di Morphe - Ultimi aggiornamenti di Manager e Patches",
+    "meta-title": "Novità - Morphe"
   },
   "app-features": {
     "title": "Funzionalità dell'App",
@@ -348,7 +358,8 @@
     "desktop-repo-desc": "Copia l'URL del repository e aggiungilo in Sorgenti su Morphe Desktop:",
     "desktop-copy-repo": "Copia URL del repository",
     "desktop-copy-repo-done": "URL del repository copiato!",
-    "desktop-android-hint": "Sei già sul tuo dispositivo Android?"
+    "desktop-android-hint": "Sei già sul tuo dispositivo Android?",
+    "meta-title": "Aggiungi fonte - Morphe"
   },
   "faq-page": {
     "subtitle": "Trova risposte a domande comuni e soluzioni a problemi noti",
@@ -358,6 +369,7 @@
     "meta-title": "FAQ e risoluzione dei problemi - Morphe",
     "no-results": "Nessun risultato trovato per la tua ricerca",
     "filter-faq": "FAQ",
-    "filter-troubleshooting": "Risoluzione dei problemi"
+    "filter-troubleshooting": "Risoluzione dei problemi",
+    "search-clear": "Cancella ricerca"
   }
 }

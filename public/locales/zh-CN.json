@@ -4,7 +4,9 @@
     "change-language": "切换语言",
     "theme-toggle": "切换主题",
     "menu-toggle": "打开菜单",
-    "scroll-to-top": "返回顶部"
+    "scroll-to-top": "返回顶部",
+    "testimonial-previous": "上一条评价",
+    "testimonial-next": "下一条评价"
   },
   "hero": {
     "title": "改造您的",
@@ -186,7 +188,9 @@
     "contributors-6-months": "最近 6 个月",
     "contributors-3-months": "最近 3 个月",
     "contributors-hint": "选择一位贡献者，查看其参与的工作。摘要由 AI 根据提交记录撰写",
-    "contributors-commits": "提交"
+    "contributors-commits": "提交",
+    "meta-description": "捐赠支持 Morphe，帮助资助持续开发、更新和新功能。您的支持让项目不断成长",
+    "meta-title": "支持 Morphe - 捐赠"
   },
   "microg": {
     "title": "下载",
@@ -207,7 +211,9 @@
     "feature2-title": "注重隐私",
     "feature2-desc": "MicroG是Google服务的开源重新实现，在提供基本功能的同时尊重您的隐私",
     "feature3-title": "一次性安装",
-    "feature3-desc": "安装一次MicroG即可在所有Morphe应用中使用。更新YouTube Morphe和YT Music Morphe时无需重新安装"
+    "feature3-desc": "安装一次MicroG即可在所有Morphe应用中使用。更新YouTube Morphe和YT Music Morphe时无需重新安装",
+    "meta-description": "下载最新的 Morphe MicroG APK，登录 YouTube 和 YouTube Music，使用 Google 账号并享受流畅播放",
+    "meta-title": "下载 MicroG - Morphe"
   },
   "translate": {
     "title": "帮助我们翻译",
@@ -231,7 +237,9 @@
     "why-2-desc": "通过将 Morphe 带到新语言和地区，覆盖全球数百万用户",
     "why-3-desc": "翻译是一种有意义的开源贡献形式——不需要编程技能",
     "why-4": "查看您的影响",
-    "why-4-desc": "您的翻译经过审核后将包含在真实的 Morphe 版本中，覆盖世界各地的用户"
+    "why-4-desc": "您的翻译经过审核后将包含在真实的 Morphe 版本中，覆盖世界各地的用户",
+    "meta-description": "帮助将 Morphe 翻译成您的语言。加入我们的贡献者社区，让全世界都能使用 Morphe",
+    "meta-title": "帮助翻译 Morphe"
   },
   "error": {
     "404-title": "404 - 页面未找到",
@@ -251,7 +259,9 @@
     "view-desktop": "查看桌面版发布历史",
     "view-patches": "查看补丁版本",
     "no-results": "没有符合当前筛选条件的版本",
-    "no-results-hint": "请调整筛选条件或显示预发布版本"
+    "no-results-hint": "请调整筛选条件或显示预发布版本",
+    "meta-description": "Morphe 更新内容 - Manager 和 Patches 的最新动态",
+    "meta-title": "更新内容 - Morphe"
   },
   "app-features": {
     "title": "应用功能",
@@ -348,7 +358,8 @@
     "desktop-repo-desc": "复制仓库 URL 并在 Morphe Desktop 的“来源”中添加：",
     "desktop-copy-repo": "复制仓库 URL",
     "desktop-copy-repo-done": "已复制仓库 URL！",
-    "desktop-android-hint": "已经在 Android 设备上了？"
+    "desktop-android-hint": "已经在 Android 设备上了？",
+    "meta-title": "添加源 - Morphe"
   },
   "faq-page": {
     "subtitle": "查找常见问题的解答和已知问题的解决方案",
@@ -358,6 +369,7 @@
     "meta-title": "常见问题与故障排除 - Morphe",
     "no-results": "未找到匹配的搜索结果",
     "filter-faq": "常见问题",
-    "filter-troubleshooting": "故障排除"
+    "filter-troubleshooting": "故障排除",
+    "search-clear": "清除搜索"
   }
 }

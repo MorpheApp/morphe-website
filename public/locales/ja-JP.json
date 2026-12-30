@@ -4,7 +4,9 @@
     "change-language": "言語を変更",
     "theme-toggle": "テーマを切り替え",
     "menu-toggle": "メニューを開く",
-    "scroll-to-top": "トップへ戻る"
+    "scroll-to-top": "トップへ戻る",
+    "testimonial-previous": "前のレビュー",
+    "testimonial-next": "次のレビュー"
   },
   "hero": {
     "title": "生まれ変わる",
@@ -186,7 +188,9 @@
     "contributors-6-months": "過去6か月",
     "contributors-3-months": "過去3か月",
     "contributors-hint": "選択すると、その人が取り組んだ内容を確認できます。概要はコミットをもとにAIが作成しています",
-    "contributors-commits": "コミット"
+    "contributors-commits": "コミット",
+    "meta-description": "寄付でMorpheを支援し、継続的な開発、アップデート、新機能の資金を支えてください。皆さまのご支援がプロジェクトの成長につながります",
+    "meta-title": "Morpheを支援 - 寄付"
   },
   "microg": {
     "title": "ダウンロード:",
@@ -207,7 +211,9 @@
     "feature2-title": "プライバシー重視",
     "feature2-desc": "MicroGはプライバシーを尊重しながら必須機能を提供する、Googleサービスのオープンソース再実装です",
     "feature3-title": "一度のインストール",
-    "feature3-desc": "MicroGを一度インストールすれば、すべてのMorpheアプリで動作します。YouTube MorpheとYT Music Morpheを更新する際に再インストールは不要です"
+    "feature3-desc": "MicroGを一度インストールすれば、すべてのMorpheアプリで動作します。YouTube MorpheとYT Music Morpheを更新する際に再インストールは不要です",
+    "meta-description": "最新のMorphe MicroG APKをダウンロードして、YouTubeとYouTube Musicへのログイン、Googleアカウント、スムーズな再生を利用しましょう",
+    "meta-title": "MicroGをダウンロード - Morphe"
   },
   "translate": {
     "title": "翻訳にご協力ください",
@@ -231,7 +237,9 @@
     "why-2-desc": "Morpheを新しい言語や地域に届けることで、世界中の何百万ものユーザーにリーチしましょう",
     "why-3-desc": "翻訳は意義のあるオープンソースへの貢献です — プログラミングスキルは不要です",
     "why-4": "あなたのインパクトを見る",
-    "why-4-desc": "あなたの翻訳はレビューされ、実際のMorpheリリースに含まれ、世界中のユーザーに届きます"
+    "why-4-desc": "あなたの翻訳はレビューされ、実際のMorpheリリースに含まれ、世界中のユーザーに届きます",
+    "meta-description": "Morpheをあなたの言語に翻訳しましょう。コントリビューターのコミュニティに参加して、Morpheを世界中の人に届けましょう",
+    "meta-title": "Morpheの翻訳に協力"
   },
   "error": {
     "404-title": "404 - ページが見つかりません",
@@ -251,7 +259,9 @@
     "view-desktop": "Desktopのバージョン一覧を見る",
     "view-patches": "パッチのバージョン一覧を見る",
     "no-results": "現在のフィルターに一致するリリースはありません",
-    "no-results-hint": "フィルターを変更するか、プレリリース版を表示してください"
+    "no-results-hint": "フィルターを変更するか、プレリリース版を表示してください",
+    "meta-description": "Morpheの新着情報 - ManagerとPatchesの最新アップデート",
+    "meta-title": "新着情報 - Morphe"
   },
   "app-features": {
     "title": "アプリの機能",
@@ -348,7 +358,8 @@
     "desktop-repo-desc": "リポジトリの URL をコピーして Morphe Desktop の「ソース」に追加してください：",
     "desktop-copy-repo": "リポジトリ URL をコピー",
     "desktop-copy-repo-done": "リポジトリ URL をコピーしました！",
-    "desktop-android-hint": "すでに Android デバイスをお使いですか？"
+    "desktop-android-hint": "すでに Android デバイスをお使いですか？",
+    "meta-title": "ソースを追加 - Morphe"
   },
   "faq-page": {
     "subtitle": "よくある質問への回答と既知の問題の解決策を見つける",
@@ -358,6 +369,7 @@
     "meta-title": "FAQとトラブルシューティング - Morphe",
     "no-results": "検索結果が見つかりませんでした",
     "filter-faq": "よくある質問",
-    "filter-troubleshooting": "トラブルシューティング"
+    "filter-troubleshooting": "トラブルシューティング",
+    "search-clear": "検索をクリア"
   }
 }

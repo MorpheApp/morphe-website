@@ -34,7 +34,9 @@
     "why-3": "Bidra till öppen källkod",
     "why-3-desc": "Översättning är ett meningsfullt sätt att bidra till öppen källkod – inga kodningskunskaper krävs",
     "why-4": "Se din inverkan",
-    "why-4-desc": "Dina översättningar granskas och införs i riktiga versioner av Morphe som når användare över hela världen"
+    "why-4-desc": "Dina översättningar granskas och införs i riktiga versioner av Morphe som når användare över hela världen",
+    "meta-description": "Hjälp till att översätta Morphe till ditt språk. Gå med i vår gemenskap av bidragsgivare och gör Morphe tillgängligt över hela världen",
+    "meta-title": "Hjälp till att översätta Morphe"
   },
   "analytics": {
     "title": "Analyser",
@@ -60,14 +62,18 @@
     "feature2-title": "Integritetsfokuserad",
     "feature2-desc": "MicroG implementerar om Googles tjänster med öppen källkod och respekterar din integritet samtidigt som det ger viktig funktionalitet",
     "feature3-title": "Engångsinstallation",
-    "feature3-desc": "Installera MicroG en gång så fungerar det med alla dina Morphe-appar. Du behöver inte återinstallera det när du uppdaterar YouTube Morphe och YT Music Morphe"
+    "feature3-desc": "Installera MicroG en gång så fungerar det med alla dina Morphe-appar. Du behöver inte återinstallera det när du uppdaterar YouTube Morphe och YT Music Morphe",
+    "meta-description": "Ladda ner senaste Morphe MicroG APK för att logga in på YouTube och YouTube Music, använda ditt Google-konto och spela upp utan problem",
+    "meta-title": "Ladda ner MicroG - Morphe"
   },
   "nav": {
     "faq": "Vanliga frågor",
     "theme-toggle": "Växla tema",
     "menu-toggle": "Öppna meny",
     "scroll-to-top": "Skrolla högst upp",
-    "change-language": "Byt språk"
+    "change-language": "Byt språk",
+    "testimonial-previous": "Föregående omdöme",
+    "testimonial-next": "Nästa omdöme"
   },
   "hero": {
     "title": "Omvandla din",
@@ -292,7 +298,9 @@
     "contributors-6-months": "Senaste 6 månaderna",
     "contributors-3-months": "Senaste 3 månaderna",
     "contributors-hint": "Välj någon för att se vad personen har arbetat med. Sammanfattningarna skrivs av AI utifrån personens commits",
-    "contributors-commits": "Commits"
+    "contributors-commits": "Commits",
+    "meta-description": "Stöd Morphe med en donation och hjälp till att finansiera utveckling, uppdateringar och nya funktioner. Ditt bidrag får projektet att växa",
+    "meta-title": "Stöd Morphe - Donera"
   },
   "changelog": {
     "title": "Nyheter",
@@ -307,7 +315,9 @@
     "view-desktop": "Visa Desktop-versioner",
     "view-patches": "Visa tilläggsversioner",
     "no-results": "Inga versioner hittades med nuvarande filter",
-    "no-results-hint": "Justera filtren eller visa förhandsversioner"
+    "no-results-hint": "Justera filtren eller visa förhandsversioner",
+    "meta-description": "Nyheter i Morphe - De senaste uppdateringarna för Manager och Patches",
+    "meta-title": "Nyheter - Morphe"
   },
   "add-source": {
     "subtitle": "Vill du lägga till den här tilläggskällan i Morphe?",
@@ -343,7 +353,8 @@
     "desktop-repo-desc": "Kopiera arkivets URL och lägg till den under Källor i Morphe Desktop:",
     "desktop-copy-repo": "Kopiera arkivets URL",
     "desktop-copy-repo-done": "Arkivets URL kopierad!",
-    "desktop-android-hint": "Redan på din Android-enhet?"
+    "desktop-android-hint": "Redan på din Android-enhet?",
+    "meta-title": "Lägg till källa - Morphe"
   },
   "error": {
     "go-home": "Gå till startsidan",
@@ -358,6 +369,7 @@
     "search-placeholder": "Sök bland frågor …",
     "no-results": "Inga träffar hittades för din sökning",
     "filter-faq": "Vanliga frågor",
-    "filter-troubleshooting": "Felsökning"
+    "filter-troubleshooting": "Felsökning",
+    "search-clear": "Rensa sökning"
   }
 }

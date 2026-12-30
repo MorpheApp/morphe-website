@@ -34,7 +34,9 @@
     "why-3": "參與開源",
     "why-3-desc": "不會寫程式也沒關係，翻譯同樣是很有意義的開源貢獻",
     "why-4": "看見貢獻成果",
-    "why-4-desc": "翻譯經審核後，會隨 Morphe 正式發行版本推出，觸及世界各地的使用者"
+    "why-4-desc": "翻譯經審核後，會隨 Morphe 正式發行版本推出，觸及世界各地的使用者",
+    "meta-description": "協助將 Morphe 翻譯成您的語言。加入我們的貢獻者社群，讓全世界都能使用 Morphe",
+    "meta-title": "協助翻譯 Morphe"
   },
   "analytics": {
     "title": "分析",
@@ -60,14 +62,18 @@
     "feature2-title": "注重隱私",
     "feature2-desc": "MicroG 是以開源方式重新實作的 Google 服務，提供必要功能，同時保護您的隱私",
     "feature3-title": "只需安裝一次",
-    "feature3-desc": "MicroG 只需安裝一次，所有 Morphe 應用程式都能使用。更新 YouTube Morphe 和 YT Music Morphe 時，不必重新安裝"
+    "feature3-desc": "MicroG 只需安裝一次，所有 Morphe 應用程式都能使用。更新 YouTube Morphe 和 YT Music Morphe 時，不必重新安裝",
+    "meta-description": "下載最新的 Morphe MicroG APK，登入 YouTube 與 YouTube Music，使用 Google 帳號並享受流暢播放",
+    "meta-title": "下載 MicroG - Morphe"
   },
   "nav": {
     "faq": "常見問題",
     "theme-toggle": "切換主題",
     "menu-toggle": "切換功能表",
     "scroll-to-top": "回到頂端",
-    "change-language": "變更語言"
+    "change-language": "變更語言",
+    "testimonial-previous": "上一則評價",
+    "testimonial-next": "下一則評價"
   },
   "hero": {
     "title": "改造您的",
@@ -292,7 +298,9 @@
     "contributors-6-months": "最近 6 個月",
     "contributors-3-months": "最近 3 個月",
     "contributors-hint": "選擇一位貢獻者，查看其參與的工作。摘要由 AI 根據提交記錄撰寫",
-    "contributors-commits": "提交"
+    "contributors-commits": "提交",
+    "meta-description": "贊助支持 Morphe，協助資助持續開發、更新與新功能。您的支持讓專案不斷成長",
+    "meta-title": "支持 Morphe - 贊助"
   },
   "changelog": {
     "title": "更新內容",
@@ -307,7 +315,9 @@
     "view-desktop": "檢視桌面版發行版本",
     "view-patches": "檢視修補程式發行版本",
     "no-results": "沒有符合目前篩選條件的發行版本",
-    "no-results-hint": "請調整篩選條件，或顯示預先發行版本"
+    "no-results-hint": "請調整篩選條件，或顯示預先發行版本",
+    "meta-description": "Morphe 更新內容 - Manager 與 Patches 的最新動態",
+    "meta-title": "更新內容 - Morphe"
   },
   "add-source": {
     "subtitle": "確定要將此修補來源新增至 Morphe？",
@@ -343,7 +353,8 @@
     "desktop-copy-repo-done": "已複製存放庫 URL",
     "desktop-copy-link-done": "已複製頁面連結",
     "desktop-copy-link": "複製頁面連結",
-    "desktop-android-hint": "正在使用 Android 裝置嗎？"
+    "desktop-android-hint": "正在使用 Android 裝置嗎？",
+    "meta-title": "新增來源 - Morphe"
   },
   "error": {
     "go-home": "前往首頁",
@@ -358,6 +369,7 @@
     "search-placeholder": "搜尋問題…",
     "no-results": "找不到符合搜尋條件的結果",
     "filter-faq": "常見問題",
-    "filter-troubleshooting": "疑難排解"
+    "filter-troubleshooting": "疑難排解",
+    "search-clear": "清除搜尋"
   }
 }

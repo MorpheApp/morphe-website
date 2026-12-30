@@ -34,7 +34,9 @@
     "why-3": "Contribute to Open Source",
     "why-3-desc": "Translation is a meaningful form of open source contribution — no coding skills required",
     "why-4": "See Your Impact",
-    "why-4-desc": "Your translations are reviewed and shipped in real Morphe releases, reaching users around the world"
+    "why-4-desc": "Your translations are reviewed and shipped in real Morphe releases, reaching users around the world",
+    "meta-description": "Help translate Morphe into your language. Join our community of contributors and make Morphe accessible worldwide",
+    "meta-title": "Help Translate Morphe"
   },
   "analytics": {
     "title": "Analytics",
@@ -60,14 +62,18 @@
     "feature2-title": "Privacy Focused",
     "feature2-desc": "MicroG is an open-source reimplementation of Google services that respects your privacy while providing essential functionality",
     "feature3-title": "One-Time Install",
-    "feature3-desc": "Install MicroG once and it works with all your Morphe apps. No need to reinstall when updating YouTube Morphe and YT Music Morphe"
+    "feature3-desc": "Install MicroG once and it works with all your Morphe apps. No need to reinstall when updating YouTube Morphe and YT Music Morphe",
+    "meta-description": "Download the latest Morphe MicroG APK to enable YouTube and YouTube Music login, Google account support, and seamless playback integration",
+    "meta-title": "Download MicroG - Morphe"
   },
   "nav": {
     "faq": "FAQ",
     "theme-toggle": "Toggle theme",
     "menu-toggle": "Toggle menu",
     "scroll-to-top": "Scroll to top",
-    "change-language": "Change language"
+    "change-language": "Change language",
+    "testimonial-previous": "Previous testimonial",
+    "testimonial-next": "Next testimonial"
   },
   "hero": {
     "title": "Transform Your",
@@ -292,7 +298,9 @@
     "contributors-6-months": "Last 6 months",
     "contributors-3-months": "Last 3 months",
     "contributors-hint": "Select someone to see what they worked on. The summaries are written by AI from their commits",
-    "contributors-commits": "Commits"
+    "contributors-commits": "Commits",
+    "meta-description": "Support Morphe with a donation and help fund ongoing development, updates, and new features. Your contribution keeps the project growing",
+    "meta-title": "Support Morphe - Donate"
   },
   "changelog": {
     "title": "What's New",
@@ -307,7 +315,9 @@
     "view-desktop": "View Desktop Releases",
     "view-patches": "View Patches Releases",
     "no-results": "No releases found with current filters",
-    "no-results-hint": "Try adjusting your filters or show pre-releases"
+    "no-results-hint": "Try adjusting your filters or show pre-releases",
+    "meta-description": "Morphe What's New - Latest updates for Manager and Patches",
+    "meta-title": "What's New - Morphe"
   },
   "add-source": {
     "subtitle": "Do you want to add this patch source to Morphe?",
@@ -343,7 +353,8 @@
     "desktop-copy-repo-done": "Copied repository URL!",
     "desktop-copy-link-done": "Copied page link!",
     "desktop-copy-link": "Copy page link",
-    "desktop-android-hint": "Already on your Android device?"
+    "desktop-android-hint": "Already on your Android device?",
+    "meta-title": "Add Source - Morphe"
   },
   "error": {
     "go-home": "Go to homepage",
@@ -358,6 +369,7 @@
     "search-placeholder": "Search questions…",
     "no-results": "No matches found for your search",
     "filter-faq": "FAQ",
-    "filter-troubleshooting": "Troubleshooting"
+    "filter-troubleshooting": "Troubleshooting",
+    "search-clear": "Clear search"
   }
 }

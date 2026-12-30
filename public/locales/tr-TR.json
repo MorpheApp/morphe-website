@@ -4,7 +4,9 @@
     "change-language": "Dili değiştir",
     "theme-toggle": "Temayı değiştir",
     "menu-toggle": "Menüyü aç",
-    "scroll-to-top": "Yukarı çık"
+    "scroll-to-top": "Yukarı çık",
+    "testimonial-previous": "Önceki yorum",
+    "testimonial-next": "Sonraki yorum"
   },
   "hero": {
     "title": "Dönüştür",
@@ -186,7 +188,9 @@
     "contributors-6-months": "Son 6 ay",
     "contributors-3-months": "Son 3 ay",
     "contributors-hint": "Üzerinde çalıştıklarını görmek için birini seçin. Özetler, commit'lere dayanarak yapay zekâ tarafından yazılır",
-    "contributors-commits": "Commit'ler"
+    "contributors-commits": "Commit'ler",
+    "meta-description": "Bağış yaparak Morphe'yi destekleyin; geliştirmeye, güncellemelere ve yeni özelliklere katkıda bulunun. Katkınız projenin büyümesini sağlar",
+    "meta-title": "Morphe'yi destekle - Bağış yap"
   },
   "microg": {
     "title": "İndir",
@@ -207,7 +211,9 @@
     "feature2-title": "Gizlilik Odaklı",
     "feature2-desc": "Google hizmetlerinin açık kaynaklı yeniden uygulaması",
     "feature3-title": "Tek Seferlik Kurulum",
-    "feature3-desc": "Tüm Morphe uygulamalarıyla çalışır"
+    "feature3-desc": "Tüm Morphe uygulamalarıyla çalışır",
+    "meta-description": "YouTube ve YouTube Music'te oturum açmak, Google hesabınızı kullanmak ve sorunsuz oynatma için en son Morphe MicroG APK'sını indirin",
+    "meta-title": "MicroG'yi indir - Morphe"
   },
   "translate": {
     "title": "Çeviriye Yardım Et",
@@ -231,7 +237,9 @@
     "why-2-desc": "Morphe'yi yeni dillere ve bölgelere taşıyarak dünya genelinde milyonlarca kullanıcıya ulaş",
     "why-3-desc": "Çeviri, anlamlı bir açık kaynak katkı biçimidir — programlama becerisi gerekmez",
     "why-4": "Etkini Gör",
-    "why-4-desc": "Çevirileriniz incelenir ve gerçek Morphe sürümlerinde yayınlanır, dünya genelindeki kullanıcılara ulaşır"
+    "why-4-desc": "Çevirileriniz incelenir ve gerçek Morphe sürümlerinde yayınlanır, dünya genelindeki kullanıcılara ulaşır",
+    "meta-description": "Morphe'yi kendi dilinize çevirmeye yardım edin. Katkıda bulunanlar topluluğumuza katılın ve Morphe'yi tüm dünyada erişilebilir kılın",
+    "meta-title": "Morphe'yi çevirmeye yardım et"
   },
   "error": {
     "404-title": "404 - Sayfa Bulunamadı",
@@ -251,7 +259,9 @@
     "view-desktop": "Desktop sürümlerini görüntüle",
     "view-patches": "Yamalar sürümlerini görüntüle",
     "no-results": "Mevcut filtrelerle eşleşen sürüm bulunamadı",
-    "no-results-hint": "Filtreleri değiştirmeyi veya ön sürümleri göstermeyi deneyin"
+    "no-results-hint": "Filtreleri değiştirmeyi veya ön sürümleri göstermeyi deneyin",
+    "meta-description": "Morphe yenilikleri - Manager ve Patches için en son güncellemeler",
+    "meta-title": "Yenilikler - Morphe"
   },
   "app-features": {
     "title": "Uygulama Özellikleri",
@@ -348,7 +358,8 @@
     "desktop-repo-desc": "Depo bağlantısını kopyalayın ve Morphe Desktop'ta Kaynaklar altına ekleyin:",
     "desktop-copy-repo": "Depo bağlantısını kopyala",
     "desktop-copy-repo-done": "Depo bağlantısı kopyalandı!",
-    "desktop-android-hint": "Zaten Android cihazınızda mısınız?"
+    "desktop-android-hint": "Zaten Android cihazınızda mısınız?",
+    "meta-title": "Kaynak ekle - Morphe"
   },
   "faq-page": {
     "subtitle": "Sıkça sorulan soruların yanıtlarını ve bilinen sorunların çözümlerini bulun",
@@ -358,6 +369,7 @@
     "meta-title": "SSS ve Sorun Giderme - Morphe",
     "no-results": "Aramanızla eşleşen sonuç bulunamadı",
     "filter-faq": "SSS",
-    "filter-troubleshooting": "Sorun Giderme"
+    "filter-troubleshooting": "Sorun Giderme",
+    "search-clear": "Aramayı temizle"
   }
 }
