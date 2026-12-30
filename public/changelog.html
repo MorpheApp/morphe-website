@@ -3,8 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Morphe What's New - Latest updates for Manager and Patches">
-    <title>What's New - Morphe</title>
+    <meta name="description" content="Morphe What's New - Latest updates for Manager and Patches" data-i18n="changelog.meta-description">
+    <title data-i18n="changelog.meta-title">What's New - Morphe</title>
+    <!-- Link preview. Chats and social media do not run scripts, so it is always in English -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Morphe">
+    <meta property="og:title" content="What's New in Morphe">
+    <meta property="og:description" content="Latest updates for Manager, Desktop and Patches">
+    <meta property="og:image" content="https://morphe.software/images/share.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Morphe: Transform your Android apps">
+    <meta name="twitter:card" content="summary_large_image">
     <!-- Theme preloader -->
     <script src="kit/theme-preload.js"></script>
     <!-- Language preloader -->
@@ -40,16 +50,16 @@
         </div>
         <div class="nav-actions">
             <div class="lang-dropdown" id="langDropdownBar">
-                <button class="lang-trigger-compact" id="langTriggerBar" type="button" aria-label="Change language">
+                <button class="lang-trigger-compact" id="langTriggerBar" type="button" aria-label="Change language" data-i18n-aria="nav.change-language">
                     <span class="material-symbols-rounded">translate</span>
                 </button>
                 <div class="lang-menu kit-menu" id="langMenuBar" role="listbox"></div>
             </div>
-            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" data-i18n-aria="nav.theme-toggle">
                 <span class="material-symbols-rounded theme-icon" id="theme-icon-sun">light_mode</span>
                 <span class="material-symbols-rounded theme-icon hidden" id="theme-icon-moon">dark_mode</span>
             </button>
-            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+            <button class="mobile-menu-toggle" aria-label="Toggle menu" data-i18n-aria="nav.menu-toggle">
                 <span class="material-symbols-rounded">menu</span>
             </button>
         </div>
@@ -80,6 +90,7 @@
     </div>
 </div>
 
+<main>
 <!-- Changelog Page -->
 <section class="changelog">
     <div class="container">
@@ -90,7 +101,7 @@
 
         <!-- Filters -->
         <div class="changelog-filters">
-            <div class="filter-buttons pill-tabs brand" role="tablist">
+            <div class="filter-buttons pill-tabs brand" role="group">
                 <button class="filter-btn active" data-filter="all" data-umami-event="Changelog Filter All">
                     <span data-i18n="changelog.filter-all">All</span>
                 </button>
@@ -150,6 +161,7 @@
         </div>
     </div>
 </section>
+</main>
 
 <!-- Footer -->
 <footer class="footer">
@@ -169,7 +181,7 @@
                           data-i18n-link-href="https://umami.is"
                           data-i18n-link-text="Umami"
                           data-i18n-link-attrs='{"target":"_blank","rel":"noopener noreferrer","class":"inline-link","data-umami-event":"Umami Link Click"}'></span>
-                    <span data-i18n="analytics.disclaimer">Morphe does not add analytics or data collection to any patched apps.</span>
+                    <span data-i18n="analytics.disclaimer">Morphe does not add analytics or data collection to any patched apps</span>
                 </details>
                 <a href="https://www.dmca.com/Protection/Status.aspx?ID=58df7b1f-ce9f-4a91-9b07-c79cf576230b"
                    title="DMCA.com Protection Status"
@@ -198,6 +210,7 @@
                     <a href="https://reddit.com/r/MorpheApp" target="_blank" rel="noopener" data-umami-event="Footer Reddit Click">Reddit</a>
                     <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" data-umami-event="Footer Crowdin Click">Crowdin</a>
                     <a href="https://morphe-patches.software" target="_blank" rel="noopener noreferrer" data-i18n="community.patches-title" data-umami-event="Footer Patch Bundles Click">More apps</a>
+                    <a href="donate#contributors" data-i18n="donate.contributors-title">Contributors</a>
                 </div>
                 <div class="footer-column language-selector-container">
                     <h4 data-i18n="footer.language">Language</h4>
@@ -215,13 +228,13 @@
 
         <!-- Bottom bar — copyright centered -->
         <div class="footer-bottom">
-            <p class="footer-copyright">&copy; Morphe. <span data-i18n="footer.copyright">Open source and free forever.</span></p>
+            <p class="footer-copyright">&copy; Morphe. <span data-i18n="footer.copyright">Open source and free forever</span></p>
         </div>
     </div>
 </footer>
 
 <!-- Scroll to Top Button -->
-<button id="scroll-to-top" class="scroll-to-top" aria-label="Scroll to top">
+<button id="scroll-to-top" class="scroll-to-top" aria-label="Scroll to top" data-i18n-aria="nav.scroll-to-top">
     <span class="material-symbols-rounded">arrow_upward</span>
 </button>
 

@@ -1594,13 +1594,20 @@ a.feature-card {
     }
 }
 
+/* Full rows reach both edges of the card, and a shorter last row keeps the same columns */
 .donate-avatars {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 44px);
+    justify-content: space-between;
     gap: 12px;
     align-items: center;
     min-height: 44px;
     padding: 8px 0;
+}
+
+/* The loading and empty texts */
+.donate-avatars > div {
+    grid-column: 1 / -1;
 }
 
 .donate-avatar {
@@ -2791,7 +2798,7 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
 /* Top supporters: a card above the backer grid */
 .donate-spotlight {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 440px));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
     gap: 0.75rem;
     margin-bottom: 1.5rem;
 }
@@ -3001,6 +3008,99 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
 
     .donate-avatars {
         gap: 10px;
+    }
+}
+
+/* Contributors: the backers block with period tabs and a card for each person */
+.contributors-header {
+    flex-wrap: wrap;
+}
+
+.contributors-periods > button,
+.contribution-links .pill-tab {
+    padding: 0.45rem 0.95rem;
+    font-size: 0.85rem;
+}
+
+button.donate-avatar {
+    padding: 0;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.donate-avatar[aria-expanded="true"] {
+    box-shadow: 0 0 0 3px var(--primary-teal);
+}
+
+.contribution-card {
+    position: absolute;
+    inset: var(--card-top) auto auto var(--card-left);
+    width: 360px;
+    max-height: calc(100dvh - 24px);
+    margin: 0;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: var(--bg-card);
+    box-shadow: var(--shadow-xl);
+    color: var(--text-primary);
+}
+
+/* It takes focus only so that Tab continues inside it */
+.contribution-card:focus-visible {
+    outline: none;
+}
+
+.contribution-card:popover-open {
+    animation: releaseIn 0.2s ease-out;
+}
+
+.contribution-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contribution-name {
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.contribution-range {
+    font-size: 0.8125rem;
+    color: var(--text-secondary);
+}
+
+.contribution-summary {
+    margin: 14px 0;
+    padding-inline-start: 18px;
+    font-size: 0.875rem;
+    line-height: 1.45;
+}
+
+.contribution-summary li + li {
+    margin-top: 8px;
+}
+
+.contribution-summary li::marker {
+    color: var(--primary-teal);
+}
+
+.contribution-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+@media (max-width: 600px) {
+    .contributors-periods {
+        justify-content: flex-start;
+    }
+
+    .contribution-card {
+        position: fixed;
+        inset: auto 12px 12px;
+        width: auto;
     }
 }
 

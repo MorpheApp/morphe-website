@@ -3,8 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Support Morphe with a donation and help fund ongoing development, updates, and new features. Your contribution keeps the project growing.">
-    <title>Support Morphe - Donate</title>
+    <meta name="description" content="Support Morphe with a donation and help fund ongoing development, updates, and new features. Your contribution keeps the project growing" data-i18n="donate.meta-description">
+    <title data-i18n="donate.meta-title">Support Morphe - Donate</title>
+    <!-- Link preview. Chats and social media do not run scripts, so it is always in English -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Morphe">
+    <meta property="og:title" content="Support Morphe">
+    <meta property="og:description" content="Help fund development, updates and new features, and meet the people behind Morphe">
+    <meta property="og:image" content="https://morphe.software/images/share.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Morphe: Transform your Android apps">
+    <meta name="twitter:card" content="summary_large_image">
     <!-- Theme preloader -->
     <script src="kit/theme-preload.js"></script>
     <!-- Language preloader -->
@@ -40,16 +50,16 @@
         </div>
         <div class="nav-actions">
             <div class="lang-dropdown" id="langDropdownBar">
-                <button class="lang-trigger-compact" id="langTriggerBar" type="button" aria-label="Change language">
+                <button class="lang-trigger-compact" id="langTriggerBar" type="button" aria-label="Change language" data-i18n-aria="nav.change-language">
                     <span class="material-symbols-rounded">translate</span>
                 </button>
                 <div class="lang-menu kit-menu" id="langMenuBar" role="listbox"></div>
             </div>
-            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" data-i18n-aria="nav.theme-toggle">
                 <span class="material-symbols-rounded theme-icon" id="theme-icon-sun">light_mode</span>
                 <span class="material-symbols-rounded theme-icon hidden" id="theme-icon-moon">dark_mode</span>
             </button>
-            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+            <button class="mobile-menu-toggle" aria-label="Toggle menu" data-i18n-aria="nav.menu-toggle">
                 <span class="material-symbols-rounded">menu</span>
             </button>
         </div>
@@ -80,6 +90,7 @@
     </div>
 </div>
 
+<main>
 <!-- Hero Section -->
 <section id="home" class="hero">
     <div class="hero-container">
@@ -108,7 +119,7 @@
                 </div>
                 <div class="donate-hero-text">
                     <h2 data-i18n="donate.oc-title">Support us on Open Collective</h2>
-                    <p data-i18n="donate.oc-desc">100% transparent — see exactly how every dollar is raised and spent. One-time or recurring, any amount helps.</p>
+                    <p data-i18n="donate.oc-desc">100% transparent — see exactly how every dollar is raised and spent. One-time or recurring, any amount helps</p>
                 </div>
                 <div class="donate-hero-action">
                     <a href="https://opencollective.com/morpheapp"
@@ -140,7 +151,7 @@
                         <div class="donate-tier-amount">
                             <span data-i18n="donate.tier1-amount">Any amount</span>
                         </div>
-                        <div class="donate-tier-desc" data-i18n="donate.tier1-desc">Buy us a coffee. A single contribution to show your appreciation — no commitment required.</div>
+                        <div class="donate-tier-desc" data-i18n="donate.tier1-desc">Buy us a coffee. A single contribution to show your appreciation — no commitment required</div>
                         <div class="donate-tier-cta">
                             <span data-i18n="donate.tier-contribute">Contribute</span>
                             <span class="material-symbols-rounded">arrow_forward</span>
@@ -157,7 +168,7 @@
                         <div class="donate-tier-emoji"><span class="material-symbols-rounded">star</span></div>
                         <div class="donate-tier-name" data-i18n="donate.tier2-name">Backer</div>
                         <div class="donate-tier-amount">$5<span class="donate-tier-period" data-i18n="donate.per-month">/mo</span></div>
-                        <div class="donate-tier-desc" data-i18n="donate.tier2-desc">Become a recurring supporter and help us plan for the long term. Your name appears on our backers list.</div>
+                        <div class="donate-tier-desc" data-i18n="donate.tier2-desc">Become a recurring supporter and help us plan for the long term. Your name appears on our backers list</div>
                         <div class="donate-tier-cta">
                             <span data-i18n="donate.tier-contribute">Contribute</span>
                             <span class="material-symbols-rounded">arrow_forward</span>
@@ -173,7 +184,7 @@
                         <div class="donate-tier-emoji"><span class="material-symbols-rounded">emoji_events</span></div>
                         <div class="donate-tier-name" data-i18n="donate.tier3-name">Mega Supporter</div>
                         <div class="donate-tier-amount">$50<span class="donate-tier-period" data-i18n="donate.per-month">/mo</span></div>
-                        <div class="donate-tier-desc" data-i18n="donate.tier3-desc">Make a significant impact on Morphe's future and help us maintain the regular updates users love. Your name appears prominently on our backers list.</div>
+                        <div class="donate-tier-desc" data-i18n="donate.tier3-desc">Make a significant impact on Morphe's future and help us maintain the regular updates users love. Your name appears prominently on our backers list</div>
                         <div class="donate-tier-cta">
                             <span data-i18n="donate.tier-contribute">Contribute</span>
                             <span class="material-symbols-rounded">arrow_forward</span>
@@ -199,11 +210,50 @@
                         <span class="material-symbols-rounded">open_in_new</span>
                     </a>
                 </div>
-                <p class="donate-backers-thanks" data-i18n="donate.backers-thanks">Every backer helps keep Morphe free and open. Thank you all.</p>
+                <p class="donate-backers-thanks" data-i18n="donate.backers-thanks">Every backer helps keep Morphe free and open. Thank you all</p>
                 <div class="donate-spotlight" id="donate-spotlight" hidden></div>
                 <div class="donate-avatars" id="donate-avatars">
                     <div id="donate-state-loading" data-i18n="donate.backers-loading">Loading…</div>
                     <div id="donate-state-empty" data-i18n="donate.backers-empty" hidden>Be the first to support Morphe!</div>
+                </div>
+            </div>
+
+            <!-- Contributors, shown once they are loaded -->
+            <div class="donate-backers" id="contributors" hidden>
+                <div class="donate-backers-header contributors-header">
+                    <div class="donate-backers-title">
+                        <span class="material-symbols-rounded">code</span>
+                        <span id="contributors-title" data-i18n="donate.contributors-title">Contributors</span>
+                        <span class="donate-backers-count" id="contributors-count"></span>
+                    </div>
+                    <div class="pill-tabs brand contributors-periods" id="contributors-periods" role="group" aria-labelledby="contributors-title">
+                        <button type="button" class="active" aria-pressed="true" data-period="contributors" data-i18n="donate.contributors-all-time">All time</button>
+                        <button type="button" aria-pressed="false" data-period="contributors_6_months" data-i18n="donate.contributors-6-months">Last 6 months</button>
+                        <button type="button" aria-pressed="false" data-period="contributors_3_months" data-i18n="donate.contributors-3-months">Last 3 months</button>
+                    </div>
+                </div>
+                <p class="donate-backers-thanks" data-i18n="donate.contributors-hint">Select someone to see what they worked on. The summaries are written by AI from their commits</p>
+                <div class="donate-avatars" id="contributors-avatars"></div>
+
+                <div class="contribution-card" id="contribution-card" popover role="dialog" aria-labelledby="contribution-name" tabindex="-1">
+                    <div class="contribution-head">
+                        <span class="donate-avatar"></span>
+                        <div>
+                            <div class="contribution-name" id="contribution-name"></div>
+                            <div class="contribution-range"></div>
+                        </div>
+                    </div>
+                    <ul class="contribution-summary"></ul>
+                    <div class="contribution-links">
+                        <a class="pill-tab" id="contribution-commits" target="_blank" rel="noopener noreferrer" data-umami-event="Contributor Commits Click">
+                            <span data-i18n="donate.contributors-commits">Commits</span>
+                            <span id="contribution-commits-count"></span>
+                        </a>
+                        <a class="pill-tab" id="contribution-profile" target="_blank" rel="noopener noreferrer" data-umami-event="Contributor Profile Click">
+                            GitHub
+                            <span class="material-symbols-rounded">open_in_new</span>
+                        </a>
+                    </div>
                 </div>
             </div>
 
@@ -231,6 +281,7 @@
 
     </div>
 </section>
+</main>
 
 <!-- Footer -->
 <footer class="footer">
@@ -250,7 +301,7 @@
                           data-i18n-link-href="https://umami.is"
                           data-i18n-link-text="Umami"
                           data-i18n-link-attrs='{"target":"_blank","rel":"noopener noreferrer","class":"inline-link","data-umami-event":"Umami Link Click"}'></span>
-                    <span data-i18n="analytics.disclaimer">Morphe does not add analytics or data collection to any patched apps.</span>
+                    <span data-i18n="analytics.disclaimer">Morphe does not add analytics or data collection to any patched apps</span>
                 </details>
                 <a href="https://www.dmca.com/Protection/Status.aspx?ID=58df7b1f-ce9f-4a91-9b07-c79cf576230b"
                    title="DMCA.com Protection Status"
@@ -279,6 +330,7 @@
                     <a href="https://reddit.com/r/MorpheApp" target="_blank" rel="noopener" data-umami-event="Footer Reddit Click">Reddit</a>
                     <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" data-umami-event="Footer Crowdin Click">Crowdin</a>
                     <a href="https://morphe-patches.software" target="_blank" rel="noopener noreferrer" data-i18n="community.patches-title" data-umami-event="Footer Patch Bundles Click">More apps</a>
+                    <a href="donate#contributors" data-i18n="donate.contributors-title">Contributors</a>
                 </div>
                 <div class="footer-column language-selector-container">
                     <h4 data-i18n="footer.language">Language</h4>
@@ -296,7 +348,7 @@
 
         <!-- Bottom bar -->
         <div class="footer-bottom">
-            <p class="footer-copyright">&copy; Morphe. <span data-i18n="footer.copyright">Open source and free forever.</span></p>
+            <p class="footer-copyright">&copy; Morphe. <span data-i18n="footer.copyright">Open source and free forever</span></p>
         </div>
     </div>
 </footer>
@@ -305,5 +357,6 @@
 <script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
 <script src="js/donate.js"></script>
+<script src="js/contributors.js"></script>
 </body>
 </html>

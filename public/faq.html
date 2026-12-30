@@ -5,6 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Morphe FAQ & Troubleshooting - Find answers to common questions and solutions to known issues" data-i18n="faq-page.meta-description">
     <title data-i18n="faq-page.meta-title">FAQ & Troubleshooting - Morphe</title>
+    <!-- Link preview. Chats and social media do not run scripts, so it is always in English -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Morphe">
+    <meta property="og:title" content="Morphe FAQ &amp; Troubleshooting">
+    <meta property="og:description" content="Answers to common questions and solutions to known issues">
+    <meta property="og:image" content="https://morphe.software/images/share.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Morphe: Transform your Android apps">
+    <meta name="twitter:card" content="summary_large_image">
     <!-- Theme preloader -->
     <script src="kit/theme-preload.js"></script>
     <!-- Language preloader -->
@@ -84,6 +94,7 @@
     </div>
 </div>
 
+<main>
 <!-- FAQ & Troubleshooting Page -->
 <section class="changelog">
     <div class="container">
@@ -96,8 +107,8 @@
         <div class="changelog-filters">
             <label class="faq-search-container kit-search kit-search-lg">
                 <span class="material-symbols-rounded kit-search-icon">search</span>
-                <input type="search" id="faq-search" class="kit-search-input" autocomplete="off" data-i18n-placeholder="faq-page.search-placeholder" data-i18n-aria="faq-page.search-placeholder" placeholder="Search questions...">
-                <button type="button" id="faq-search-clear" class="kit-search-clear" aria-label="Clear search">
+                <input type="search" id="faq-search" class="kit-search-input" autocomplete="off" data-i18n-placeholder="faq-page.search-placeholder" data-i18n-aria="faq-page.search-placeholder" placeholder="Search questions…">
+                <button type="button" id="faq-search-clear" class="kit-search-clear" aria-label="Clear search" data-i18n-aria="faq-page.search-clear">
                     <span class="material-symbols-rounded">close</span>
                 </button>
             </label>
@@ -111,7 +122,7 @@
         <!-- No Results -->
         <div id="faq-no-results" class="faq-no-results hidden">
             <span class="material-symbols-rounded">search_off</span>
-            <p data-i18n="faq-page.no-results">No matches found for your search.</p>
+            <p data-i18n="faq-page.no-results">No matches found for your search</p>
         </div>
 
         <!-- Hidden elements for i18n extraction -->
@@ -121,6 +132,7 @@
         </div>
     </div>
 </section>
+</main>
 
 <!-- Footer -->
 <footer class="footer">
@@ -140,7 +152,7 @@
                           data-i18n-link-href="https://umami.is"
                           data-i18n-link-text="Umami"
                           data-i18n-link-attrs='{"target":"_blank","rel":"noopener noreferrer","class":"inline-link","data-umami-event":"Umami Link Click"}'></span>
-                    <span data-i18n="analytics.disclaimer">Morphe does not add analytics or data collection to any patched apps.</span>
+                    <span data-i18n="analytics.disclaimer">Morphe does not add analytics or data collection to any patched apps</span>
                 </details>
                 <a href="https://www.dmca.com/Protection/Status.aspx?ID=58df7b1f-ce9f-4a91-9b07-c79cf576230b"
                    title="DMCA.com Protection Status"
@@ -169,6 +181,7 @@
                     <a href="https://reddit.com/r/MorpheApp" target="_blank" rel="noopener" data-umami-event="Footer Reddit Click">Reddit</a>
                     <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" data-umami-event="Footer Crowdin Click">Crowdin</a>
                     <a href="https://morphe-patches.software" target="_blank" rel="noopener noreferrer" data-i18n="community.patches-title" data-umami-event="Footer Patch Bundles Click">More apps</a>
+                    <a href="donate#contributors" data-i18n="donate.contributors-title">Contributors</a>
                 </div>
                 <div class="footer-column language-selector-container">
                     <h4 data-i18n="footer.language">Language</h4>
@@ -186,7 +199,7 @@
 
         <!-- Bottom bar — copyright centered -->
         <div class="footer-bottom">
-            <p class="footer-copyright">&copy; Morphe. <span data-i18n="footer.copyright">Open source and free forever.</span></p>
+            <p class="footer-copyright">&copy; Morphe. <span data-i18n="footer.copyright">Open source and free forever</span></p>
         </div>
     </div>
 </footer>
