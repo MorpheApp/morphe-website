@@ -14,6 +14,10 @@ on:
     branches:
       - dev
 
+# One deploy per branch at a time, so an older one cannot finish last and replace a newer one
+concurrency:
+  group: deploy-${{ github.ref }}
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -70,9 +74,9 @@ jobs:
       - name: Fetch and Update Morphe Manager Download Link
         run: |
           MANAGER_PROPS_URL="https://raw.githubusercontent.com/MorpheApp/morphe-manager/refs/heads/main/app-release.json"
-          VERSION=$(curl -s "$MANAGER_PROPS_URL" | jq -r '.version')
+          VERSION=$(curl -sf "$MANAGER_PROPS_URL" | jq -r '.version // empty')
           if [ -z "$VERSION" ]; then
-            echo "Error: Could not find version string in gradle.properties." >&2
+            echo "Error: Could not find the version in app-release.json." >&2
             exit 1
           fi
           # A manager release is likely in progress and main briefly has a dev version.
@@ -155,7 +159,8 @@ jobs:
       # Pull requests from forks have no access to the Cloudflare secrets, so they only test the build
       - name: Install Wrangler
         if: env.SKIP_DEPLOY != 'true' && github.event.pull_request.head.repo.fork != true
-        run: npm install -g wrangler
+        # Pinned, because it gets the Cloudflare token. Update the version by hand
+        run: npm install -g wrangler@4.177.0
 
       - name: Deploy with Wrangler
         if: env.SKIP_DEPLOY != 'true' && github.event.pull_request.head.repo.fork != true

@@ -39,6 +39,13 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
+// The DMCA status page shows the page that the visitor came from
+document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('a.dmca-badge').forEach(badge => {
+        badge.search += '&refurl=' + encodeURIComponent(location.href);
+    });
+});
+
 // Scroll-reveal animations
 document.addEventListener('DOMContentLoaded', function() {
     // Mark elements that should animate on scroll.

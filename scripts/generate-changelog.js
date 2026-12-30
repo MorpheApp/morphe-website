@@ -20,6 +20,8 @@ const DESKTOP_REPO = repoUrlFromRaw(DESKTOP_URL);
 const MAX_MANAGER_RELEASES = 10;
 const MAX_PATCHES_RELEASES = 10;
 const MAX_DESKTOP_RELEASES = 10;
+// Per product. Enough for all pre-releases between two stable ones, older changes are in the stable notes
+const MAX_DEV_RELEASES = 30;
 
 const categoryConfig = {
     'features': { icon: 'auto_awesome', class: 'icon-added' },
@@ -33,6 +35,12 @@ const categoryConfig = {
 function fetchUrl(url) {
     return new Promise((resolve, reject) => {
         https.get(url, (res) => {
+            if (res.statusCode !== 200) {
+                res.resume();
+                reject(new Error(`HTTP ${res.statusCode} fetching ${url}`));
+                return;
+            }
+
             let data = '';
             res.on('data', chunk => data += chunk);
             res.on('end', () => resolve(data));
@@ -187,9 +195,10 @@ function escapeHtml(text) {
 
 function parseMarkdown(text) {
     text = text.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
-    text = text.replace(/__(.+?)__/g, '<strong>$1</strong>');
+    // Underscores inside a word belong to a name such as WEB_REMIX
+    text = text.replace(/(?<!\w)__(.+?)__(?!\w)/g, '<strong>$1</strong>');
     text = text.replace(/\*(.+?)\*/g, '<em>$1</em>');
-    text = text.replace(/_(.+?)_/g, '<em>$1</em>');
+    text = text.replace(/(?<!\w)_(.+?)_(?!\w)/g, '<em>$1</em>');
     text = text.replace(/`(.+?)`/g, '<code>$1</code>');
     return text;
 }
@@ -249,8 +258,9 @@ function generateVersionCard(version, repoUrl) {
 
         changes.forEach(change => {
             let formattedChange = escapeHtml(change);
-            formattedChange = parseLinks(formattedChange, repoUrl);
+            // Links go last: their target="_blank" would be read as Markdown emphasis
             formattedChange = parseMarkdown(formattedChange);
+            formattedChange = parseLinks(formattedChange, repoUrl);
             html += `<li>${formattedChange}</li>`;
         });
 
@@ -276,6 +286,10 @@ async function generateChangelog() {
     const patchesVersions = parseChangelog(patchesMd, 'patches');
     const desktopVersions = parseChangelog(desktopMd, 'desktop');
 
+    if ([managerVersions, patchesVersions, desktopVersions].some(versions => versions.length === 0)) {
+        throw new Error('A changelog has no releases, its format may have changed');
+    }
+
     function limitStableWithDev(versions, maxStable) {
         const stable = versions
             .filter(v => !v.isDev)
@@ -292,7 +306,8 @@ async function generateChangelog() {
                 const dateCompare = new Date(b.date) - new Date(a.date);
                 if (dateCompare !== 0) return dateCompare;
                 return compareVersions(b.version, a.version);
-            });
+            })
+            .slice(0, MAX_DEV_RELEASES);
 
         return [...stable, ...dev];
     }
@@ -331,4 +346,7 @@ async function generateChangelog() {
     console.log('✨ Changelog generated successfully!');
 }
 
-generateChangelog().catch(console.error);
+generateChangelog().catch(err => {
+    console.error('❌ Changelog generation failed:', err.message);
+    process.exit(1);
+});
