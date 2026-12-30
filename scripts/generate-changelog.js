@@ -187,9 +187,10 @@ function escapeHtml(text) {
 
 function parseMarkdown(text) {
     text = text.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
-    text = text.replace(/__(.+?)__/g, '<strong>$1</strong>');
+    // Underscores inside a word belong to a name such as WEB_REMIX
+    text = text.replace(/(?<!\w)__(.+?)__(?!\w)/g, '<strong>$1</strong>');
     text = text.replace(/\*(.+?)\*/g, '<em>$1</em>');
-    text = text.replace(/_(.+?)_/g, '<em>$1</em>');
+    text = text.replace(/(?<!\w)_(.+?)_(?!\w)/g, '<em>$1</em>');
     text = text.replace(/`(.+?)`/g, '<code>$1</code>');
     return text;
 }
@@ -249,8 +250,9 @@ function generateVersionCard(version, repoUrl) {
 
         changes.forEach(change => {
             let formattedChange = escapeHtml(change);
-            formattedChange = parseLinks(formattedChange, repoUrl);
+            // Links go last: their target="_blank" would be read as Markdown emphasis
             formattedChange = parseMarkdown(formattedChange);
+            formattedChange = parseLinks(formattedChange, repoUrl);
             html += `<li>${formattedChange}</li>`;
         });
 
