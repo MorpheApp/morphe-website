@@ -180,7 +180,13 @@
     "backers-all": "すべて表示",
     "backers-loading": "読み込み中…",
     "backers-empty": "最初にMorpheを支援しましょう！",
-    "backers-thanks": "皆さまのご支援が Morphe を無料でオープンなまま保っています。本当にありがとうございます。"
+    "backers-thanks": "皆さまのご支援が Morphe を無料でオープンなまま保っています。本当にありがとうございます。",
+    "contributors-title": "コントリビューター",
+    "contributors-all-time": "全期間",
+    "contributors-6-months": "過去6か月",
+    "contributors-3-months": "過去3か月",
+    "contributors-hint": "選択すると、その人が取り組んだ内容を確認できます。概要はコミットをもとにAIが作成しています。",
+    "contributors-commits": "コミット"
   },
   "microg": {
     "title": "ダウンロード:",

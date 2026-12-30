@@ -286,7 +286,13 @@
     "backers-all": "عرض الكل",
     "backers-loading": "جارٍ التحميل…",
     "backers-empty": "كن أول من يدعم Morphe!",
-    "backers-thanks": "كل داعم يساعد في إبقاء Morphe مجانيًا ومفتوح المصدر. شكرًا لكم جميعًا."
+    "backers-thanks": "كل داعم يساعد في إبقاء Morphe مجانيًا ومفتوح المصدر. شكرًا لكم جميعًا.",
+    "contributors-title": "المساهمون",
+    "contributors-all-time": "كل الأوقات",
+    "contributors-6-months": "آخر 6 أشهر",
+    "contributors-3-months": "آخر 3 أشهر",
+    "contributors-hint": "اختر شخصًا لمعرفة ما عمل عليه. الملخصات يكتبها الذكاء الاصطناعي استنادًا إلى الـ commits الخاصة به.",
+    "contributors-commits": "الـ commits"
   },
   "changelog": {
     "title": "ما الجديد",

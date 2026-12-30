@@ -286,7 +286,13 @@
     "backers-all": "See all",
     "backers-loading": "Loading…",
     "backers-empty": "Be the first to support Morphe!",
-    "backers-thanks": "Every backer helps keep Morphe free and open. Thank you all."
+    "backers-thanks": "Every backer helps keep Morphe free and open. Thank you all.",
+    "contributors-title": "Contributors",
+    "contributors-all-time": "All time",
+    "contributors-6-months": "Last 6 months",
+    "contributors-3-months": "Last 3 months",
+    "contributors-hint": "Select someone to see what they worked on. The summaries are written by AI from their commits.",
+    "contributors-commits": "Commits"
   },
   "changelog": {
     "title": "What's New",

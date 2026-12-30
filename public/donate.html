@@ -207,6 +207,45 @@
                 </div>
             </div>
 
+            <!-- Contributors, shown once they are loaded -->
+            <div class="donate-backers" id="contributors" hidden>
+                <div class="donate-backers-header contributors-header">
+                    <div class="donate-backers-title">
+                        <span class="material-symbols-rounded">code</span>
+                        <span id="contributors-title" data-i18n="donate.contributors-title">Contributors</span>
+                        <span class="donate-backers-count" id="contributors-count"></span>
+                    </div>
+                    <div class="pill-tabs brand contributors-periods" id="contributors-periods" role="group" aria-labelledby="contributors-title">
+                        <button type="button" class="active" aria-pressed="true" data-period="contributors" data-i18n="donate.contributors-all-time">All time</button>
+                        <button type="button" aria-pressed="false" data-period="contributors_6_months" data-i18n="donate.contributors-6-months">Last 6 months</button>
+                        <button type="button" aria-pressed="false" data-period="contributors_3_months" data-i18n="donate.contributors-3-months">Last 3 months</button>
+                    </div>
+                </div>
+                <p class="donate-backers-thanks" data-i18n="donate.contributors-hint">Select someone to see what they worked on. The summaries are written by AI from their commits.</p>
+                <div class="donate-avatars" id="contributors-avatars"></div>
+
+                <div class="contribution-card" id="contribution-card" popover role="dialog" aria-labelledby="contribution-name" tabindex="-1">
+                    <div class="contribution-head">
+                        <span class="donate-avatar"></span>
+                        <div>
+                            <div class="contribution-name" id="contribution-name"></div>
+                            <div class="contribution-range"></div>
+                        </div>
+                    </div>
+                    <ul class="contribution-summary"></ul>
+                    <div class="contribution-links">
+                        <a class="pill-tab" id="contribution-commits" target="_blank" rel="noopener noreferrer" data-umami-event="Contributor Commits Click">
+                            <span data-i18n="donate.contributors-commits">Commits</span>
+                            <span id="contribution-commits-count"></span>
+                        </a>
+                        <a class="pill-tab" id="contribution-profile" target="_blank" rel="noopener noreferrer" data-umami-event="Contributor Profile Click">
+                            GitHub
+                            <span class="material-symbols-rounded">open_in_new</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
         </div>
 
         <!-- Why Donate — horizontal strip -->
@@ -279,6 +318,7 @@
                     <a href="https://reddit.com/r/MorpheApp" target="_blank" rel="noopener" data-umami-event="Footer Reddit Click">Reddit</a>
                     <a href="https://crowdin.com/project/morphe" target="_blank" rel="noopener noreferrer" data-umami-event="Footer Crowdin Click">Crowdin</a>
                     <a href="https://morphe-patches.software" target="_blank" rel="noopener noreferrer" data-i18n="community.patches-title" data-umami-event="Footer Patch Bundles Click">More apps</a>
+                    <a href="donate#contributors" data-i18n="donate.contributors-title">Contributors</a>
                 </div>
                 <div class="footer-column language-selector-container">
                     <h4 data-i18n="footer.language">Language</h4>
@@ -305,5 +345,6 @@
 <script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
 <script src="js/donate.js"></script>
+<script src="js/contributors.js"></script>
 </body>
 </html>

@@ -180,7 +180,13 @@
     "backers-all": "Alles bekijken",
     "backers-loading": "Laden…",
     "backers-empty": "Wees de eerste die Morphe ondersteunt!",
-    "backers-thanks": "Elke backer helpt Morphe gratis en open te houden. Iedereen bedankt."
+    "backers-thanks": "Elke backer helpt Morphe gratis en open te houden. Iedereen bedankt.",
+    "contributors-title": "Bijdragers",
+    "contributors-all-time": "Altijd",
+    "contributors-6-months": "Afgelopen 6 maanden",
+    "contributors-3-months": "Afgelopen 3 maanden",
+    "contributors-hint": "Selecteer iemand om te zien waaraan diegene heeft gewerkt. De samenvattingen zijn door AI geschreven op basis van de commits.",
+    "contributors-commits": "Commits"
   },
   "microg": {
     "title": "Downloaden",

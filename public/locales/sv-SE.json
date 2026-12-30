@@ -286,7 +286,13 @@
     "backers-all": "Se alla",
     "backers-loading": "Läser in …",
     "backers-empty": "Bli den första som stöder Morphe!",
-    "backers-thanks": "Varje supporter hjälper till att hålla Morphe gratis och öppet. Tack till er alla."
+    "backers-thanks": "Varje supporter hjälper till att hålla Morphe gratis och öppet. Tack till er alla.",
+    "contributors-title": "Bidragsgivare",
+    "contributors-all-time": "Hela tiden",
+    "contributors-6-months": "Senaste 6 månaderna",
+    "contributors-3-months": "Senaste 3 månaderna",
+    "contributors-hint": "Välj någon för att se vad personen har arbetat med. Sammanfattningarna skrivs av AI utifrån personens commits.",
+    "contributors-commits": "Commits"
   },
   "changelog": {
     "title": "Nyheter",

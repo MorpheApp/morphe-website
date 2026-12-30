@@ -180,7 +180,13 @@
     "backers-all": "Tümünü gör",
     "backers-loading": "Yükleniyor…",
     "backers-empty": "Morphe'yi destekleyen ilk kişi olun!",
-    "backers-thanks": "Her destekçi, Morphe’nin ücretsiz ve açık kalmasına yardım ediyor. Hepinize teşekkürler."
+    "backers-thanks": "Her destekçi, Morphe’nin ücretsiz ve açık kalmasına yardım ediyor. Hepinize teşekkürler.",
+    "contributors-title": "Katkıda bulunanlar",
+    "contributors-all-time": "Tüm zamanlar",
+    "contributors-6-months": "Son 6 ay",
+    "contributors-3-months": "Son 3 ay",
+    "contributors-hint": "Üzerinde çalıştıklarını görmek için birini seçin. Özetler, commit'lere dayanarak yapay zekâ tarafından yazılır.",
+    "contributors-commits": "Commit'ler"
   },
   "microg": {
     "title": "İndir",
