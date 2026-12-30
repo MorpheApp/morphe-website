@@ -84,6 +84,22 @@
         document.getElementById('contributors-count').textContent = formatNumber(people.length);
     }
 
+    // Avatars glide from their old places to the new ones, and those who were not shown fade in
+    function renderGridAnimated() {
+        const before = new Map(Array.from(grid.children, el => [el.dataset.login, el.getBoundingClientRect()]));
+        renderGrid();
+        if (window.kit.reduceMotion.matches) return;
+
+        // Measured all at once, since reading a position after starting an animation is slow
+        const moves = Array.from(grid.children, el => [el, before.get(el.dataset.login), el.getBoundingClientRect()]);
+        moves.forEach(([el, from, to]) => {
+            const start = from
+                ? { transform: `translate(${from.left - to.left}px, ${from.top - to.top}px)` }
+                : { opacity: 0, transform: 'scale(0.6)' };
+            el.animate([start, {}], { duration: 420, easing: 'cubic-bezier(0.2, 0.9, 0.3, 1.05)' });
+        });
+    }
+
     function getContribution(login) {
         return data.contributor_details?.[period]?.[login];
     }
@@ -216,7 +232,7 @@
             button.setAttribute('aria-pressed', String(button === tab));
         });
         window.kit.placePill(tabs);
-        renderGrid();
+        renderGridAnimated();
     });
 
     ['i18nReady', 'i18nLanguageChanged'].forEach(name => window.addEventListener(name, event => {
