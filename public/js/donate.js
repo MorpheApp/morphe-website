@@ -13,6 +13,12 @@
     var MEGA_RECENT_AMOUNT = 50;
     var MEGA_RECENT_DAYS   = 30;
 
+    // The last loaded list, shown at once on the next visit while a new one loads
+    var CACHE_KEY = 'donate-backers';
+    // A few rows are enough; the rest sit behind the "+N" link to Open Collective
+    var MAX_AVATARS = 119;
+    var MAX_AVATARS_PHONE = 35;
+
     function membersQuery(offset) {
         return [
             '{ collective(slug: "' + OC_SLUG + '") {',
@@ -82,10 +88,39 @@
         });
     }
 
-    function showEmpty(stateLoadId, stateEmptyId) {
-        var stateLoad  = document.getElementById(stateLoadId);
-        var stateEmpty = document.getElementById(stateEmptyId);
-        if (stateLoad)  stateLoad.hidden  = true;
+    function avatarLimit() {
+        return window.matchMedia('(max-width: 600px)').matches ? MAX_AVATARS_PHONE : MAX_AVATARS;
+    }
+
+    // Placeholders in the place of the cards and avatars, so the page does not jump when they load
+    function showSkeleton() {
+        [
+            ['donate-spotlight', 'spotlight-skeleton', 3],
+            ['donate-avatars', 'donate-avatar', avatarLimit() + 1]
+        ].forEach(function (item) {
+            var box = document.getElementById(item[0]);
+            if (!box) return;
+            box.classList.add('donate-loading');
+            for (var i = 0; i < item[2]; i++) {
+                var placeholder = document.createElement('span');
+                placeholder.className = item[1] + ' donate-skeleton';
+                box.appendChild(placeholder);
+            }
+        });
+    }
+
+    function hideSkeleton() {
+        document.querySelectorAll('.donate-skeleton').forEach(function (el) { el.remove(); });
+        document.querySelectorAll('.donate-loading').forEach(function (el) { el.classList.remove('donate-loading'); });
+        var stateLoad = document.getElementById('donate-state-loading');
+        if (stateLoad) stateLoad.hidden = true;
+    }
+
+    function showEmpty() {
+        var spotlight  = document.getElementById('donate-spotlight');
+        var stateEmpty = document.getElementById('donate-state-empty');
+        hideSkeleton();
+        if (spotlight)  spotlight.hidden  = true;
         if (stateEmpty) stateEmpty.hidden = false;
     }
 
@@ -96,17 +131,8 @@
                name.indexOf('sponsor') !== -1;
     }
 
-    function buildBackers(nodes, totalCount, recentTotals) {
-        var container = document.getElementById('donate-avatars');
-        var stateLoad = document.getElementById('donate-state-loading');
-        if (!container) return;
-        if (stateLoad) stateLoad.hidden = true;
-
-        if (!nodes || !Array.isArray(nodes) || nodes.length === 0) {
-            showEmpty('donate-state-loading', 'donate-state-empty');
-            return;
-        }
-
+    // Turns the API data into what the page shows, small enough to be cached
+    function collectBackers(nodes, totalCount, recentTotals) {
         // Aggregate backers by account slug to avoid duplicates
         var uniqueBackers = {};
         var validNodesCount = 0;
@@ -138,11 +164,6 @@
             return uniqueBackers[slug];
         });
 
-        if (aggregatedNodes.length === 0) {
-            showEmpty('donate-state-loading', 'donate-state-empty');
-            return;
-        }
-
         // Separate Mega Supporters and others
         var megaSupporters = aggregatedNodes.filter(function(n) { return n.isMega; });
         var otherBackers = aggregatedNodes.filter(function(n) { return !n.isMega; });
@@ -163,19 +184,44 @@
             return dateA - dateB;
         });
 
+        function compact(backer) {
+            var account = backer.account;
+            return {
+                account: { name: account.name, imageUrl: account.imageUrl, slug: account.slug, website: account.website },
+                createdAt: backer.createdAt
+            };
+        }
+
+        return {
+            total: totalCount,
+            mega: megaSupporters.map(compact),
+            others: otherBackers.slice(0, MAX_AVATARS).map(compact),
+            // Everyone outside the mega cards, including those without a public account
+            othersTotal: Math.max(0, totalCount - validNodesCount) + otherBackers.length
+        };
+    }
+
+    function renderBackers(backers) {
+        var container = document.getElementById('donate-avatars');
+        if (!container) return;
+        hideSkeleton();
+        container.querySelectorAll('.donate-avatar').forEach(function (el) { el.remove(); });
+
+        if (backers.mega.length === 0 && backers.others.length === 0) {
+            showEmpty();
+            return;
+        }
+
         var countEl = document.getElementById('donate-backers-count');
-        if (countEl && totalCount) {
-            countEl.textContent = totalCount.toLocaleString();
+        if (countEl && backers.total) {
+            countEl.textContent = backers.total.toLocaleString();
             countEl.hidden = false;
         }
 
-        renderSpotlight(megaSupporters);
-        // A few rows are enough; the rest sit behind the "+N" link to Open Collective
-        var cap = window.matchMedia('(max-width: 600px)').matches ? 35 : 119;
-        var allBackers = otherBackers.slice(0, cap);
-        var hiddenBackers = otherBackers.length - allBackers.length;
+        renderSpotlight(backers.mega);
+        var shown = backers.others.slice(0, avatarLimit());
 
-        allBackers.forEach(function (node) {
+        shown.forEach(function (node) {
             var account = node.account;
             var displayName = (account.name && account.name.trim()) || 'Backer';
 
@@ -205,7 +251,7 @@
             container.appendChild(a);
         });
 
-        var remaining = Math.max(0, totalCount - validNodesCount) + hiddenBackers;
+        var remaining = backers.othersTotal - shown.length;
         if (remaining > 0) {
             var more = document.createElement('a');
             more.href       = 'https://opencollective.com/morpheapp#section-contributors';
@@ -253,7 +299,9 @@
     // Top supporters sit above the grid with their own card
     function renderSpotlight(nodes) {
         var box = document.getElementById('donate-spotlight');
-        if (!box || !nodes.length) return;
+        if (!box) return;
+        box.replaceChildren();
+        box.hidden = !nodes.length;
         var lang = (window.i18n && window.i18n.getCurrentLanguage && window.i18n.getCurrentLanguage()) || document.documentElement.lang || 'en';
         var label = (window.i18n && window.i18n.translate && window.i18n.translate('donate.tier3-name')) || 'Mega Supporter';
         if (label === 'donate.tier3-name') label = 'Mega Supporter';
@@ -323,13 +371,33 @@
             card.appendChild(go);
             box.appendChild(card);
         });
-        box.hidden = false;
     }
 
-    function onFail(err) {
-        console.error('Failed to load backers', err);
-        showEmpty('donate-state-loading', 'donate-state-empty');
+    function readCache() {
+        try {
+            return localStorage.getItem(CACHE_KEY);
+        } catch (e) {
+            return null;
+        }
     }
+
+    function writeCache(json) {
+        try {
+            localStorage.setItem(CACHE_KEY, json);
+        } catch (e) {
+            // Storage can be full or blocked, the list then loads every time
+        }
+    }
+
+    var cached = readCache();
+    if (cached) {
+        try {
+            renderBackers(JSON.parse(cached));
+        } catch (e) {
+            cached = null;
+        }
+    }
+    if (!cached) showSkeleton();
 
     var membersRequest = fetchAll(
         membersQuery,
@@ -339,12 +407,28 @@
     // Recent totals only add badges, so a failure here should not hide the backer list
     var recentRequest = fetchRecentTotals().catch(function (err) {
         console.error('Failed to load recent contributions', err);
-        return {};
+        return null;
     });
 
     Promise.all([membersRequest, recentRequest])
         .then(function (results) {
-            buildBackers(results[0].nodes, results[0].totalCount, results[1]);
+            var recentTotals = results[1];
+            // Without the recent totals some mega supporters would be missing, so a full cached list is better
+            if (!recentTotals && cached) return;
+
+            var backers = collectBackers(results[0].nodes, results[0].totalCount, recentTotals || {});
+            var json = JSON.stringify(backers);
+            if (json !== cached) renderBackers(backers);
+            if (recentTotals && backers.total) writeCache(json);
         })
-        .catch(onFail);
+        .catch(function (err) {
+            console.error('Failed to load backers', err);
+            if (cached) return;
+            // Open Collective limits requests, so this is common. The "See all" link still leads to the list
+            hideSkeleton();
+            ['donate-spotlight', 'donate-avatars'].forEach(function (id) {
+                var box = document.getElementById(id);
+                if (box) box.hidden = true;
+            });
+        });
 })();

@@ -2918,6 +2918,37 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
     font-size: 20px;
 }
 
+/* Placeholders while the supporters load. One highlight sweeps over all of them together */
+.donate-loading {
+    mask-image: linear-gradient(100deg, #000 35%, rgb(0 0 0 / 0.35) 50%, #000 65%);
+    mask-size: 300% 100%;
+    animation: donateShimmer 1.4s linear infinite;
+}
+
+@keyframes donateShimmer {
+    from { mask-position: 100% 0; }
+    to { mask-position: 0 0; }
+}
+
+.donate-skeleton {
+    background: var(--bg-control);
+}
+
+/* As tall as a loaded card */
+.spotlight-skeleton {
+    height: 120px;
+    border-radius: var(--radius-2xl);
+}
+
+/* The placeholders show the loading, so the text is only for screen readers */
+.donate-state-loading {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
 /* Backers: count, thanks and placeholders */
 .donate-backers-count {
     height: 22px;
@@ -3004,6 +3035,10 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
 
     .spotlight-name {
         font-size: 1.1rem;
+    }
+
+    .spotlight-skeleton {
+        height: 110px;
     }
 
     .donate-avatars {
