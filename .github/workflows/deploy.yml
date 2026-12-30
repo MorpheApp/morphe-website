@@ -14,6 +14,10 @@ on:
     branches:
       - dev
 
+# One deploy per branch at a time, so an older one cannot finish last and replace a newer one
+concurrency:
+  group: deploy-${{ github.ref }}
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
