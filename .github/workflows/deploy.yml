@@ -152,12 +152,13 @@ jobs:
         if: env.SKIP_DEPLOY != 'true'
         run: npm run minify
 
+      # Pull requests from forks have no access to the Cloudflare secrets, so they only test the build
       - name: Install Wrangler
-        if: env.SKIP_DEPLOY != 'true'
+        if: env.SKIP_DEPLOY != 'true' && github.event.pull_request.head.repo.fork != true
         run: npm install -g wrangler
 
       - name: Deploy with Wrangler
-        if: env.SKIP_DEPLOY != 'true'
+        if: env.SKIP_DEPLOY != 'true' && github.event.pull_request.head.repo.fork != true
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

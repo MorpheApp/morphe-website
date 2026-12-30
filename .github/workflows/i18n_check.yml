@@ -176,9 +176,11 @@ jobs:
           echo "" >> comment.md
           echo "---" >> comment.md
           echo "*This report is automatically generated on every push*" >> comment.md
+          cat comment.md >> "$GITHUB_STEP_SUMMARY"
 
+      # The token of a pull request from a fork is read-only, so its report stays in the job summary
       - name: Find existing comment
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.fork != true
         uses: peter-evans/find-comment@v4
         id: find_comment
         with:
@@ -187,7 +189,7 @@ jobs:
           body-includes: '🌐 i18n Status Report'
 
       - name: Create or update comment
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.fork != true
         uses: peter-evans/create-or-update-comment@v5
         with:
           comment-id: ${{ steps.find_comment.outputs.comment-id }}
@@ -196,7 +198,7 @@ jobs:
           edit-mode: replace
 
       - name: Set commit status
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.fork != true
         uses: actions/github-script@v9
         with:
           script: |
