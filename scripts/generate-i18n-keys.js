@@ -35,12 +35,6 @@ const JS_ONLY_KEYS = [
   'add-source.desktop-copy-repo-done',
   'changelog.no-results',
   'changelog.no-results-hint',
-  'contributors.period-all-time',
-  'contributors.period-6-months',
-  'contributors.period-3-months',
-  'contributors.commits-one',
-  'contributors.commits',
-  'contributors.github-profile',
 ];
 
 /**

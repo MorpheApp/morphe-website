@@ -286,7 +286,13 @@
     "backers-all": "Hamısına bax",
     "backers-loading": "Yüklənir…",
     "backers-empty": "Morphe-ni dəstəkləyən ilk siz olun!",
-    "backers-thanks": "Hər bir dəstəkçi Morphe-nin pulsuz və açıq qalmasına kömək edir. Hamınıza təşəkkür edirik."
+    "backers-thanks": "Hər bir dəstəkçi Morphe-nin pulsuz və açıq qalmasına kömək edir. Hamınıza təşəkkür edirik.",
+    "contributors-title": "Töhfə verənlər",
+    "contributors-all-time": "Bütün dövr",
+    "contributors-6-months": "Son 6 ay",
+    "contributors-3-months": "Son 3 ay",
+    "contributors-hint": "Nə üzərində işlədiyini görmək üçün birini seçin. Xülasələri commit-lər əsasında süni intellekt yazır.",
+    "contributors-commits": "Commit-lər"
   },
   "changelog": {
     "title": "Yeniliklər nələrdir",

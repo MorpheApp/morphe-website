@@ -180,7 +180,13 @@
     "backers-all": "Zobrazit vše",
     "backers-loading": "Načítání…",
     "backers-empty": "Buďte první, kdo podpoří Morphe!",
-    "backers-thanks": "Každý podporovatel pomáhá udržet Morphe zdarma a otevřený. Děkujeme vám všem."
+    "backers-thanks": "Každý podporovatel pomáhá udržet Morphe zdarma a otevřený. Děkujeme vám všem.",
+    "contributors-title": "Přispěvatelé",
+    "contributors-all-time": "Celé období",
+    "contributors-6-months": "Posledních 6 měsíců",
+    "contributors-3-months": "Poslední 3 měsíce",
+    "contributors-hint": "Vyberte někoho a podívejte se, na čem pracoval. Souhrny píše AI podle jeho commitů.",
+    "contributors-commits": "Commity"
   },
   "microg": {
     "title": "Stáhnout",

@@ -286,7 +286,13 @@
     "backers-all": "Xem hết",
     "backers-loading": "Đang tải…",
     "backers-empty": "Trở thành người đầu tiên ủng hộ Morphe!",
-    "backers-thanks": "Mỗi người ủng hộ đều giúp Morphe luôn miễn phí và mở. Cảm ơn tất cả các bạn."
+    "backers-thanks": "Mỗi người ủng hộ đều giúp Morphe luôn miễn phí và mở. Cảm ơn tất cả các bạn.",
+    "contributors-title": "Người đóng góp",
+    "contributors-all-time": "Toàn bộ thời gian",
+    "contributors-6-months": "6 tháng qua",
+    "contributors-3-months": "3 tháng qua",
+    "contributors-hint": "Chọn một người để xem họ đã làm những gì. Phần tóm tắt do AI viết dựa trên các commit của họ.",
+    "contributors-commits": "Commit"
   },
   "changelog": {
     "title": "Có gì mới",

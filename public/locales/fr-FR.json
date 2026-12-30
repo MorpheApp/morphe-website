@@ -180,7 +180,13 @@
     "backers-all": "Voir tout",
     "backers-loading": "Chargement…",
     "backers-empty": "Soyez le premier à soutenir Morphe !",
-    "backers-thanks": "Chaque soutien aide à garder Morphe gratuit et ouvert. Merci à toutes et à tous."
+    "backers-thanks": "Chaque soutien aide à garder Morphe gratuit et ouvert. Merci à toutes et à tous.",
+    "contributors-title": "Contributeurs",
+    "contributors-all-time": "Depuis le début",
+    "contributors-6-months": "6 derniers mois",
+    "contributors-3-months": "3 derniers mois",
+    "contributors-hint": "Sélectionnez une personne pour voir ce sur quoi elle a travaillé. Les résumés sont rédigés par une IA à partir de ses commits.",
+    "contributors-commits": "Commits"
   },
   "microg": {
     "title": "Télécharger",

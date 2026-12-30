@@ -286,7 +286,13 @@
     "backers-all": "查看全部",
     "backers-loading": "正在載入…",
     "backers-empty": "成為第一位贊助 Morphe 的人！",
-    "backers-thanks": "每一位贊助者都在幫助 Morphe 維持免費與開源。感謝大家。"
+    "backers-thanks": "每一位贊助者都在幫助 Morphe 維持免費與開源。感謝大家。",
+    "contributors-title": "貢獻者",
+    "contributors-all-time": "所有時間",
+    "contributors-6-months": "最近 6 個月",
+    "contributors-3-months": "最近 3 個月",
+    "contributors-hint": "選擇一位貢獻者，查看其參與的工作。摘要由 AI 根據提交記錄撰寫。",
+    "contributors-commits": "提交"
   },
   "changelog": {
     "title": "更新內容",

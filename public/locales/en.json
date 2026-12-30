@@ -286,7 +286,13 @@
     "backers-all": "See all",
     "backers-loading": "Loading…",
     "backers-empty": "Be the first to support Morphe!",
-    "backers-thanks": "Every backer helps keep Morphe free and open. Thank you all."
+    "backers-thanks": "Every backer helps keep Morphe free and open. Thank you all.",
+    "contributors-title": "Contributors",
+    "contributors-all-time": "All time",
+    "contributors-6-months": "Last 6 months",
+    "contributors-3-months": "Last 3 months",
+    "contributors-hint": "Select someone to see what they worked on. The summaries are written by AI from their commits.",
+    "contributors-commits": "Commits"
   },
   "changelog": {
     "title": "What's New",
@@ -353,19 +359,5 @@
     "no-results": "No matches found for your search.",
     "filter-faq": "FAQ",
     "filter-troubleshooting": "Troubleshooting"
-  },
-  "contributors": {
-    "title": "Contributors",
-    "subtitle": "The people building and improving Morphe",
-    "period-menu": "Time period",
-    "hint": "Click a contributor to see what they worked on.",
-    "loading": "Loading…",
-    "empty": "Could not load contributors right now.",
-    "period-all-time": "All time",
-    "period-6-months": "Last 6 months",
-    "period-3-months": "Last 3 months",
-    "commits-one": "+{{count}} commit",
-    "commits": "+{{count}} commits",
-    "github-profile": "GitHub profile"
   }
 }

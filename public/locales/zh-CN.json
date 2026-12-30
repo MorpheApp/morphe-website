@@ -180,7 +180,13 @@
     "backers-all": "查看全部",
     "backers-loading": "加载中…",
     "backers-empty": "成为第一个支持 Morphe 的人！",
-    "backers-thanks": "每一位支持者都在帮助 Morphe 保持免费与开放。感谢大家。"
+    "backers-thanks": "每一位支持者都在帮助 Morphe 保持免费与开放。感谢大家。",
+    "contributors-title": "贡献者",
+    "contributors-all-time": "全部时间",
+    "contributors-6-months": "最近 6 个月",
+    "contributors-3-months": "最近 3 个月",
+    "contributors-hint": "选择一位贡献者，查看其参与的工作。摘要由 AI 根据提交记录撰写。",
+    "contributors-commits": "提交"
   },
   "microg": {
     "title": "下载",
