@@ -1594,13 +1594,20 @@ a.feature-card {
     }
 }
 
+/* Full rows reach both edges of the card, and a shorter last row keeps the same columns */
 .donate-avatars {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 44px);
+    justify-content: space-between;
     gap: 12px;
     align-items: center;
     min-height: 44px;
     padding: 8px 0;
+}
+
+/* The loading and empty texts */
+.donate-avatars > div {
+    grid-column: 1 / -1;
 }
 
 .donate-avatar {
@@ -2791,7 +2798,7 @@ body.is-mobile-detected.add-source-page #state-android .hero-description {
 /* Top supporters: a card above the backer grid */
 .donate-spotlight {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 440px));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
     gap: 0.75rem;
     margin-bottom: 1.5rem;
 }
