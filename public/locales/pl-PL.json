@@ -35,7 +35,7 @@
     "why-3-desc": "Tłumaczenie to wartościowa forma wspierania projektów otwartych - nie wymaga umiejętności programowania",
     "why-4": "Poczuj realny wpływ",
     "why-4-desc": "Twoje tłumaczenia są weryfikowane i trafiają do oficjalnych wersji Morphe, z których korzystają ludzie na całym świecie",
-    "meta-description": "Pomóż przetłumaczyć Morphe na swój język. Dołącz do społeczności współtwórców i udostępnij Morphe ludziom na całym świecie",
+    "meta-description": "Pomóż przetłumaczyć Morphe na swój język. Dołącz do naszej społeczności współtwórców i spraw, by Morphe był dostępny na całym świecie",
     "meta-title": "Pomóż przetłumaczyć Morphe"
   },
   "analytics": {
@@ -63,7 +63,7 @@
     "feature2-desc": "To otwarta alternatywa dla usług Google, która dba o Twoją prywatność, zapewniając tylko to, co niezbędne do działania apek",
     "feature3-title": "Instalujesz raz i zapominasz",
     "feature3-desc": "Wystarczy jedna instalacja, by obsłużyć wszystkie apki Morphe, nawet po ich aktualizacji",
-    "meta-description": "Pobierz najnowszy plik APK Morphe MicroG, aby logować się do YouTube i YouTube Music, korzystać z konta Google i płynnie odtwarzać treści",
+    "meta-description": "Pobierz najnowszy plik APK Morphe MicroG, aby włączyć logowanie w YouTube i YouTube Music, obsługę konta Google oraz płynną integrację odtwarzania",
     "meta-title": "Pobierz MicroG - Morphe"
   },
   "nav": {
@@ -297,26 +297,26 @@
     "contributors-all-time": "Cały okres",
     "contributors-6-months": "Ostatnie 6 miesięcy",
     "contributors-3-months": "Ostatnie 3 miesiące",
-    "contributors-hint": "Wybierz osobę, aby zobaczyć, nad czym pracowała. Podsumowania pisze AI na podstawie commitów",
+    "contributors-hint": "Wybierz osobę, aby zobaczyć, nad czym pracowała. Podsumowania są tworzone przez AI na podstawie jej commitów",
     "contributors-commits": "Commity",
-    "meta-description": "Wesprzyj Morphe wpłatą i pomóż sfinansować dalszy rozwój, aktualizacje i nowe funkcje. Dzięki Tobie projekt się rozwija",
-    "meta-title": "Wesprzyj Morphe - Wpłać"
+    "meta-description": "Wesprzyj Morphe darowizną i pomóż finansować dalszy rozwój, aktualizacje oraz nowe funkcje. Twój wkład pozwala projektowi się rozwijać",
+    "meta-title": "Wesprzyj Morphe - Darowizna"
   },
   "changelog": {
     "title": "Co nowego",
-    "subtitle": "Najnowsze zmiany i ulepszenia",
+    "subtitle": "Najnowsze aktualizacje i ulepszenia",
     "filter-all": "Wszystkie",
-    "filter-manager": "Menedżer",
+    "filter-manager": "Manager",
     "filter-desktop": "Komputer",
     "filter-patches": "Modyfikacje",
     "show-dev": "Pokaż wersje przedpremierowe",
     "older-releases": "Szukasz starszych wersji?",
-    "view-manager": "Zobacz wydania menedżera",
+    "view-manager": "Zobacz wydania managera",
     "view-desktop": "Zobacz wydania na komputer",
     "view-patches": "Zobacz wydania modyfikacji",
     "no-results": "Nie znaleziono wydań dla bieżących filtrów",
     "no-results-hint": "Spróbuj dostosować filtry lub pokaż wersje przedpremierowe",
-    "meta-description": "Co nowego w Morphe - Najnowsze aktualizacje Managera i Patches",
+    "meta-description": "Co nowego w Morphe - Najnowsze aktualizacje Managera i modyfikacji",
     "meta-title": "Co nowego - Morphe"
   },
   "add-source": {
