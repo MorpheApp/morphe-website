@@ -28,6 +28,7 @@ const categoryConfig = {
     'new features': { icon: 'auto_awesome', class: 'icon-added' },
     'bug fixes': { icon: 'bug_report', class: 'icon-fixed' },
     'perf': { icon: 'speed', class: 'icon-perf' },
+    'performance improvements': { icon: 'speed', class: 'icon-perf' },
     'improvements': { icon: 'speed', class: 'icon-perf' },
     'updated app support': { icon: 'update', class: 'icon-bump' }
 };
